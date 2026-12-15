@@ -1,12 +1,12 @@
 ---
-title: "7 Unexpected Ways Dieting 🥗 & Exercise Can Be Expensive ..."
+title: "7 Unexpected Ways Dieting & Exercise Can Be Expensive ..."
 description: "Time Cost; Food Cost; Clothing Cost; Comfort Cost; Friends Cost"
 url: "https://money.allwomenstalk.com/unexpected-ways-dieting-exercise-can-be-expensive/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# 7 Unexpected Ways Dieting 🥗 & Exercise Can Be Expensive ...
+# 7 Unexpected Ways Dieting & Exercise Can Be Expensive ...
 
 Dieting and exercising can be expensive in more ways than one. The battle of the the bulge has been going on for generations. Childhood obesity has more than tripled since 1970 according to the Center for Disease Control. Obesity now affects some 39% of U.S. adults according to the CDC.
 

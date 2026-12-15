@@ -1,5 +1,5 @@
 ---
-title: "Best Part-Time Jobs for the Busy Teen ⏰ ..."
+title: "Best Part-Time Jobs for the Busy Teen ..."
 description: "Babysitting after School; Car Wash Attendant; Lawn Care Service; Retail Store; Pizza Delivery Driver"
 url: "https://money.allwomenstalk.com/the-best-part-time-jobs-for-busy-teens/"
 category: "money"

@@ -1,5 +1,5 @@
 ---
-title: "19 Awesome Side Jobs for Stay-at-Home Moms 🤰🤰🤰🤰 ..."
+title: "19 Awesome Side Jobs for Stay-at-Home Moms ..."
 description: "Artist; Photography; Data Entry; Mystery Shopping; Market Research"
 url: "https://money.allwomenstalk.com/awesome-side-jobs-for-stay-at-home-moms/"
 category: "money"

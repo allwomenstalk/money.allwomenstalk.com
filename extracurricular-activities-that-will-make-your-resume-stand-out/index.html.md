@@ -1,12 +1,12 @@
 ---
-title: "Extracurricular ⏱ Activities That Will Make Your Resume Stand out ⭐️ ..."
+title: "Extracurricular Activities That Will Make Your Resume Stand out ..."
 description: "Public Service; Greek Life; Debate Teams; Clubs Related to Your Major; Peer Tutoring"
 url: "https://money.allwomenstalk.com/extracurricular-activities-that-will-make-your-resume-stand-out/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# Extracurricular ⏱ Activities That Will Make Your Resume Stand out ⭐️ ...
+# Extracurricular Activities That Will Make Your Resume Stand out ...
 
 Are you looking for some **extracurricular activities that will make your resume stand out**? In an ideal world, you would always get that job you have been dreaming about because of your charming personality and appealing character at the interview, but in reality, there is always the pesky first stage of impressing someone with your resume. When it comes to writing down academic achievements, the likelihood is that your grades and marks are going to be the same as hundreds of other applicants, so the thing that can really set you apart from the rest can be found in the extracurricular activities section! If you are a forward thinking student who wants to get one foot ahead of the future career competition, then here are some **extracurricular activities that will make your resume stand out**.
 

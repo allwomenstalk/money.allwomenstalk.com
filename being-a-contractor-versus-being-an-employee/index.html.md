@@ -1,12 +1,12 @@
 ---
-title: "Try This 3️⃣0️⃣ Day Ab Challenge for Girls Who Want a Super Hot Bod ..."
+title: "Try This Day Ab Challenge for Girls Who Want a Super Hot Bod ..."
 description: "Bird Dogs; Dead Bugs; Knee-to-Nose; Leg Lowers"
 url: "https://money.allwomenstalk.com/being-a-contractor-versus-being-an-employee/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# Try This 3️⃣0️⃣ Day Ab Challenge for Girls Who Want a Super Hot Bod ...
+# Try This Day Ab Challenge for Girls Who Want a Super Hot Bod ...
 
 If you want to get ripped, [Refinery 29](https://www.refinery29.com/en-us/30-day-core-challenge) has you covered. They've created a 30 day ab challenge that is sure to get you feeling fit. Here's what you need to do:
 

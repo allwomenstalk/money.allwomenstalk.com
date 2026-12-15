@@ -1,12 +1,12 @@
 ---
-title: "What to do 🤔 before a Job Interview ..."
+title: "What to do before a Job Interview ..."
 description: "BE Proud of Yourself; Plan the Appointment; What do You Need?; Revise Your Application and Resume; Plan Your Outfit"
 url: "https://money.allwomenstalk.com/what-to-do-before-a-job-interview/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# What to do 🤔 before a Job Interview ...
+# What to do before a Job Interview ...
 
 A job interview can be a nerve-wracking experience for most of us - the prospect of persuading a potential employer that you’re the perfect candidate for the role can fill even the most confident of individuals with dread. But there is no need to panic before you step into that interview room because some simple preparation in advance can ease your nerves and ensure you’re ready for anything the interviewers might throw at you. Here's **what to do before a job interview**.
 

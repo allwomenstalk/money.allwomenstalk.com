@@ -1,5 +1,5 @@
 ---
-title: "10 Simply GeniusBusiness Plans 🤓 for All Work-from-Home Moms out There ..."
+title: "10 Simply GeniusBusiness Plans for All Work-from-Home Moms out There ..."
 description: "BLOGGER; ARTIST; BOOKKEEPER; BUSINESS-PLAN WRITER; BRIDAL CONSULTANT"
 url: "https://money.allwomenstalk.com/best-business-plans-for-work-from-home-moms/"
 category: "money"

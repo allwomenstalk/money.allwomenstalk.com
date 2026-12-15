@@ -1,12 +1,12 @@
 ---
-title: "Should I 🤔 Use an Online Estate Agent ?"
+title: "Should I Use an Online Estate Agent ?"
 description: "You may have noticed the growth in online estate agents in the UK . You can’t turn on the TV without seeing an advert for an online estate agent. Some offer…"
 url: "https://money.allwomenstalk.com/should-i-use-an-online-estate-agent/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# Should I 🤔 Use an Online Estate Agent ?
+# Should I Use an Online Estate Agent ?
 
 You may have noticed the **growth in online estate agents in the UK**. You can’t turn on the TV without seeing an advert for an online estate agent. Some offer deals that seem too good to be true, such a zero commission (which is actually a very big chunk of the money it costs to buy or sell a house), but **how do online estate agents work**?
 

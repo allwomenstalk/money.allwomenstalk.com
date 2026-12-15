@@ -1,12 +1,12 @@
 ---
-title: "Do 🤔 CEOs Make Too Much Money ?"
+title: "Do CEOs Make Too Much Money ?"
 description: "There is always a huge shock among employees and the public when they hear how much money CEOs make. According to a recent article on washingtonpost.com…"
 url: "https://money.allwomenstalk.com/do-ceos-make-too-much-money/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# Do 🤔 CEOs Make Too Much Money ?
+# Do CEOs Make Too Much Money ?
 
 There is always a huge shock among employees and the public when they hear how much money CEOs make. According to a recent article on washingtonpost.com, elite CEOs made an average of about $19 million a year. That’s a lot. Especially, when the average U.S. worker wage is about $54 thousand a year. So, do people have a right to be upset?
 

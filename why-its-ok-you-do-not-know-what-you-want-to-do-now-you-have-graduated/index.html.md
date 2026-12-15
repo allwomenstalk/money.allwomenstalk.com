@@ -1,12 +1,12 @@
 ---
-title: "Why It's Ok You do Not Know What You Want to do 🤔 Now You Have Graduated ..."
+title: "Why It's Ok You do Not Know What You Want to do Now You Have Graduated ..."
 description: "LESS than 10% of the WORLD’S POPULATION HAS a DEGREE, and YOU ARE/WILL BE ONE of THEM!; BELIEVE IT or NOT, YOU’RE STILL YOUNG"
 url: "https://money.allwomenstalk.com/why-its-ok-you-do-not-know-what-you-want-to-do-now-you-have-graduated/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# Why It's Ok You do Not Know What You Want to do 🤔 Now You Have Graduated ...
+# Why It's Ok You do Not Know What You Want to do Now You Have Graduated ...
 
 If you’re in that confusing and seemingly terrifying stage of your life where you don’t know what you want to now you’ve graduated, you are not alone. Don’t push the panic button! It’s perfectly normal to feel this way. Plenty of students go to college/university to study a subject without having any idea of how it fits into their future career plans – or even if they have a career plan at all. If you’re at this point in your life, stop stressing and realise the amazing potential that lies ahead of you! Here are some reasons **why it’s OK that you don’t know what you want to do now you have graduated**:
 

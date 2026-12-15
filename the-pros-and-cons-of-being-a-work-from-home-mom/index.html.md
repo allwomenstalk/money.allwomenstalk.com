@@ -1,12 +1,12 @@
 ---
-title: "The Pros and Cons of Being a Work from Home Mom ‍‍ ..."
+title: "The Pros and Cons of Being a Work from Home Mom ..."
 description: "More Time with Your Kids; Save on Child Care; Save on Your Commute and Other Costs; Taxes; Work-Life Balance"
 url: "https://money.allwomenstalk.com/the-pros-and-cons-of-being-a-work-from-home-mom/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# The Pros and Cons of Being a Work from Home Mom ‍‍ ...
+# The Pros and Cons of Being a Work from Home Mom ...
 
 If you're a mom, mommy-to-be, or simply finding yourself with baby fever, you might be wondering what life would be like if you could stay home with your children and contribute to the monthly bills. As if being a stay-at-home-mom isn't enough work on its own! But, it is 2018 after all, so why shouldn't moms be able to take care of their children and work from the comfort of their own home?
 

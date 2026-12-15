@@ -1,5 +1,5 @@
 ---
-title: "5 Best Investment Options for a Full-Time ⏰ Investor ..."
+title: "5 Best Investment Options for a Full-Time Investor ..."
 description: "Property; Shares; Government Bonds; Cash Savings; Valuable Items"
 url: "https://money.allwomenstalk.com/best-investment-options-for-women/"
 category: "money"

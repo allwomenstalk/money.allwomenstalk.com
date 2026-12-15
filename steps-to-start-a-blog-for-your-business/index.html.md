@@ -1,5 +1,5 @@
 ---
-title: "5 Must-do Steps to Start ⏰ a Blog for Your Business ..."
+title: "5 Must-do Steps to Start a Blog for Your Business ..."
 description: "Pick Your Platform; Get Your Domain Name Registered; Pick a Theme and Layout; Make Your Writing Plan and Stick to It; Market Your Business"
 url: "https://money.allwomenstalk.com/steps-to-start-a-blog-for-your-business/"
 category: "money"

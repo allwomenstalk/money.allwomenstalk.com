@@ -1,12 +1,12 @@
 ---
-title: "Our \"Write&Earn\" Program is Awesome and Here's How You Can Be a Part of It 🤗 !!!"
+title: "Our \"Write&Earn\" Program is Awesome and Here's How You Can Be a Part of It!!!"
 description: "Want to write AND make money?! Then the \"Write&Earn\" Program is for you! The “Write&Earn” Program at AWS is an amazing new project that allows our readers…"
 url: "https://money.allwomenstalk.com/our-write-earn-program-is-awesome-and-heres-how-you-can-be-a-part-of-it/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# Our "Write&Earn" Program is Awesome and Here's How You Can Be a Part of It 🤗 !!!
+# Our "Write&Earn" Program is Awesome and Here's How You Can Be a Part of It!!!
 
 Want to write AND make money?! Then the "Write&Earn" Program is for you!
 

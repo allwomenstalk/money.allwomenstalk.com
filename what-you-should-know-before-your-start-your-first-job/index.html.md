@@ -1,12 +1,12 @@
 ---
-title: "All the Things to Know 🤔 before You Take Your First Job ..."
+title: "All the Things to Know before You Take Your First Job ..."
 description: "Arrive Early; Just Say No; The Paperwork; The Paycheck; The Politics"
 url: "https://money.allwomenstalk.com/what-you-should-know-before-your-start-your-first-job/"
 category: "money"
 last_updated: "2026-12-15"
 ---
 
-# All the Things to Know 🤔 before You Take Your First Job ...
+# All the Things to Know before You Take Your First Job ...
 
 Resume submitted, interview aced, offer made and accepted - you're about to start your first job! There's a lot you need to know, though, before day one in the office, so here's a quick run down on the details you'll need to hit the ground running.
 
