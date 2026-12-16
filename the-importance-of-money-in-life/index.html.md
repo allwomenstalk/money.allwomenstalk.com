@@ -28,16 +28,16 @@ Treating yourself is just as important as every other tip in this article. Howev
 
 ## Related Posts
 
-- [how to prepare yourself for adulthood](https://money.allwomenstalk.com/ways-to-prepare-for-financial-adulthood/)
-- [Wonderful 🤗 Habits to Develop if You Want Financi...](https://money.allwomenstalk.com/habits-to-develop-financial-stability/)
-- [11 Online Scams to Watch out for ...](https://money.allwomenstalk.com/online-scams-to-watch-out-for/)
-- [6 Ways Investing Isn't Always about Putting Money ...](https://inspiration.allwomenstalk.com/ways-investing-isnt-always-about-putting-money-on-the-table/)
-- [Helpful Ways to Avoid Fights about Money with Your...](https://love.allwomenstalk.com/ways-to-avoid-fighting-about-money-with-your-partner/)
-- [Awesome Steps to Take to Improve Your Finances ...](https://money.allwomenstalk.com/steps-to-improve-your-finances/)
-- [How to Avoid Being Ripped off when You Use Your Cr...](https://money.allwomenstalk.com/how-to-avoid-being-ripped-off-when-you-use-your-credit-card-abroad/)
 - [25 Shocking Things I Could Buy with My Student Deb...](https://money.allwomenstalk.com/things-i-could-buy-with-my-student-debt/)
+- [Awesome Steps to Take to Improve Your Finances ...](https://money.allwomenstalk.com/steps-to-improve-your-finances/)
+- [Helpful Ways to Avoid Fights about Money with Your...](https://love.allwomenstalk.com/ways-to-avoid-fighting-about-money-with-your-partner/)
 - [credible student loan refinance](https://money.allwomenstalk.com/how-to-refinance-your-student-loan/)
+- [Wonderful 🤗 Habits to Develop if You Want Financi...](https://money.allwomenstalk.com/habits-to-develop-financial-stability/)
+- [6 Ways Investing Isn't Always about Putting Money ...](https://inspiration.allwomenstalk.com/ways-investing-isnt-always-about-putting-money-on-the-table/)
 - [Why UK Millennials Should Watch the 2017 Budget St...](https://money.allwomenstalk.com/why-uk-millennials-should-watch-the-budget-statement/)
+- [how to prepare yourself for adulthood](https://money.allwomenstalk.com/ways-to-prepare-for-financial-adulthood/)
+- [11 Online Scams to Watch out for ...](https://money.allwomenstalk.com/online-scams-to-watch-out-for/)
+- [How to Avoid Being Ripped off when You Use Your Cr...](https://money.allwomenstalk.com/how-to-avoid-being-ripped-off-when-you-use-your-credit-card-abroad/)
 - [What Really Matters ...](https://allwomenstalk.com/what-really-matters/)
 - [About Life ...](https://allwomenstalk.com/about-life/)
 

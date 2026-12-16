@@ -42,16 +42,16 @@ We'll probably all be in debt at some point in our lives. The key is not to let 
 
 ## Related Posts
 
-- [why do i live paycheck to paycheck](https://money.allwomenstalk.com/reasons-why-youll-always-live-paycheck-to-paycheck/)
-- [ways to confess](https://money.allwomenstalk.com/ways-to-confess-money-problems-to-your-partner/)
-- [how to gain knowledge in finance](https://money.allwomenstalk.com/best-ways-to-improve-your-financial-knowledge/)
-- [don't teach your child to be rich](https://money.allwomenstalk.com/things-that-could-happen-if-you-dont-teach-your-kids-about-money/)
-- [financial moves for stay-at-home parent](https://money.allwomenstalk.com/financial-moves-before-becoming-a-stay-at-home-parent/)
 - [financial advice for new graduates](https://money.allwomenstalk.com/savvy-and-simple-financial-tips-for-new-graduates/)
-- [ways to increase your credit rating](https://money.allwomenstalk.com/ways-to-improve-your-credit-rating/)
+- [ways to confess](https://money.allwomenstalk.com/ways-to-confess-money-problems-to-your-partner/)
+- [why do i live paycheck to paycheck](https://money.allwomenstalk.com/reasons-why-youll-always-live-paycheck-to-paycheck/)
 - [personal loan mistakes](https://money.allwomenstalk.com/common-loans-mistakes-you-should-not-make/)
 - [having rich friends](https://money.allwomenstalk.com/things-your-rich-friends-wont-tell-you/)
+- [how to gain knowledge in finance](https://money.allwomenstalk.com/best-ways-to-improve-your-financial-knowledge/)
+- [financial moves for stay-at-home parent](https://money.allwomenstalk.com/financial-moves-before-becoming-a-stay-at-home-parent/)
+- [don't teach your child to be rich](https://money.allwomenstalk.com/things-that-could-happen-if-you-dont-teach-your-kids-about-money/)
 - [credit card related questions](https://money.allwomenstalk.com/important-questions-to-ask-when-applying-for-a-credit-card/)
+- [ways to increase your credit rating](https://money.allwomenstalk.com/ways-to-improve-your-credit-rating/)
 - [7 Best Ways to Get out of Debt ...](https://money.allwomenstalk.com/best-ways-to-get-out-of-debt/)
 - [9 Tips to Get out of Debt ...](https://allwomenstalk.com/9-tips-to-get-out-of-debt/)
 

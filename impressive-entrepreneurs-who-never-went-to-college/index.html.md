@@ -68,16 +68,16 @@ In a society where people are made to feel like they have to go to college to be
 
 ## Related Posts
 
-- [most watched ted talks](https://inspiration.allwomenstalk.com/most-watched-ted-talks-to-stir-up-your-curiosity/)
-- [welcome to nightvale tweets](https://funny.allwomenstalk.com/fun-and-thought-provoking-tweets-from-welcome-to-nightvale/)
+- [rick mayle](https://celebs.allwomenstalk.com/best-performances-of-rik-mayall-as-a-tribute-to-a-comedy-great/)
+- [teen witch kiss scene](https://love.allwomenstalk.com/of-the-cutest-kissing-scenes-recently-on-television/)
 - [alan partridge farmers](https://movies.allwomenstalk.com/of-alan-partridges-craziest-moments/)
+- [tv shows like impractical jokers](https://funny.allwomenstalk.com/comical-tv-shows-to-watch-if-youre-looking-for-a-laugh/)
+- [paintbrush lollipops 90s](https://food.allwomenstalk.com/lollipops-that-90s-kids-grew-up-on/)
+- [most watched ted talks](https://inspiration.allwomenstalk.com/most-watched-ted-talks-to-stir-up-your-curiosity/)
+- [popular podcasts radiolab](https://movies.allwomenstalk.com/radiolab-podcasts-you-must-listen-to/)
 - [amazing tv shows](https://movies.allwomenstalk.com/amazing-tv-shows-for-hiatus-season/)
 - [all that spin offs](https://movies.allwomenstalk.com/spin-off-shows-that-are-pretty-amazing/)
-- [teen witch kiss scene](https://love.allwomenstalk.com/of-the-cutest-kissing-scenes-recently-on-television/)
-- [paintbrush lollipops 90s](https://food.allwomenstalk.com/lollipops-that-90s-kids-grew-up-on/)
-- [rick mayle](https://celebs.allwomenstalk.com/best-performances-of-rik-mayall-as-a-tribute-to-a-comedy-great/)
-- [tv shows like impractical jokers](https://funny.allwomenstalk.com/comical-tv-shows-to-watch-if-youre-looking-for-a-laugh/)
-- [popular podcasts radiolab](https://movies.allwomenstalk.com/radiolab-podcasts-you-must-listen-to/)
+- [welcome to nightvale tweets](https://funny.allwomenstalk.com/fun-and-thought-provoking-tweets-from-welcome-to-nightvale/)
 - [8 Inspirational Personalities Who Have Overcome th...](https://celebs.allwomenstalk.com/8-inspirational-personalities-who-have-overcome-the-odds/)
 - [9 Successful People Who Failed at First ...](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
 

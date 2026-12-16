@@ -42,16 +42,16 @@ Whether you're the 'poor student' at college or have friends who earn more, be h
 
 ## Related Posts
 
-- [people that annoy you](https://lifestyle.allwomenstalk.com/how-to-establish-social-boundaries-with-people-who-annoy-you/)
-- [why do i cry in confrontations](https://inspiration.allwomenstalk.com/how-to-handle-confrontation-without-crying/)
-- [positive attribute](https://inspiration.allwomenstalk.com/how-to-turn-your-jealousy-into-a-positive-thing/)
-- [how can i get rid of jealousy](https://love.allwomenstalk.com/these-tricks-will-get-rid-of-your-jealousy/)
 - [love 911 drama queen](https://inspiration.allwomenstalk.com/ways-to-get-over-your-drama-queen-tendencies-for-good/)
-- [is it normal to have a crush on your professor](https://teen.allwomenstalk.com/how-to-handle-an-embarrassing-crush-on-a-teacher/)
-- [my immature lover drama](https://lifestyle.allwomenstalk.com/how-to-deal-with-immature-friends-for-drama-free-relationships/)
-- [it's not you it's me truth](https://love.allwomenstalk.com/when-its-not-you-its-me-is-the-truth/)
 - [sometimes all you need are your friends](https://teen.allwomenstalk.com/how-do-you-handle-being-left-out-by-friends/)
+- [how can i get rid of jealousy](https://love.allwomenstalk.com/these-tricks-will-get-rid-of-your-jealousy/)
+- [it's not you it's me truth](https://love.allwomenstalk.com/when-its-not-you-its-me-is-the-truth/)
+- [positive attribute](https://inspiration.allwomenstalk.com/how-to-turn-your-jealousy-into-a-positive-thing/)
+- [people that annoy you](https://lifestyle.allwomenstalk.com/how-to-establish-social-boundaries-with-people-who-annoy-you/)
+- [is it normal to have a crush on your professor](https://teen.allwomenstalk.com/how-to-handle-an-embarrassing-crush-on-a-teacher/)
 - [friend lie](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-friend-lying-to-you/)
+- [why do i cry in confrontations](https://inspiration.allwomenstalk.com/how-to-handle-confrontation-without-crying/)
+- [my immature lover drama](https://lifestyle.allwomenstalk.com/how-to-deal-with-immature-friends-for-drama-free-relationships/)
 - [How to Be a Good Friend: 7 Ways to Avoid Friendshi...](https://lifestyle.allwomenstalk.com/how-to-be-a-good-friend-7-ways-to-avoid-friendship-failures/)
 - [8 Excellent Ways to Support a Friend in Trouble .....](https://lifestyle.allwomenstalk.com/excellent-ways-to-support-a-friend-in-trouble/)
 

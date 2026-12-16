@@ -48,15 +48,15 @@ Top Photo Credit: [Images_of_Money](https://www.flickr.com/photos/59937401@N07/5
 
 ## Related Posts
 
-- [8 Things I've Learned from Grey's Anatomy ...](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [10 Times You Don't Need to Apologize ...](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
-- [lessons that should be taught in school](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
-- [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
-- [8 Things I've Learned from Gossip Girl ...](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
-- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
 - [makeup questions and answers](https://makeup.allwomenstalk.com/7-questions-about-foundations/)
 - [7 Things I've Learned from the Jersey Shore ...](https://movies.allwomenstalk.com/things-ive-learned-from-the-jersey-shore/)
+- [10 Times You Don't Need to Apologize ...](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
+- [lessons that should be taught in school](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
+- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
+- [8 Things I've Learned from Grey's Anatomy ...](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
+- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [8 Things I've Learned from Gossip Girl ...](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
+- [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
 - [apostrophe after z for possessive](https://lifestyle.allwomenstalk.com/dos-and-donts-of-life/)
 - [9 Tips for Surviving the Economic Crisis ...](https://money.allwomenstalk.com/tips-for-surviving-the-economic-crisis/)
 - [8 Tips for Taking Control of Your Life ...](https://lifestyle.allwomenstalk.com/tips-for-taking-control-of-your-life/)

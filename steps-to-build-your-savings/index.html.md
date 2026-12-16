@@ -36,16 +36,16 @@ Do you have a savings account? Do you feel it's helped you?
 
 ## Related Posts
 
-- ["help paying off debt"](https://money.allwomenstalk.com/need-help-paying-off-debt-on-a-low-income-check-this-out/)
-- [non mlm side hustles](https://money.allwomenstalk.com/side-hustles-to-make-money/)
-- [gillian perkins](https://money.allwomenstalk.com/ways-gillian-perkins-actually-makes-money-from-home/)
-- [ways to pay for college without financial aid](https://money.allwomenstalk.com/ways-to-pay-for-college-without-a-loan/)
-- [investment options for women](https://money.allwomenstalk.com/best-investment-options-for-women/)
-- [how to protect your identity on social media](https://apps.allwomenstalk.com/easy-ways-to-protect-yourself-from-identity-theft/)
 - [How to Deal with a Partner Who is Useless with Mon...](https://money.allwomenstalk.com/how-to-deal-with-a-partner-who-is-useless-with-money/)
+- [ways to pay for college without financial aid](https://money.allwomenstalk.com/ways-to-pay-for-college-without-a-loan/)
+- ["help paying off debt"](https://money.allwomenstalk.com/need-help-paying-off-debt-on-a-low-income-check-this-out/)
+- [gillian perkins](https://money.allwomenstalk.com/ways-gillian-perkins-actually-makes-money-from-home/)
 - [financial basics everyone should know](https://money.allwomenstalk.com/basics-of-finance-everyone-should-know/)
-- [think of 3 important decisions you will make that ...](https://money.allwomenstalk.com/the-most-important-financial-decisions-you-will-make-in-your-life/)
+- [how to protect your identity on social media](https://apps.allwomenstalk.com/easy-ways-to-protect-yourself-from-identity-theft/)
 - [small mistakes big consequences](https://money.allwomenstalk.com/small-financial-mistakes-with-big-consequences/)
+- [investment options for women](https://money.allwomenstalk.com/best-investment-options-for-women/)
+- [non mlm side hustles](https://money.allwomenstalk.com/side-hustles-to-make-money/)
+- [think of 3 important decisions you will make that ...](https://money.allwomenstalk.com/the-most-important-financial-decisions-you-will-make-in-your-life/)
 - [7 Ways to Grow Your Savings This Year ...](https://allwomenstalk.com/7-ways-to-grow-your-savings-this-year/)
 - [7 Steps to Improve Your Finances ...](https://allwomenstalk.com/7-steps-to-improve-your-finances/)
 

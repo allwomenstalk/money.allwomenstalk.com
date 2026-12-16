@@ -42,16 +42,16 @@ While I sell for Thirty-One Gifts, Scentsy, and Origami Owl and can certainly vo
 
 ## Related Posts
 
-- [why do things cost money](https://money.allwomenstalk.com/things-that-cost-more-than-they-should/)
-- [which of the following items may be a good conside...](https://money.allwomenstalk.com/thing-to-consider-when-choosing-a-bank/)
-- [blogs for women in their 20s](https://money.allwomenstalk.com/money-tips-for-women-in-their-20s/)
 - [why should teenagers start a savings account](https://parenting.allwomenstalk.com/ace-reasons-to-start-a-savings-account-for-your-child/)
-- [money problem with solution](https://money.allwomenstalk.com/problems-money-cannot-solve/)
 - [does monopoly teach you about money](https://money.allwomenstalk.com/simple-lessons-about-money-you-learn-from-monopoly/)
 - [how much does a first car cost](https://money.allwomenstalk.com/costs-of-driving-to-know-before-you-buy-your-first-car/)
 - [what to know about private student loans](https://money.allwomenstalk.com/things-you-should-know-about-private-student-loans/)
-- [rut finance](https://money.allwomenstalk.com/reasons-why-you-cant-get-out-of-a-financial-rut/)
+- [which of the following items may be a good conside...](https://money.allwomenstalk.com/thing-to-consider-when-choosing-a-bank/)
+- [money problem with solution](https://money.allwomenstalk.com/problems-money-cannot-solve/)
+- [blogs for women in their 20s](https://money.allwomenstalk.com/money-tips-for-women-in-their-20s/)
 - [how does fitgirl make money](https://money.allwomenstalk.com/ways-to-make-extra-money-that-you-may-not-have-thought-of-yet/)
+- [rut finance](https://money.allwomenstalk.com/reasons-why-you-cant-get-out-of-a-financial-rut/)
+- [why do things cost money](https://money.allwomenstalk.com/things-that-cost-more-than-they-should/)
 - [6 Best Home Business Ideas ...](https://allwomenstalk.com/6-best-home-business-ideas/)
 - [9 Sweet Gifts to Make for Mother's Day ...](https://allwomenstalk.com/sweet-gifts-to-make-for-mothers-day/)
 

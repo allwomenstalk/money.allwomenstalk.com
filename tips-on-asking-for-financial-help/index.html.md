@@ -42,16 +42,16 @@ We all need financial help from time to time, and sometimes asking for a loan is
 
 ## Related Posts
 
-- [why debt is bad](https://money.allwomenstalk.com/reasons-why-debt-is-bad-for-you/)
 - [maxed out credit card outfit](https://money.allwomenstalk.com/types-of-people-who-should-avoid-credit-cards/)
-- [how to live on half your income](https://money.allwomenstalk.com/single-here-are-ways-to-live-off-half-your-income/)
 - [once you know how to ____________ money, your mone...](https://money.allwomenstalk.com/ways-to-stop-letting-money-control-your-life/)
-- [fix inherit amazing](https://money.allwomenstalk.com/ways-to-improve-your-life-when-you-inherit-money/)
-- [spending personality](https://money.allwomenstalk.com/things-your-credit-card-says-about-your-spending-personality/)
 - [cash money & marvelous](https://money.allwomenstalk.com/money-mantras-you-need-to-adopt-in/)
 - [why credit matters](https://money.allwomenstalk.com/situations-when-your-credit-matters-the-most/)
 - [credit knowledge experts](https://money.allwomenstalk.com/clueless-about-credit-tips-to-boost-your-knowledge/)
+- [spending personality](https://money.allwomenstalk.com/things-your-credit-card-says-about-your-spending-personality/)
+- [why debt is bad](https://money.allwomenstalk.com/reasons-why-debt-is-bad-for-you/)
+- [how to live on half your income](https://money.allwomenstalk.com/single-here-are-ways-to-live-off-half-your-income/)
 - [signs of a frugal person](https://money.allwomenstalk.com/obvious-signs-youre-becoming-less-frugal-with-your-money/)
+- [fix inherit amazing](https://money.allwomenstalk.com/ways-to-improve-your-life-when-you-inherit-money/)
 - [7 Ways to Be Smart when Borrowing Money for Colleg...](https://money.allwomenstalk.com/ways-to-be-smart-when-borrowing-money-for-college/)
 - [7 Steps to Improve Your Finances ...](https://allwomenstalk.com/7-steps-to-improve-your-finances/)
 

@@ -44,16 +44,16 @@ What steps have you taken to earn additional cash?
 
 ## Related Posts
 
-- [debt myths](https://money.allwomenstalk.com/money-myths-that-keep-you-in-debt/)
-- [psychological benefits of paying off debt](https://money.allwomenstalk.com/common-mental-barriers-to-paying-off-debt/)
 - [financial moves for stay-at-home parent](https://money.allwomenstalk.com/financial-moves-before-becoming-a-stay-at-home-parent/)
-- [credit card related questions](https://money.allwomenstalk.com/important-questions-to-ask-when-applying-for-a-credit-card/)
-- [how to gain knowledge in finance](https://money.allwomenstalk.com/best-ways-to-improve-your-financial-knowledge/)
-- [needs work credit score](https://money.allwomenstalk.com/possible-signs-that-your-credit-score-needs-work/)
-- [dealing with student loan debt](https://money.allwomenstalk.com/strategies-for-dealing-with-student-loan-debt/)
-- [don't teach your child to be rich](https://money.allwomenstalk.com/things-that-could-happen-if-you-dont-teach-your-kids-about-money/)
-- [financial advice for new graduates](https://money.allwomenstalk.com/savvy-and-simple-financial-tips-for-new-graduates/)
 - [ways to confess](https://money.allwomenstalk.com/ways-to-confess-money-problems-to-your-partner/)
+- [how to gain knowledge in finance](https://money.allwomenstalk.com/best-ways-to-improve-your-financial-knowledge/)
+- [dealing with student loan debt](https://money.allwomenstalk.com/strategies-for-dealing-with-student-loan-debt/)
+- [psychological benefits of paying off debt](https://money.allwomenstalk.com/common-mental-barriers-to-paying-off-debt/)
+- [financial advice for new graduates](https://money.allwomenstalk.com/savvy-and-simple-financial-tips-for-new-graduates/)
+- [debt myths](https://money.allwomenstalk.com/money-myths-that-keep-you-in-debt/)
+- [needs work credit score](https://money.allwomenstalk.com/possible-signs-that-your-credit-score-needs-work/)
+- [don't teach your child to be rich](https://money.allwomenstalk.com/things-that-could-happen-if-you-dont-teach-your-kids-about-money/)
+- [credit card related questions](https://money.allwomenstalk.com/important-questions-to-ask-when-applying-for-a-credit-card/)
 - [7 Ways to Earn Extra Money for a Big Goal ...](https://lifestyle.allwomenstalk.com/ways-to-earn-extra-money-for-a-big-goal/)
 - [7 Sure Ways to save Money ...](https://allwomenstalk.com/7-sure-ways-to-save-money/)
 

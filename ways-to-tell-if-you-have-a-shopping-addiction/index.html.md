@@ -42,16 +42,16 @@ I love shopping as much as the next girl. I’ve had to be careful not to let it
 
 ## Related Posts
 
-- [how do you know it's time to change jobs](https://lifestyle.allwomenstalk.com/signs-its-time-to-change-your-job/)
 - [new page of life meaning](https://inspiration.allwomenstalk.com/signs-its-time-to-start-a-new-chapter-in-your-life/)
-- [signs of bad company friends](https://lifestyle.allwomenstalk.com/warning-signs-you-are-in-bad-company-you-should-know-about/)
-- [اذا شك هل هو مني أو مذي بعد الاحتلام](https://lifestyle.allwomenstalk.com/signs-that-you-need-to-make-a-change-in-your-life/)
-- [how to know if you love your job](https://lifestyle.allwomenstalk.com/very-telling-signs-you-love-your-job/)
 - [signs there is no growth at work](https://lifestyle.allwomenstalk.com/crucial-signs-youve-outgrown-your-job/)
-- [when to get rid of old clothes](https://fashion.allwomenstalk.com/signs-its-time-to-get-rid-of-old-clothes/)
-- [signs of a dead end job and what to do about it](https://money.allwomenstalk.com/very-obvious-signs-you-are-stuck-in-a-dead-end-job/)
 - [ipad addiction](https://lifestyle.allwomenstalk.com/signs-you-are-addicted-to-your-ipad/)
+- [how to know if you love your job](https://lifestyle.allwomenstalk.com/very-telling-signs-you-love-your-job/)
+- [how do you know it's time to change jobs](https://lifestyle.allwomenstalk.com/signs-its-time-to-change-your-job/)
+- [signs of a dead end job and what to do about it](https://money.allwomenstalk.com/very-obvious-signs-you-are-stuck-in-a-dead-end-job/)
 - [signs of a bad company](https://lifestyle.allwomenstalk.com/signs-you-work-for-a-bad-company/)
+- [signs of bad company friends](https://lifestyle.allwomenstalk.com/warning-signs-you-are-in-bad-company-you-should-know-about/)
+- [when to get rid of old clothes](https://fashion.allwomenstalk.com/signs-its-time-to-get-rid-of-old-clothes/)
+- [اذا شك هل هو مني أو مذي بعد الاحتلام](https://lifestyle.allwomenstalk.com/signs-that-you-need-to-make-a-change-in-your-life/)
 - [The Late Show with David Letterman's Top Ten Signs...](https://allwomenstalk.com/the-late-show-with-david-lettermans-top-ten-signs-youre-a-shopaholic/)
 - [8 Ways to Tell You're a Shopaholic ...](https://allwomenstalk.com/8-ways-to-tell-youre-a-shopaholic/)
 

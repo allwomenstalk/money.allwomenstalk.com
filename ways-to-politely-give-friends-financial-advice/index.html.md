@@ -42,16 +42,16 @@ Understandably, it's hard to sit back and watch your friends make unwise financi
 
 ## Related Posts
 
-- [freeloading friend](https://money.allwomenstalk.com/best-ways-to-deal-with-a-moocher/)
+- [what can i buy with credit](https://money.allwomenstalk.com/purchases-you-should-always-make-with-a-credit-card/)
 - [why have a student bank account](https://teen.allwomenstalk.com/reasons-why-you-need-to-open-a-student-bank-account/)
-- [maximizing credit card rewards](https://money.allwomenstalk.com/simple-ways-to-maximize-credit-card-rewards/)
+- [how to be financially independent in college](https://money.allwomenstalk.com/ways-to-achieve-financial-independence-after-graduating-college/)
 - [ask to borrow money](https://money.allwomenstalk.com/questions-to-ask-before-lending-your-friends-money/)
 - [collecting money in the workplace](https://money.allwomenstalk.com/hints-for-how-to-avoid-money-collections-at-work/)
 - [best paying jobs for teens](https://money.allwomenstalk.com/ways-to-make-money-if-youre-too-young-for-a-job/)
-- [how does a young person get a credit card?](https://money.allwomenstalk.com/reasons-why-youre-too-young-for-a-credit-card/)
-- [what can i buy with credit](https://money.allwomenstalk.com/purchases-you-should-always-make-with-a-credit-card/)
-- [how to be financially independent in college](https://money.allwomenstalk.com/ways-to-achieve-financial-independence-after-graduating-college/)
 - [how to avoid bad credit](https://money.allwomenstalk.com/dos-and-donts-when-you-have-poor-credit/)
+- [freeloading friend](https://money.allwomenstalk.com/best-ways-to-deal-with-a-moocher/)
+- [how does a young person get a credit card?](https://money.allwomenstalk.com/reasons-why-youre-too-young-for-a-credit-card/)
+- [maximizing credit card rewards](https://money.allwomenstalk.com/simple-ways-to-maximize-credit-card-rewards/)
 - [7 Steps to Improve Your Finances ...](https://allwomenstalk.com/7-steps-to-improve-your-finances/)
 - [7 Tips for Budgeting Your Finances ...](https://allwomenstalk.com/7-tips-for-budgeting-your-finances/)
 

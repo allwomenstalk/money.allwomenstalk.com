@@ -42,16 +42,16 @@ Going on business trips alone can be tiring and lonely. But with your family alo
 
 ## Related Posts
 
+- [our first getaway](https://travel.allwomenstalk.com/tips-for-your-first-vacation-as-a-couple/)
 - [what cruise line offers free alcohol](https://travel.allwomenstalk.com/ways-to-score-a-free-drink-on-your-travels/)
-- [hotel room upgrades](https://travel.allwomenstalk.com/ways-to-get-a-hotel-room-upgrade-on-your-travels-this-year/)
-- [what are the qualifications for cabin crew](https://travel.allwomenstalk.com/general-requirements-to-be-cabin-crew/)
+- [mini vacay](https://travel.allwomenstalk.com/ways-to-turn-a-business-trip-into-a-mini-vacation/)
 - [idyllic holidays](https://travel.allwomenstalk.com/ways-to-bring-paradise-home-after-an-idyllic-vacation/)
-- [how to attract tourists](https://travel.allwomenstalk.com/ways-to-be-a-good-tourist/)
+- [hotel room upgrades](https://travel.allwomenstalk.com/ways-to-get-a-hotel-room-upgrade-on-your-travels-this-year/)
+- [hotel discount hacks](https://money.allwomenstalk.com/hotel-hacks-to-help-you-save-on-your-next-trip/)
 - [must haves for honeymoon](https://wedding.allwomenstalk.com/honeymoon-essentials-you-cannot-forget-to-pack/)
 - [easy airport](https://travel.allwomenstalk.com/tips-for-a-smooth-and-easy-airport-experience/)
-- [our first getaway](https://travel.allwomenstalk.com/tips-for-your-first-vacation-as-a-couple/)
-- [mini vacay](https://travel.allwomenstalk.com/ways-to-turn-a-business-trip-into-a-mini-vacation/)
-- [hotel discount hacks](https://money.allwomenstalk.com/hotel-hacks-to-help-you-save-on-your-next-trip/)
+- [what are the qualifications for cabin crew](https://travel.allwomenstalk.com/general-requirements-to-be-cabin-crew/)
+- [how to attract tourists](https://travel.allwomenstalk.com/ways-to-be-a-good-tourist/)
 - [7 Tips for Travelling with Children ...](https://travel.allwomenstalk.com/tips-for-travelling-with-children/)
 - [7 Tips on Protecting Your Family ...](https://parenting.allwomenstalk.com/7-tips-on-protecting-your-family/)
 

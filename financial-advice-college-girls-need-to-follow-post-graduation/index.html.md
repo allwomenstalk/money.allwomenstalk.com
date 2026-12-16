@@ -50,16 +50,16 @@ What was your favorite piece of advice for achieving financial freedom post grad
 
 ## Related Posts
 
-- [freshmans nerve](https://teen.allwomenstalk.com/tips-to-survive-high-school/)
-- [how to get back into study mode](https://lifestyle.allwomenstalk.com/tips-to-prepare-for-school/)
-- [interesting articles for college students](https://lifestyle.allwomenstalk.com/tips-for-girls-starting-college/)
-- [college student working](https://lifestyle.allwomenstalk.com/the-reality-of-balancing-study-and-a-job-at-college/)
-- [dress tips to stand out](https://teen.allwomenstalk.com/ways-to-stand-out-on-the-first-day-of-school/)
-- [what is freshers flu](https://health.allwomenstalk.com/ways-to-avoid-freshers-flu/)
-- [best life hacks for students](https://lifestyle.allwomenstalk.com/college-life-hacks/)
-- [things to do before going back to college](https://lifestyle.allwomenstalk.com/things-to-do-before-going-back-to-college/)
 - [hottest college majors](https://lifestyle.allwomenstalk.com/ways-to-get-the-most-out-of-college/)
+- [best life hacks for students](https://lifestyle.allwomenstalk.com/college-life-hacks/)
+- [college student working](https://lifestyle.allwomenstalk.com/the-reality-of-balancing-study-and-a-job-at-college/)
+- [freshmans nerve](https://teen.allwomenstalk.com/tips-to-survive-high-school/)
+- [dress tips to stand out](https://teen.allwomenstalk.com/ways-to-stand-out-on-the-first-day-of-school/)
+- [things to do before going back to college](https://lifestyle.allwomenstalk.com/things-to-do-before-going-back-to-college/)
 - [business essay writing tips](https://lifestyle.allwomenstalk.com/how-to-write-a-business-essay/)
+- [interesting articles for college students](https://lifestyle.allwomenstalk.com/tips-for-girls-starting-college/)
+- [what is freshers flu](https://health.allwomenstalk.com/ways-to-avoid-freshers-flu/)
+- [how to get back into study mode](https://lifestyle.allwomenstalk.com/tips-to-prepare-for-school/)
 - [10 Tips and Tricks Every Modern Girl Should Master...](https://lifestyle.allwomenstalk.com/tips-and-tricks-every-modern-girl-should-master/)
 - [9 Money Tips for Women in Their 20s ...](https://money.allwomenstalk.com/money-tips-for-women-in-their-20s/)
 

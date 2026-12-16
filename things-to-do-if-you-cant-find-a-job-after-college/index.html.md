@@ -42,15 +42,15 @@ The competition is tough, and for many graduates, it can take as long as six mon
 
 ## Related Posts
 
+- [high school myths](https://lifestyle.allwomenstalk.com/high-school-myths-you-should-debunk-today/)
 - [why school is not important](https://parenting.allwomenstalk.com/important-things-students-are-not-taught-in-high-school/)
-- [don't know what to study in college](https://lifestyle.allwomenstalk.com/smart-tips-for-choosing-a-college-major-that-wont-drive-you-insane/)
+- [have a great semester](https://lifestyle.allwomenstalk.com/must-have-back-to-school-essentials-for-a-great-semester/)
+- [bad time dp](https://lifestyle.allwomenstalk.com/types-of-days-youll-have-in-college/)
+- [dealing with homesickness in college](https://lifestyle.allwomenstalk.com/ways-to-cope-with-college-life-when-you-get-homesick/)
 - [is life hard after high school](https://lifestyle.allwomenstalk.com/things-you-dont-think-will-happen-after-high-school-but-they-will/)
 - [hire a private tutor](https://parenting.allwomenstalk.com/things-to-consider-when-hiring-a-private-tutor/)
-- [dealing with homesickness in college](https://lifestyle.allwomenstalk.com/ways-to-cope-with-college-life-when-you-get-homesick/)
-- [bad time dp](https://lifestyle.allwomenstalk.com/types-of-days-youll-have-in-college/)
-- [high school myths](https://lifestyle.allwomenstalk.com/high-school-myths-you-should-debunk-today/)
 - [what should i do before school starts](https://lifestyle.allwomenstalk.com/important-things-you-must-do-before-school-starts/)
-- [have a great semester](https://lifestyle.allwomenstalk.com/must-have-back-to-school-essentials-for-a-great-semester/)
+- [don't know what to study in college](https://lifestyle.allwomenstalk.com/smart-tips-for-choosing-a-college-major-that-wont-drive-you-insane/)
 - [reasons for attending college](https://travel.allwomenstalk.com/reasons-why-you-should-consider-going-to-college-out-of-state/)
 - [10 Tips on Finding a Job ...](https://allwomenstalk.com/10-tips-on-finding-a-job/)
 - [7 Things to do after Your High School Graduation ....](https://allwomenstalk.com/7-things-to-do-after-graduation/)

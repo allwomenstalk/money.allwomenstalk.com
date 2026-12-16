@@ -34,16 +34,16 @@ With some foresight and care, Christmas 2018 should be affordable and still be a
 
 ## Related Posts
 
-- [Couponing is Not Just for Poor Girls ...](https://money.allwomenstalk.com/couponing-is-not-just-for-poor-girls/)
-- [How to Throw an Awesome Holiday Party on the Cheap...](https://lifestyle.allwomenstalk.com/how-to-throw-an-awesome-holiday-party-on-the-cheap/)
-- [10 Ways to save Money on Dining out ...](https://money.allwomenstalk.com/ways-to-save-money-on-dining-out/)
-- [how to save money as a student](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
-- [6 Easy Ways to Budget ...](https://money.allwomenstalk.com/easy-ways-to-budget/)
 - [Things You Are Wasting Money on ...](https://money.allwomenstalk.com/things-you-are-wasting-money-on/)
-- [7 Essential Tips for Saving Money Every Independen...](https://money.allwomenstalk.com/essential-tips-for-saving-money/)
 - [5 Questions to Ask Yourself before You Buy if You'...](https://money.allwomenstalk.com/questions-to-ask-yourself-before-you-buy-if-youre-trying-to-save-money/)
+- [7 Essential Tips for Saving Money Every Independen...](https://money.allwomenstalk.com/essential-tips-for-saving-money/)
+- [10 Ways to save Money on Dining out ...](https://money.allwomenstalk.com/ways-to-save-money-on-dining-out/)
+- [Couponing is Not Just for Poor Girls ...](https://money.allwomenstalk.com/couponing-is-not-just-for-poor-girls/)
 - [free coupon in the mail](https://money.allwomenstalk.com/how-to-get-free-coupons-in-the-mail/)
+- [How to Throw an Awesome Holiday Party on the Cheap...](https://lifestyle.allwomenstalk.com/how-to-throw-an-awesome-holiday-party-on-the-cheap/)
+- [how to save money as a student](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
 - [fall budget](https://lifestyle.allwomenstalk.com/fall-on-a-budget-what-you-should-save-for/)
+- [6 Easy Ways to Budget ...](https://money.allwomenstalk.com/easy-ways-to-budget/)
 - [8 Tips on Saving Money for Christmas ...](https://allwomenstalk.com/8-tips-on-saving-money-for-christmas/)
 - [10 Ways to save Money This Holiday Season …](https://allwomenstalk.com/10-ways-to-save-money-this-holiday-season/)
 

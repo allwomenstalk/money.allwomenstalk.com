@@ -24,16 +24,16 @@ Good luck and thank you for watching!
 
 ## Related Posts
 
-- [financial basics everyone should know](https://money.allwomenstalk.com/basics-of-finance-everyone-should-know/)
+- [small mistakes big consequences](https://money.allwomenstalk.com/small-financial-mistakes-with-big-consequences/)
+- [out-of-pocket expenses](https://health.allwomenstalk.com/what-do-out-of-pocket-expenses-mean/)
 - ["help paying off debt"](https://money.allwomenstalk.com/need-help-paying-off-debt-on-a-low-income-check-this-out/)
-- [think of 3 important decisions you will make that ...](https://money.allwomenstalk.com/the-most-important-financial-decisions-you-will-make-in-your-life/)
 - [personal finance for college students](https://money.allwomenstalk.com/useful-personal-finance-lessons-for-college-students/)
+- [paid surveys for women](https://money.allwomenstalk.com/try-these-paid-surveys-to-make-some-extra-cash/)
+- [financial basics everyone should know](https://money.allwomenstalk.com/basics-of-finance-everyone-should-know/)
 - [non mortgage installment loan example](https://money.allwomenstalk.com/what-are-installment-loans/)
 - [how much profit do dealerships make on used cars](https://allwomenstalk.com/what-is-the-dealer-markup-on-used-cars/)
-- [paid surveys for women](https://money.allwomenstalk.com/try-these-paid-surveys-to-make-some-extra-cash/)
-- [out-of-pocket expenses](https://health.allwomenstalk.com/what-do-out-of-pocket-expenses-mean/)
+- [think of 3 important decisions you will make that ...](https://money.allwomenstalk.com/the-most-important-financial-decisions-you-will-make-in-your-life/)
 - [advice from billionaires](https://money.allwomenstalk.com/advice-to-graduates-from-billionaires/)
-- [small mistakes big consequences](https://money.allwomenstalk.com/small-financial-mistakes-with-big-consequences/)
 - [5 Tips on Making Money with Your Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-money-with-your-garden/)
 - [50 Best Ways to Make Money ...](https://lifestyle.allwomenstalk.com/best-ways-to-make-money/)
 

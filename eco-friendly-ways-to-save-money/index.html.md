@@ -131,15 +131,15 @@ Time to fess up girlies! How many of these eco-friendly ways to save money do yo
 ## Related Posts
 
 - [where can we get organic food](https://food.allwomenstalk.com/tips-for-eating-organic-on-a-budget/)
-- [cheapest ingredients](https://food.allwomenstalk.com/budget-friendly-alternatives-to-expensive-ingredients/)
-- [monthly food budget 2 adults](https://food.allwomenstalk.com/ways-to-make-a-realistic-food-budget/)
-- [practical money saving tips](https://money.allwomenstalk.com/practical-ways-to-save-money-more-efficiently/)
 - [how to cut down on packaging waste](https://lifestyle.allwomenstalk.com/simple-ways-to-cut-down-on-packaging-when-you-shop/)
-- [does dollar general sell honey](https://money.allwomenstalk.com/top-things-to-buy-at-dollar-general-to-save-time-and-money/)
-- [lavish lifestyle examples](https://money.allwomenstalk.com/ways-to-save-money-and-still-live-a-lavish-lifestyle/)
-- [what's a sample sale](https://fashion.allwomenstalk.com/helpful-tips-for-shopping-sample-sales/)
 - [shopping rules](https://lifestyle.allwomenstalk.com/smart-things-to-do-before-you-go-shopping/)
+- [lavish lifestyle examples](https://money.allwomenstalk.com/ways-to-save-money-and-still-live-a-lavish-lifestyle/)
+- [does dollar general sell honey](https://money.allwomenstalk.com/top-things-to-buy-at-dollar-general-to-save-time-and-money/)
+- [practical money saving tips](https://money.allwomenstalk.com/practical-ways-to-save-money-more-efficiently/)
+- [what's a sample sale](https://fashion.allwomenstalk.com/helpful-tips-for-shopping-sample-sales/)
+- [cheapest ingredients](https://food.allwomenstalk.com/budget-friendly-alternatives-to-expensive-ingredients/)
 - [turquoise kitchen appliances](https://money.allwomenstalk.com/fabulous-kitchen-appliances-every-woman-needs-to-save-money/)
+- [monthly food budget 2 adults](https://food.allwomenstalk.com/ways-to-make-a-realistic-food-budget/)
 - [10 Ways to save Money by Being Frugal ...](https://money.allwomenstalk.com/ways-to-save-money-by-being-frugal/)
 - [8 Smart Tips on How to save Money ...](https://money.allwomenstalk.com/smart-tips-on-how-to-save-money/)
 

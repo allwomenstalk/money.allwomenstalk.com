@@ -42,16 +42,16 @@ Truthfully, your rich friends are just like you. They may not deal with a lot of
 
 ## Related Posts
 
-- [excuses to get money from parents](https://money.allwomenstalk.com/bad-excuses-that-can-wreck-your-finances/)
-- [7 reasons to check your credit report](https://money.allwomenstalk.com/excellent-reasons-to-check-your-credit-today/)
 - [ways to increase your credit rating](https://money.allwomenstalk.com/ways-to-improve-your-credit-rating/)
-- [what they don't teach you about money](https://money.allwomenstalk.com/things-your-parents-didnt-teach-you-about-money/)
-- [financial buddy reviews](https://money.allwomenstalk.com/things-to-look-for-in-a-financial-buddy/)
-- [personal loan mistakes](https://money.allwomenstalk.com/common-loans-mistakes-you-should-not-make/)
-- [homebudget with sync](https://apps.allwomenstalk.com/fantastic-apps-for-personal-finance-and-budgeting/)
+- [7 reasons to check your credit report](https://money.allwomenstalk.com/excellent-reasons-to-check-your-credit-today/)
 - [how to separate business and personal finances](https://money.allwomenstalk.com/ways-to-run-your-personal-finances-like-a-business/)
 - [used car buying mistakes](https://lifestyle.allwomenstalk.com/car-buying-mistakes-and-how-to-avoid-them/)
 - [best credit card for lifestyle](https://money.allwomenstalk.com/best-credit-cards-for-different-lifestyles/)
+- [homebudget with sync](https://apps.allwomenstalk.com/fantastic-apps-for-personal-finance-and-budgeting/)
+- [personal loan mistakes](https://money.allwomenstalk.com/common-loans-mistakes-you-should-not-make/)
+- [financial buddy reviews](https://money.allwomenstalk.com/things-to-look-for-in-a-financial-buddy/)
+- [what they don't teach you about money](https://money.allwomenstalk.com/things-your-parents-didnt-teach-you-about-money/)
+- [excuses to get money from parents](https://money.allwomenstalk.com/bad-excuses-that-can-wreck-your-finances/)
 - [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
 - [7 Things That No-One Told You about Getting Older ...](https://allwomenstalk.com/7-things-that-no-one-told-you-about-getting-older/)
 

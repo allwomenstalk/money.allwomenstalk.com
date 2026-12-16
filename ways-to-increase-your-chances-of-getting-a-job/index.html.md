@@ -42,15 +42,15 @@ I hope these tips on ways to increase your chances of getting that job helps you
 
 ## Related Posts
 
+- [bad first week at new job](https://money.allwomenstalk.com/helpful-tips-for-surviving-the-first-week-at-a-new-job/)
+- [how to get exposure](https://money.allwomenstalk.com/useful-tips-for-increasing-your-professional-visibility-and-exposure/)
+- [what to say when you want a job](https://money.allwomenstalk.com/things-to-say-in-a-job-interview/)
+- [how to make your business look more professional](https://lifestyle.allwomenstalk.com/tips-to-make-your-business-look-more-professional/)
+- [types of work people do](https://lifestyle.allwomenstalk.com/types-of-people-you-find-in-the-work-office/)
 - [better career prospects](https://lifestyle.allwomenstalk.com/ways-to-boost-your-career-prospects/)
 - [chat with boss](https://money.allwomenstalk.com/ways-to-talk-with-your-boss-about-your-future/)
-- [how to get exposure](https://money.allwomenstalk.com/useful-tips-for-increasing-your-professional-visibility-and-exposure/)
-- [types of work people do](https://lifestyle.allwomenstalk.com/types-of-people-you-find-in-the-work-office/)
-- [how to make your business look more professional](https://lifestyle.allwomenstalk.com/tips-to-make-your-business-look-more-professional/)
-- [10 common time management mistakes](https://lifestyle.allwomenstalk.com/of-the-most-common-time-management-mistakes/)
-- [what to say when you want a job](https://money.allwomenstalk.com/things-to-say-in-a-job-interview/)
-- [bad first week at new job](https://money.allwomenstalk.com/helpful-tips-for-surviving-the-first-week-at-a-new-job/)
 - [no source of income](https://money.allwomenstalk.com/best-tips-for-surviving-if-youre-out-of-work/)
+- [10 common time management mistakes](https://lifestyle.allwomenstalk.com/of-the-most-common-time-management-mistakes/)
 - [scott gerber](https://money.allwomenstalk.com/things-scott-gerber-says-about-working-for-yourself/)
 - [7 Tips on Applying for a Job ...](https://parenting.allwomenstalk.com/7-tips-on-applying-for-a-job/)
 - [7 Ways to Prepare for a Job Interview ...](https://allwomenstalk.com/7-ways-to-prepare-for-a-job-interview/)

@@ -102,15 +102,15 @@ What savvy shopping tips do you have?
 
 ## Related Posts
 
-- [black friday shopping tips](https://money.allwomenstalk.com/savvy-shopping-tips-for-a-successful-black-friday-excursion/)
-- [semiannual sale](https://money.allwomenstalk.com/annual-sales-to-start-saving-up-for/)
-- [how to save up money for a phone](https://money.allwomenstalk.com/how-to-save-big-money-on-your-cell-phone-bill/)
 - [online shopping save money](https://money.allwomenstalk.com/ways-to-save-money-for-girls-who-love-online-shopping/)
+- [semiannual sale](https://money.allwomenstalk.com/annual-sales-to-start-saving-up-for/)
 - [ulta online store](https://makeup.allwomenstalk.com/genius-tips-to-save-you-money-when-shopping-at-ulta/)
-- [examples of time savers](https://lifestyle.allwomenstalk.com/simple-time-savers-to-help-you-save-your-day/)
-- [save money on textbooks](https://money.allwomenstalk.com/remarkable-ways-to-save-money-on-textbooks-every-college-student-should-know/)
-- [save money better girls are coming](https://money.allwomenstalk.com/hacks-to-save-money-at-starbucks-for-girls-who-are-trying-to-save/)
+- [how to save up money for a phone](https://money.allwomenstalk.com/how-to-save-big-money-on-your-cell-phone-bill/)
 - [thrifting hacks](https://money.allwomenstalk.com/shopping-hacks/)
+- [examples of time savers](https://lifestyle.allwomenstalk.com/simple-time-savers-to-help-you-save-your-day/)
+- [black friday shopping tips](https://money.allwomenstalk.com/savvy-shopping-tips-for-a-successful-black-friday-excursion/)
+- [save money better girls are coming](https://money.allwomenstalk.com/hacks-to-save-money-at-starbucks-for-girls-who-are-trying-to-save/)
+- [save money on textbooks](https://money.allwomenstalk.com/remarkable-ways-to-save-money-on-textbooks-every-college-student-should-know/)
 - [tight wallet](https://diy.allwomenstalk.com/budget-holiday-decor-tips-for-girls-with-a-tight-wallet/)
 - [10 Ways to Reduce Your Spending While Shopping ...](https://money.allwomenstalk.com/ways-to-reduce-your-spending-while-shopping/)
 - [7 Tips on Saving Money on Clothes ...](https://allwomenstalk.com/7-tips-on-saving-money-on-clothes/)

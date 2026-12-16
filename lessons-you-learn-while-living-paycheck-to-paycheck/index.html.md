@@ -42,16 +42,16 @@ There's no reason to feel ashamed or embarrassed if you're living paycheck to pa
 
 ## Related Posts
 
-- [credit knowledge experts](https://money.allwomenstalk.com/clueless-about-credit-tips-to-boost-your-knowledge/)
-- [how to live on half your income](https://money.allwomenstalk.com/single-here-are-ways-to-live-off-half-your-income/)
-- [why debt is bad](https://money.allwomenstalk.com/reasons-why-debt-is-bad-for-you/)
+- [where can i get help with money](https://money.allwomenstalk.com/tips-on-asking-for-financial-help/)
+- [maxed out credit card outfit](https://money.allwomenstalk.com/types-of-people-who-should-avoid-credit-cards/)
 - [signs of a frugal person](https://money.allwomenstalk.com/obvious-signs-youre-becoming-less-frugal-with-your-money/)
+- [credit knowledge experts](https://money.allwomenstalk.com/clueless-about-credit-tips-to-boost-your-knowledge/)
+- [once you know how to ____________ money, your mone...](https://money.allwomenstalk.com/ways-to-stop-letting-money-control-your-life/)
+- [spending personality](https://money.allwomenstalk.com/things-your-credit-card-says-about-your-spending-personality/)
 - [cash money & marvelous](https://money.allwomenstalk.com/money-mantras-you-need-to-adopt-in/)
 - [why credit matters](https://money.allwomenstalk.com/situations-when-your-credit-matters-the-most/)
-- [spending personality](https://money.allwomenstalk.com/things-your-credit-card-says-about-your-spending-personality/)
-- [maxed out credit card outfit](https://money.allwomenstalk.com/types-of-people-who-should-avoid-credit-cards/)
-- [once you know how to ____________ money, your mone...](https://money.allwomenstalk.com/ways-to-stop-letting-money-control-your-life/)
-- [where can i get help with money](https://money.allwomenstalk.com/tips-on-asking-for-financial-help/)
+- [how to live on half your income](https://money.allwomenstalk.com/single-here-are-ways-to-live-off-half-your-income/)
+- [why debt is bad](https://money.allwomenstalk.com/reasons-why-debt-is-bad-for-you/)
 - [7 Tips on Saving Money ...](https://allwomenstalk.com/7-tips-on-saving-money/)
 - [7 Tips for Budgeting Your Finances ...](https://allwomenstalk.com/7-tips-for-budgeting-your-finances/)
 

@@ -46,16 +46,16 @@ Choosing a home is exciting, but it will also affect your life in many ways. So 
 
 ## Related Posts
 
-- [furnish anything](https://lifestyle.allwomenstalk.com/ways-to-furnish-your-first-home-for-free/)
-- [advantages and disadvantages of living with your p...](https://lifestyle.allwomenstalk.com/benefits-of-living-with-parents-instead-of-dorming/)
 - [pros and cons of moving in together](https://love.allwomenstalk.com/pros-cons-of-moving-in-before-marriage/)
-- [questions to ask roomates](https://lifestyle.allwomenstalk.com/essential-questions-to-ask-prospective-roommates/)
-- [all my roommates live](https://lifestyle.allwomenstalk.com/tips-for-living-with-roommates-without-killing-them/)
-- [what percentage is house poor](https://money.allwomenstalk.com/practical-things-to-do-if-youre-house-poor/)
-- [i'm in love with my roommate](https://love.allwomenstalk.com/tips-on-dealing-with-a-crush-on-your-roommate/)
 - [moving out of my parents house](https://lifestyle.allwomenstalk.com/tips-when-moving-out-of-your-parents-house/)
-- [live by your own](https://money.allwomenstalk.com/incredible-ways-to-live-alone-without-going-broke/)
 - [things to look for in a roommate](https://lifestyle.allwomenstalk.com/crucial-things-to-consider-when-youre-choosing-a-roommate/)
+- [live by your own](https://money.allwomenstalk.com/incredible-ways-to-live-alone-without-going-broke/)
+- [i'm in love with my roommate](https://love.allwomenstalk.com/tips-on-dealing-with-a-crush-on-your-roommate/)
+- [all my roommates live](https://lifestyle.allwomenstalk.com/tips-for-living-with-roommates-without-killing-them/)
+- [questions to ask roomates](https://lifestyle.allwomenstalk.com/essential-questions-to-ask-prospective-roommates/)
+- [advantages and disadvantages of living with your p...](https://lifestyle.allwomenstalk.com/benefits-of-living-with-parents-instead-of-dorming/)
+- [furnish anything](https://lifestyle.allwomenstalk.com/ways-to-furnish-your-first-home-for-free/)
+- [what percentage is house poor](https://money.allwomenstalk.com/practical-things-to-do-if-youre-house-poor/)
 - [8 Points to Remember when Choosing a House ...](https://allwomenstalk.com/8-points-to-remember-when-choosing-a-house/)
 - [7 Tips on Buying a New Car ...](https://allwomenstalk.com/7-tips-on-buying-a-new-car/)
 

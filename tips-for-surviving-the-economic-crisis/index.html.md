@@ -50,16 +50,16 @@ There's no doubt that we're all in for a tough few years, but **surviving the ec
 
 ## Related Posts
 
-- [7 Ways to Create a Budget ...](https://money.allwomenstalk.com/ways-to-create-a-budget/)
 - [how to avoid financial scams](https://money.allwomenstalk.com/ways-to-avoid-financial-scams-and-fraud/)
 - [9 Ways to Repair Your Credit Score ...](https://money.allwomenstalk.com/ways-to-repair-your-credit-score/)
-- [essential credit card](https://money.allwomenstalk.com/essential-credit-management-rules-for-young-credit-card-holders/)
 - [how to lend money to others smart](https://money.allwomenstalk.com/ways-to-be-smart-when-borrowing-money-for-college/)
-- [7 Tips to Pay off Student Loans ...](https://money.allwomenstalk.com/tips-to-pay-off-student-loans/)
-- [8 Financial Products That Are a Waste of Money ...](https://money.allwomenstalk.com/financial-products-that-are-a-waste-of-money/)
-- [7 Essential Factors to Consider before Making Thos...](https://money.allwomenstalk.com/essential-factors-to-consider-before-making-those-hefty-balance-transfers/)
+- [7 Ways to Create a Budget ...](https://money.allwomenstalk.com/ways-to-create-a-budget/)
 - [7 Ways to Prep for Tax Time ...](https://money.allwomenstalk.com/ways-to-prep-for-tax-time/)
+- [essential credit card](https://money.allwomenstalk.com/essential-credit-management-rules-for-young-credit-card-holders/)
 - [10 Legally Permissible Ways to Prevent Foreclosure...](https://money.allwomenstalk.com/legally-permissible-ways-to-prevent-foreclosure/)
+- [7 Essential Factors to Consider before Making Thos...](https://money.allwomenstalk.com/essential-factors-to-consider-before-making-those-hefty-balance-transfers/)
+- [8 Financial Products That Are a Waste of Money ...](https://money.allwomenstalk.com/financial-products-that-are-a-waste-of-money/)
+- [7 Tips to Pay off Student Loans ...](https://money.allwomenstalk.com/tips-to-pay-off-student-loans/)
 - [10 Ways to save Money by Being Frugal ...](https://money.allwomenstalk.com/ways-to-save-money-by-being-frugal/)
 - [8 Smart Tips on How to save Money ...](https://money.allwomenstalk.com/smart-tips-on-how-to-save-money/)
 

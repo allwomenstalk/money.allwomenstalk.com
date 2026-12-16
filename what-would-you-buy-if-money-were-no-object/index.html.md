@@ -213,16 +213,16 @@ So what would you buy if money were no object?
 
 ## Related Posts
 
-- [capsule wardrobe books](https://fashion.allwomenstalk.com/what-on-earth-is-a-capsule-wardrobe-and-why-do-you-need-to-try-it-asap/)
-- [what to do when the girl you like is taken](https://love.allwomenstalk.com/what-do-you-do-when-your-crush-is-taken/)
 - [someone with good values](https://inspiration.allwomenstalk.com/what-values-make-you-a-good-person/)
-- [hitguys](https://love.allwomenstalk.com/hot-guys-which-one-is-your-type/)
-- [worlds best jobs](https://money.allwomenstalk.com/are-these-the-best-jobs-in-the-world/)
-- [bored of my job but it pays well](https://money.allwomenstalk.com/do-you-really-hate-your-job-or-are-you-just-bored/)
-- [amulets of egypt](https://jewelry.allwomenstalk.com/how-much-do-you-know-about-ancient-egyptian-amulets/)
 - [cutting hair shorter](https://hair.allwomenstalk.com/is-it-time-to-cut-your-hair-short/)
+- [bored of my job but it pays well](https://money.allwomenstalk.com/do-you-really-hate-your-job-or-are-you-just-bored/)
 - [following footsteps](https://lifestyle.allwomenstalk.com/do-your-parents-want-you-to-follow-in-their-footsteps/)
+- [what to do when the girl you like is taken](https://love.allwomenstalk.com/what-do-you-do-when-your-crush-is-taken/)
 - [destined with you break up](https://love.allwomenstalk.com/are-you-destined-to-break-up/)
+- [amulets of egypt](https://jewelry.allwomenstalk.com/how-much-do-you-know-about-ancient-egyptian-amulets/)
+- [worlds best jobs](https://money.allwomenstalk.com/are-these-the-best-jobs-in-the-world/)
+- [capsule wardrobe books](https://fashion.allwomenstalk.com/what-on-earth-is-a-capsule-wardrobe-and-why-do-you-need-to-try-it-asap/)
+- [hitguys](https://love.allwomenstalk.com/hot-guys-which-one-is-your-type/)
 - [What do You Want for Thirty Bucks?](https://allwomenstalk.com/what-do-you-want-for-thirty-bucks/)
 - [9 Things Worth Spending on ...](https://allwomenstalk.com/10-things-worth-spending-on/)
 

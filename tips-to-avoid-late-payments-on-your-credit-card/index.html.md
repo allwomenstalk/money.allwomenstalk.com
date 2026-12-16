@@ -44,16 +44,16 @@ How do you stay on top of credit card payments?
 
 ## Related Posts
 
-- [dealing with student loan debt](https://money.allwomenstalk.com/strategies-for-dealing-with-student-loan-debt/)
+- [don't teach your child to be rich](https://money.allwomenstalk.com/things-that-could-happen-if-you-dont-teach-your-kids-about-money/)
 - [financial advice for new graduates](https://money.allwomenstalk.com/savvy-and-simple-financial-tips-for-new-graduates/)
 - [protect your family financial](https://money.allwomenstalk.com/important-ways-to-protect-your-family-financially/)
-- [financial moves for stay-at-home parent](https://money.allwomenstalk.com/financial-moves-before-becoming-a-stay-at-home-parent/)
-- [don't teach your child to be rich](https://money.allwomenstalk.com/things-that-could-happen-if-you-dont-teach-your-kids-about-money/)
-- [budget tools free online](https://money.allwomenstalk.com/free-budgeting-tools-to-keep-you-on-track/)
 - [what to do if you don't make enough money](https://money.allwomenstalk.com/doable-options-if-youre-not-earning-enough-money/)
-- [debt myths](https://money.allwomenstalk.com/money-myths-that-keep-you-in-debt/)
-- [needs work credit score](https://money.allwomenstalk.com/possible-signs-that-your-credit-score-needs-work/)
 - [psychological benefits of paying off debt](https://money.allwomenstalk.com/common-mental-barriers-to-paying-off-debt/)
+- [financial moves for stay-at-home parent](https://money.allwomenstalk.com/financial-moves-before-becoming-a-stay-at-home-parent/)
+- [dealing with student loan debt](https://money.allwomenstalk.com/strategies-for-dealing-with-student-loan-debt/)
+- [needs work credit score](https://money.allwomenstalk.com/possible-signs-that-your-credit-score-needs-work/)
+- [budget tools free online](https://money.allwomenstalk.com/free-budgeting-tools-to-keep-you-on-track/)
+- [debt myths](https://money.allwomenstalk.com/money-myths-that-keep-you-in-debt/)
 - [7 Essential Credit Management Rules for Young Cred...](https://money.allwomenstalk.com/essential-credit-management-rules-for-young-credit-card-holders/)
 - [7 Sensible Ways to Manage Your Credit Card ...](https://lifestyle.allwomenstalk.com/sensible-ways-to-manage-your-credit-card/)
 

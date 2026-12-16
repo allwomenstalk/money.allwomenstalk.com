@@ -42,16 +42,16 @@ Being financially jealous can drive a wedge between you and your friend, but it 
 
 ## Related Posts
 
-- [signs of being an introvert](https://lifestyle.allwomenstalk.com/absolutely-undeniable-signs-youre-an-introvert/)
-- [i'm feeling pretty intelligent right now](https://lifestyle.allwomenstalk.com/pretty-clear-signs-that-you-are-emotionally-intelligent/)
-- [my spending is out of control](https://money.allwomenstalk.com/signs-your-spending-is-out-of-control/)
+- [not morning person quotes](https://lifestyle.allwomenstalk.com/signs-you-are-not-a-morning-person/)
 - [what is mumbling a sign of](https://inspiration.allwomenstalk.com/tell-tale-signs-your-self-confidence-needs-a-makeover/)
 - [i don't have enough free time](https://health.allwomenstalk.com/signs-you-dont-have-enough-free-time/)
-- [hippie personality traits](https://lifestyle.allwomenstalk.com/signs-you-are-a-modern-day-hippie/)
-- [not morning person quotes](https://lifestyle.allwomenstalk.com/signs-you-are-not-a-morning-person/)
-- [body language signs and meanings](https://lifestyle.allwomenstalk.com/body-language-signs-that-can-change-the-way-you-communicate/)
-- [level headed individual](https://health.allwomenstalk.com/signs-you-are-a-mentally-strong-and-levelheaded-person/)
 - [signs you take your job too seriously](https://inspiration.allwomenstalk.com/signs-you-are-taking-life-too-seriously-and-should-let-loose/)
+- [i'm feeling pretty intelligent right now](https://lifestyle.allwomenstalk.com/pretty-clear-signs-that-you-are-emotionally-intelligent/)
+- [signs of being an introvert](https://lifestyle.allwomenstalk.com/absolutely-undeniable-signs-youre-an-introvert/)
+- [hippie personality traits](https://lifestyle.allwomenstalk.com/signs-you-are-a-modern-day-hippie/)
+- [body language signs and meanings](https://lifestyle.allwomenstalk.com/body-language-signs-that-can-change-the-way-you-communicate/)
+- [my spending is out of control](https://money.allwomenstalk.com/signs-your-spending-is-out-of-control/)
+- [level headed individual](https://health.allwomenstalk.com/signs-you-are-a-mentally-strong-and-levelheaded-person/)
 - [7 Signs That You Are a Cheapskate ...](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
 - [15 Secret Signs He's the Jealous Type ...](https://allwomenstalk.com/13-secret-signs-hes-jealous/)
 

@@ -44,16 +44,16 @@ What are other good reasons for being frugal?
 
 ## Related Posts
 
-- [girls night out accessories](https://lifestyle.allwomenstalk.com/inexpensive-but-fun-girls-night-out-ideas/)
-- [how to stop going out to eat](https://food.allwomenstalk.com/best-tricks-and-ways-to-eat-out-for-cheap/)
-- [reasonable college budget](https://money.allwomenstalk.com/places-to-shop-on-a-college-budget/)
+- [what is a refurbished computer](https://money.allwomenstalk.com/ways-to-save-money-when-buying-a-computer/)
 - [how do you spend your allowance](https://money.allwomenstalk.com/worst-ways-to-spend-your-allowance/)
 - [living on a small budget](https://money.allwomenstalk.com/amazing-ways-to-live-large-on-a-small-budget/)
-- [what is a refurbished computer](https://money.allwomenstalk.com/ways-to-save-money-when-buying-a-computer/)
-- [how to handle shopping addiction](https://money.allwomenstalk.com/the-best-things-you-can-do-to-beat-a-mild-shopping-addiction/)
-- [best cheap shoes](https://shoes.allwomenstalk.com/reasons-buying-cheap-shoes-is-a-false-economy/)
-- [enjoy the culture](https://lifestyle.allwomenstalk.com/ways-to-enjoy-culture-cheaply/)
 - [shop like a pro](https://fashion.allwomenstalk.com/brilliant-ways-to-shop-like-a-pro/)
+- [how to handle shopping addiction](https://money.allwomenstalk.com/the-best-things-you-can-do-to-beat-a-mild-shopping-addiction/)
+- [how to stop going out to eat](https://food.allwomenstalk.com/best-tricks-and-ways-to-eat-out-for-cheap/)
+- [enjoy the culture](https://lifestyle.allwomenstalk.com/ways-to-enjoy-culture-cheaply/)
+- [girls night out accessories](https://lifestyle.allwomenstalk.com/inexpensive-but-fun-girls-night-out-ideas/)
+- [best cheap shoes](https://shoes.allwomenstalk.com/reasons-buying-cheap-shoes-is-a-false-economy/)
+- [reasonable college budget](https://money.allwomenstalk.com/places-to-shop-on-a-college-budget/)
 - [7 Reasons Why a Girl Can Never Have Enough Bags .....](https://bags.allwomenstalk.com/7-reasons-why-a-girl-can-never-have-enough-bags/)
 - [Kick-Ass Money Tips for Girls Who Want to Splurge ...](https://money.allwomenstalk.com/healthy-and-cost-effective-ways-to-splurge/)
 

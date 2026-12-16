@@ -43,15 +43,15 @@ These are 7 things you can do to deal with mean girls at work. Do you have mean 
 ## Related Posts
 
 - [Do These Things if You Want to Be a Better Friend ...](https://lifestyle.allwomenstalk.com/do-these-things-if-you-want-to-be-a-better-friend/)
+- [This is How to Properly Resolve a Fight with Your ...](https://lifestyle.allwomenstalk.com/this-is-how-to-properly-resolve-a-fight-with-your-bff/)
+- [How to Deal with the Difficulty of Rejection ...](https://love.allwomenstalk.com/how-to-deal-with-the-difficulty-of-rejection/)
 - [Be the Best BFF Ever with These Simple Suggestions...](https://inspiration.allwomenstalk.com/be-the-best-bff-ever-with-these-simple-suggestions/)
-- [What to do when You're Body Shamed ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
-- [how to say no to family christmas](https://lifestyle.allwomenstalk.com/how-to-say-no-to-holiday-invites/)
 - [How to Bitch to Your Girlfriends when You Have a F...](https://love.allwomenstalk.com/how-to-bitch-to-your-girlfriends-when-you-have-a-fight-with-your-so/)
 - [Communication Tips to Get Others to Actual Listen ...](https://lifestyle.allwomenstalk.com/communication-tips-to-get-others-to-actual-listen/)
-- [How to Deal with the Difficulty of Rejection ...](https://love.allwomenstalk.com/how-to-deal-with-the-difficulty-of-rejection/)
-- [Ways to Avoid the Temptation to Cheat ...](https://love.allwomenstalk.com/ways-to-avoid-the-temptation-to-cheat/)
-- [This is How to Properly Resolve a Fight with Your ...](https://lifestyle.allwomenstalk.com/this-is-how-to-properly-resolve-a-fight-with-your-bff/)
+- [What to do when You're Body Shamed ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
 - [How to Help a Friend out of an Abusive Relationshi...](https://lifestyle.allwomenstalk.com/how-to-help-a-friend-out-of-an-abusive-relationship/)
+- [how to say no to family christmas](https://lifestyle.allwomenstalk.com/how-to-say-no-to-holiday-invites/)
+- [Ways to Avoid the Temptation to Cheat ...](https://love.allwomenstalk.com/ways-to-avoid-the-temptation-to-cheat/)
 - [Real World Tips for Girls to Help Them Survive Har...](https://inspiration.allwomenstalk.com/tips-on-how-to-deal-with-harsh-criticism/)
 - [Life Changing Tips to Finding Inner Peace for Girl...](https://inspiration.allwomenstalk.com/steps-to-healing-your-hidden-hurts/)
 

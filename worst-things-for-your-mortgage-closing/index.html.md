@@ -45,15 +45,15 @@ How did you prepare for your mortgage closing?
 ## Related Posts
 
 - [kicked off a plane](https://travel.allwomenstalk.com/things-that-could-get-you-kicked-off-a-plane/)
-- [things to avoid on first date](https://love.allwomenstalk.com/things-to-avoid-on-a-first-date/)
 - [7 Things to Stop Doing Right Now ...](https://inspiration.allwomenstalk.com/things-to-stop-doing-right-now-2/)
-- [misconceptions of yoga](https://fitness.allwomenstalk.com/misconceptions-about-yoga-youre-better-off-not-believing/)
-- [highbrow hound](https://funny.allwomenstalk.com/highbrow-things-its-okay-to-hate/)
-- [7 Things You Should Never Feel Guilty about Doing ...](https://inspiration.allwomenstalk.com/things-you-should-never-feel-guilty-about-doing/)
-- [9 Things to Rid Yourself of in 2014 ...](https://inspiration.allwomenstalk.com/things-to-rid-yourself-of-in/)
 - [9 Silly Habits That Harm Your Relationship to Avoi...](https://love.allwomenstalk.com/silly-habits-that-harm-your-relationship-to-avoid-at-all-costs/)
-- [9 Worst Things to do when You're Depressed ...](https://health.allwomenstalk.com/worst-things-to-do-when-youre-depressed/)
 - [7 Things Best Left out of Your Relationship ...](https://love.allwomenstalk.com/worst-things-for-your-relationship-that-are-best-left-out/)
+- [9 Worst Things to do when You're Depressed ...](https://health.allwomenstalk.com/worst-things-to-do-when-youre-depressed/)
+- [9 Things to Rid Yourself of in 2014 ...](https://inspiration.allwomenstalk.com/things-to-rid-yourself-of-in/)
+- [misconceptions of yoga](https://fitness.allwomenstalk.com/misconceptions-about-yoga-youre-better-off-not-believing/)
+- [7 Things You Should Never Feel Guilty about Doing ...](https://inspiration.allwomenstalk.com/things-you-should-never-feel-guilty-about-doing/)
+- [highbrow hound](https://funny.allwomenstalk.com/highbrow-things-its-okay-to-hate/)
+- [things to avoid on first date](https://love.allwomenstalk.com/things-to-avoid-on-a-first-date/)
 - [5 Things You Want to Avoid ...](https://allwomenstalk.com/5-things-you-want-to-avoid/)
 - [5 Things You Want to Avoid ...](https://allwomenstalk.com/5-things-you-want-to-avoid-2/)
 

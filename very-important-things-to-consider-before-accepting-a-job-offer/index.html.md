@@ -42,16 +42,16 @@ In order to make your decision much easier, try writing down on a little piece o
 
 ## Related Posts
 
-- [which of the following is not one of the "four pil...](https://lifestyle.allwomenstalk.com/awesome-tips-to-improve-your-job-search/)
 - [tips for freelance writers](https://lifestyle.allwomenstalk.com/tips-for-freelance-writers-to-get-more-done-in-less-time/)
+- [how to move on after being fired](https://lifestyle.allwomenstalk.com/ways-to-recover-after-being-fired-that-you-should-know-about/)
+- [which of the following is not one of the "four pil...](https://lifestyle.allwomenstalk.com/awesome-tips-to-improve-your-job-search/)
+- [self employed skills](https://lifestyle.allwomenstalk.com/essential-must-have-attributes-to-be-self-employed/)
 - [improve your resume](https://lifestyle.allwomenstalk.com/very-helpful-tips-on-how-to-improve-your-resume/)
 - [questions for new job](https://lifestyle.allwomenstalk.com/questions-to-answer-before-accepting-a-new-job/)
-- [7 Most Common Lies Job Interviewers Tell You ...](https://lifestyle.allwomenstalk.com/most-common-lies-job-interviewers-tell-you/)
-- [how to move on after being fired](https://lifestyle.allwomenstalk.com/ways-to-recover-after-being-fired-that-you-should-know-about/)
-- [places to go to get work done](https://lifestyle.allwomenstalk.com/most-productive-places-where-you-will-get-your-work-done/)
-- [dos and don'ts at work](https://lifestyle.allwomenstalk.com/dos-and-donts-when-starting-a-new-job/)
 - [how to revamp resume](https://lifestyle.allwomenstalk.com/top-tips-for-revamping-your-resume-when-changing-careers/)
-- [self employed skills](https://lifestyle.allwomenstalk.com/essential-must-have-attributes-to-be-self-employed/)
+- [dos and don'ts at work](https://lifestyle.allwomenstalk.com/dos-and-donts-when-starting-a-new-job/)
+- [7 Most Common Lies Job Interviewers Tell You ...](https://lifestyle.allwomenstalk.com/most-common-lies-job-interviewers-tell-you/)
+- [places to go to get work done](https://lifestyle.allwomenstalk.com/most-productive-places-where-you-will-get-your-work-done/)
 - [7 Awesome Jobs to Have before Landing a Career ...](https://allwomenstalk.com/7-awesome-jobs-to-have-before-landing-a-career/)
 - [7 Fab Reasons to Leave Your Job ...](https://money.allwomenstalk.com/fab-reasons-to-leave-your-job/)
 

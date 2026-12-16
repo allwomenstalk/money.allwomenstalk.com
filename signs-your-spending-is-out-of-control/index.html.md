@@ -42,16 +42,16 @@ These are just a few of the many signs that you could have that your spending is
 
 ## Related Posts
 
-- [signs you take your job too seriously](https://inspiration.allwomenstalk.com/signs-you-are-taking-life-too-seriously-and-should-let-loose/)
-- [creative person](https://lifestyle.allwomenstalk.com/signs-you-are-a-creative-person-even-though-you-may-think-otherwise/)
-- [im having baby fever](https://parenting.allwomenstalk.com/signs-that-youre-catching-baby-fever/)
-- [tomgirl](https://fashion.allwomenstalk.com/signs-you-are-a-tomboy/)
-- [signs of pride in a woman](https://beauty.allwomenstalk.com/signs-you-may-have-let-go-of-your-appearance/)
-- [how to make a right decision in life](https://lifestyle.allwomenstalk.com/signs-you-are-making-the-right-decision/)
-- [signs you need a break from exercise](https://fitness.allwomenstalk.com/signs-you-might-need-a-break-from-cardio/)
-- [signs of a stuck up person](https://lifestyle.allwomenstalk.com/signs-you-are-arrogant-and-dont-even-realize-it/)
-- [what is mumbling a sign of](https://inspiration.allwomenstalk.com/tell-tale-signs-your-self-confidence-needs-a-makeover/)
 - [how do you know when your growing](https://teen.allwomenstalk.com/telltale-signs-that-youre-growing-up/)
+- [signs you need a break from exercise](https://fitness.allwomenstalk.com/signs-you-might-need-a-break-from-cardio/)
+- [creative person](https://lifestyle.allwomenstalk.com/signs-you-are-a-creative-person-even-though-you-may-think-otherwise/)
+- [what is mumbling a sign of](https://inspiration.allwomenstalk.com/tell-tale-signs-your-self-confidence-needs-a-makeover/)
+- [signs you take your job too seriously](https://inspiration.allwomenstalk.com/signs-you-are-taking-life-too-seriously-and-should-let-loose/)
+- [signs of a stuck up person](https://lifestyle.allwomenstalk.com/signs-you-are-arrogant-and-dont-even-realize-it/)
+- [how to make a right decision in life](https://lifestyle.allwomenstalk.com/signs-you-are-making-the-right-decision/)
+- [im having baby fever](https://parenting.allwomenstalk.com/signs-that-youre-catching-baby-fever/)
+- [signs of pride in a woman](https://beauty.allwomenstalk.com/signs-you-may-have-let-go-of-your-appearance/)
+- [tomgirl](https://fashion.allwomenstalk.com/signs-you-are-a-tomboy/)
 - [15 Tips to Stop Overspending ...](https://allwomenstalk.com/15-tips-to-stop-overspending/)
 - [7 Signs That You Are over Spending on Clothes ...](https://allwomenstalk.com/7-signs-that-you-are-over-spending-on-clothes/)
 

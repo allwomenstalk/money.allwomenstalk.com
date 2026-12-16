@@ -44,16 +44,16 @@ The federal student aid program is a great program that helps students afford co
 
 ## Related Posts
 
-- [how to get into your dream university](https://teen.allwomenstalk.com/ways-to-get-into-your-dream-college/)
-- [adopting a healthier lifestyle](https://teen.allwomenstalk.com/important-reasons-to-adopt-a-healthy-lifestyle-in-high-school/)
-- [7 types of friends in a group](https://teen.allwomenstalk.com/types-of-friends-to-make-in-high-school/)
-- [crazy things to do senior year of high school](https://teen.allwomenstalk.com/things-you-need-to-before-you-graduate-high-school/)
-- [movies about college](https://movies.allwomenstalk.com/ways-the-movies-portray-college-are-wrong/)
+- [which gpa is more important](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-your-gpa/)
+- [good things about high school](https://teen.allwomenstalk.com/reasons-to-try-your-best-in-high-school/)
 - [will i get a boyfriend in college](https://love.allwomenstalk.com/ways-for-college-students-to-find-a-boyfriend-on-campus/)
 - [commuter school example](https://lifestyle.allwomenstalk.com/tips-to-follow-when-going-to-a-commuter-college/)
+- [7 types of friends in a group](https://teen.allwomenstalk.com/types-of-friends-to-make-in-high-school/)
 - [advantages of taking ap classes in high school](https://lifestyle.allwomenstalk.com/pros-and-cons-of-taking-an-a-p-course-in-high-school/)
-- [good things about high school](https://teen.allwomenstalk.com/reasons-to-try-your-best-in-high-school/)
-- [which gpa is more important](https://lifestyle.allwomenstalk.com/things-that-are-more-important-than-your-gpa/)
+- [crazy things to do senior year of high school](https://teen.allwomenstalk.com/things-you-need-to-before-you-graduate-high-school/)
+- [adopting a healthier lifestyle](https://teen.allwomenstalk.com/important-reasons-to-adopt-a-healthy-lifestyle-in-high-school/)
+- [how to get into your dream university](https://teen.allwomenstalk.com/ways-to-get-into-your-dream-college/)
+- [movies about college](https://movies.allwomenstalk.com/ways-the-movies-portray-college-are-wrong/)
 - [8 Great Ways to save Money as a College Student .....](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
 - [10 Ways to save Money for College ...](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
 

@@ -56,16 +56,16 @@ Shopping for teenagers can be hard, especially if you are not a teenager yoursel
 
 ## Related Posts
 
-- [aesthetic things to put on your christmas list](https://lifestyle.allwomenstalk.com/incredible-items-to-put-on-your-holiday-wish-list-this-year/)
-- [things that scream christmas](https://lifestyle.allwomenstalk.com/absolutely-lovely-things-that-represent-christmas/)
-- [creative holiday gifts](https://lifestyle.allwomenstalk.com/creative-holiday-gift-ideas-that-are-guaranteed-to-be-festive/)
 - [choose a present](https://lifestyle.allwomenstalk.com/ways-to-choose-an-amazing-christmas-present-he-will-love/)
-- [back to school gifts ideas](https://parenting.allwomenstalk.com/back-to-school-gift-ideas-for-kids/)
-- [thrifty christmas gifts](https://money.allwomenstalk.com/thrifty-and-fab-gifts-to-get-your-secret-santa/)
-- [passport cover ideas](https://travel.allwomenstalk.com/passport-covers-perfect-as-christmas-gifts-for-travelers/)
 - [how to be a great gift giver](https://lifestyle.allwomenstalk.com/simple-ways-to-be-a-better-gift-giver/)
-- [clever ways to give money for christmas](https://money.allwomenstalk.com/clever-ways-to-save-on-christmas-gifts/)
+- [aesthetic things to put on your christmas list](https://lifestyle.allwomenstalk.com/incredible-items-to-put-on-your-holiday-wish-list-this-year/)
 - [mn dpz](https://lifestyle.allwomenstalk.com/reasons-to-start-planning-your-christmas-presents-well-ahead-of-time/)
+- [back to school gifts ideas](https://parenting.allwomenstalk.com/back-to-school-gift-ideas-for-kids/)
+- [clever ways to give money for christmas](https://money.allwomenstalk.com/clever-ways-to-save-on-christmas-gifts/)
+- [things that scream christmas](https://lifestyle.allwomenstalk.com/absolutely-lovely-things-that-represent-christmas/)
+- [thrifty christmas gifts](https://money.allwomenstalk.com/thrifty-and-fab-gifts-to-get-your-secret-santa/)
+- [creative holiday gifts](https://lifestyle.allwomenstalk.com/creative-holiday-gift-ideas-that-are-guaranteed-to-be-festive/)
+- [passport cover ideas](https://travel.allwomenstalk.com/passport-covers-perfect-as-christmas-gifts-for-travelers/)
 - [15 Homemade Gift Ideas They'll Love ...](https://lifestyle.allwomenstalk.com/homemade-gift-ideas-theyll-love/)
 - [7 Best Christmas Gift Ideas for Teenage Boys ...](https://allwomenstalk.com/8-best-gift-ideas-for-teenage-boys/)
 

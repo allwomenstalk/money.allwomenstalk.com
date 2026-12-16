@@ -128,16 +128,16 @@ Resources:
 
 ## Related Posts
 
+- [is eating one avocado a day too much](https://diet.allwomenstalk.com/are-you-eating-too-much-avocado/)
 - [makeup advantages](https://makeup.allwomenstalk.com/are-there-any-advantages-on-doing-good-makeup-for-how-others-perceive-us/)
 - [feel like walking on eggshells](https://love.allwomenstalk.com/are-you-walking-on-eggshells-in-your-relationship/)
-- [Why Oh Why 🤔 do We Keep Falling for Assholes ?](https://love.allwomenstalk.com/why-oh-why-do-we-keep-falling-for-assholes/)
-- [ecriture aesthetic](https://lifestyle.allwomenstalk.com/different-types-of-learning-styles/)
 - [vampires is real or not](https://lifestyle.allwomenstalk.com/vampires-real-or-not/)
+- [ecriture aesthetic](https://lifestyle.allwomenstalk.com/different-types-of-learning-styles/)
 - [Why 🤔 do We Fall for Douchebags ?](https://love.allwomenstalk.com/why-do-we-fall-for-douchebags/)
-- [is eating one avocado a day too much](https://diet.allwomenstalk.com/are-you-eating-too-much-avocado/)
 - [when a man compares you to his ex](https://love.allwomenstalk.com/is-he-comparing-you-to-his-ex/)
-- [side set vs east west](https://beauty.allwomenstalk.com/did-you-know-there-are-different-types-of-boobs/)
 - [how to know you found the one](https://love.allwomenstalk.com/how-do-you-know-when-you-have-found-the-one/)
+- [Why Oh Why 🤔 do We Keep Falling for Assholes ?](https://love.allwomenstalk.com/why-oh-why-do-we-keep-falling-for-assholes/)
+- [side set vs east west](https://beauty.allwomenstalk.com/did-you-know-there-are-different-types-of-boobs/)
 - [7 Reasons Why a Travel Agent is Better than Bookin...](https://travel.allwomenstalk.com/reasons-why-a-travel-agent-is-better-than-booking-online/)
 - [New Opportunities Knocking.
 

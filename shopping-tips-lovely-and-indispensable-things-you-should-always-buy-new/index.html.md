@@ -48,16 +48,16 @@ Top Photo Credit: [jeffedoe](https://www.flickr.com/photos/jeffedoe/3203559402/)
 
 ## Related Posts
 
-- [Giveaway Contest Winner: the Spotted Olive Station...](https://lifestyle.allwomenstalk.com/giveaway-contest-winner-the-spotted-olive-stationery-set/)
+- [Getting to Know ETSY Shop: Vint Design ...](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
+- [coolest cars under 18000](https://money.allwomenstalk.com/great-cars-under-18000/)
 - [what i bought today](https://lifestyle.allwomenstalk.com/things-i-bought-today/)
 - [docking stations for ipods](https://lifestyle.allwomenstalk.com/fun-ipod-docks/)
-- [bumper stickers for bad drivers](https://lifestyle.allwomenstalk.com/car-bumper-stickers-i-wish-i-had/)
-- [Getting to Know ETSY Shop: Vint Design ...](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
-- [nordstrom coasters](https://lifestyle.allwomenstalk.com/eye-catching-coasters/)
-- [7 Great 2 in 1 Products to Try ...](https://beauty.allwomenstalk.com/great-in-1-products-to-try/)
+- [Giveaway Contest Winner: the Spotted Olive Station...](https://lifestyle.allwomenstalk.com/giveaway-contest-winner-the-spotted-olive-stationery-set/)
 - [refillable powder compact with mirror](https://makeup.allwomenstalk.com/stylish-compacts/)
+- [bumper stickers for bad drivers](https://lifestyle.allwomenstalk.com/car-bumper-stickers-i-wish-i-had/)
+- [nordstrom coasters](https://lifestyle.allwomenstalk.com/eye-catching-coasters/)
 - [marc jacobs laptop sleeve](https://lifestyle.allwomenstalk.com/nifty-neoprene-laptop-cases/)
-- [coolest cars under 18000](https://money.allwomenstalk.com/great-cars-under-18000/)
+- [7 Great 2 in 1 Products to Try ...](https://beauty.allwomenstalk.com/great-in-1-products-to-try/)
 - [8 Essential Travel Items You Always Forget to Pack...](https://travel.allwomenstalk.com/essential-travel-items-you-always-forget-to-pack-but-shouldnt/)
 - [8 Best Fashion Tips of All Time ...](https://fashion.allwomenstalk.com/best-fashion-tips-of-all-time/)
 

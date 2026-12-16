@@ -42,16 +42,16 @@ These are 7 reasons you should spend money on yourself. What is your favorite wa
 
 ## Related Posts
 
-- [violin player images](https://music.allwomenstalk.com/awesome-benefits-of-playing-the-violin/)
+- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
 - [get involved on campus](https://lifestyle.allwomenstalk.com/reasons-to-get-involved-on-campus/)
 - [grateful for everything](https://inspiration.allwomenstalk.com/reasons-to-be-grateful-for-everything-in-your-life/)
+- [benefits of being present](https://inspiration.allwomenstalk.com/advantages-of-being-a-present-minded-person/)
+- [reasons to learn chinese](https://lifestyle.allwomenstalk.com/reasons-to-learn-mandarin-chinese/)
 - [living in the bay](https://travel.allwomenstalk.com/reasons-why-you-should-move-to-the-bay-area/)
 - [take tours](https://travel.allwomenstalk.com/reasons-to-take-a-guided-tour/)
-- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
-- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
-- [benefits of being present](https://inspiration.allwomenstalk.com/advantages-of-being-a-present-minded-person/)
 - [why 30s are the best years](https://lifestyle.allwomenstalk.com/great-reasons-to-look-forward-to-your-30s/)
-- [reasons to learn chinese](https://lifestyle.allwomenstalk.com/reasons-to-learn-mandarin-chinese/)
+- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
+- [violin player images](https://music.allwomenstalk.com/awesome-benefits-of-playing-the-violin/)
 - [7 Ways You Can Motivate Yourself ...](https://allwomenstalk.com/7-ways-you-can-motivate-yourself/)
 - [8 Things to do to Put Yourself First ...](https://health.allwomenstalk.com/things-to-do-to-put-yourself-first/)
 

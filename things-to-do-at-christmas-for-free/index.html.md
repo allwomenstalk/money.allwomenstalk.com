@@ -42,16 +42,16 @@ Christmas is a time for cheer; so don’t hesitate to spread your share. It’s 
 
 ## Related Posts
 
-- [things to put on your bucket list](https://lifestyle.allwomenstalk.com/things-to-put-on-your-bucket-list/)
+- [interesting art forms](https://lifestyle.allwomenstalk.com/great-art-forms-you-should-try/)
+- [90 parties](https://lifestyle.allwomenstalk.com/fun-90s-themed-party-ideas/)
+- [things that are spontaneous](https://lifestyle.allwomenstalk.com/fun-spontaneous-things-to-do-as-an-adult/)
 - [what's your favorite tradition](https://lifestyle.allwomenstalk.com/of-my-favorite-holiday-traditions/)
 - [what happens when you mix coke and toothpaste](https://parenting.allwomenstalk.com/fun-science-experiments-for-kids-you-can-do-at-home/)
-- [90 parties](https://lifestyle.allwomenstalk.com/fun-90s-themed-party-ideas/)
-- [aun nud](https://beauty.allwomenstalk.com/things-to-do-in-the-nude/)
-- [interesting art forms](https://lifestyle.allwomenstalk.com/great-art-forms-you-should-try/)
 - [ideas first date](https://love.allwomenstalk.com/fun-first-date-ideas/)
-- [things that are spontaneous](https://lifestyle.allwomenstalk.com/fun-spontaneous-things-to-do-as-an-adult/)
 - [what can you get for $5](https://money.allwomenstalk.com/things-to-do-for-5/)
 - [doing things alone](https://lifestyle.allwomenstalk.com/enjoyable-ways-to-do-things-alone/)
+- [aun nud](https://beauty.allwomenstalk.com/things-to-do-in-the-nude/)
+- [things to put on your bucket list](https://lifestyle.allwomenstalk.com/things-to-put-on-your-bucket-list/)
 - [7 Ways to save on Christmas Gifts ...](https://allwomenstalk.com/7-ways-to-save-on-christmas-gifts/)
 - [7 Things to do in December ...](https://allwomenstalk.com/7-things-to-do-in-december/)
 

@@ -44,14 +44,14 @@ The fact that you want to pay off debt is commendable. But unfortunately, gettin
 
 - [7 Money Mistakes That Can Cost You Big Time ...](https://money.allwomenstalk.com/money-mistakes-that-can-cost-you-big-time/)
 - [how to bounce back from bad credit](https://money.allwomenstalk.com/amazing-ways-to-bounce-back-from-a-financial-disaster/)
-- [6 bad money habits to break in 2023](https://money.allwomenstalk.com/bad-money-habits-you-should-outgrow-by-30/)
 - [7 Types of Friends Who Are Bad for Your Personal F...](https://money.allwomenstalk.com/types-of-friends-who-are-bad-for-your-personal-finances/)
 - [7 Incredible Ways to Stay on Track after Paying of...](https://money.allwomenstalk.com/incredible-ways-to-stay-on-track-after-paying-off-your-debt/)
-- [7 Ways to Feel More Confident about Your Money ...](https://money.allwomenstalk.com/ways-to-feel-more-confident-about-your-money/)
+- [6 bad money habits to break in 2023](https://money.allwomenstalk.com/bad-money-habits-you-should-outgrow-by-30/)
 - [fights between roommates](https://money.allwomenstalk.com/ways-to-stop-fighting-with-your-roommate-about-money/)
 - [7 Incredibly Scary Things You're Doing with Your M...](https://money.allwomenstalk.com/incredibly-scary-things-youre-doing-with-your-money/)
 - [7 Things You do Every Day That Can Ruin Your Savin...](https://money.allwomenstalk.com/things-you-do-every-day-that-can-ruin-your-savings/)
 - [You Never Have to Make a Late Payment Again ...](https://money.allwomenstalk.com/easy-tips-to-never-make-a-late-payment-again/)
+- [7 Ways to Feel More Confident about Your Money ...](https://money.allwomenstalk.com/ways-to-feel-more-confident-about-your-money/)
 - [8 Ways to Tell if Your Career is Working for You ....](https://allwomenstalk.com/8-ways-to-tell-if-your-career-is-working-for-you/)
 - [8 Things That Could Be Holding You Back ...](https://allwomenstalk.com/8-things-that-could-be-holding-you-back/)
 

@@ -42,16 +42,16 @@ Why not try something from this list this weekend? You might just find something
 
 ## Related Posts
 
-- [genius ways to save money](https://money.allwomenstalk.com/heres-how-to-save-money-without-even-trying/)
-- [grocery shopping for one on a budget](https://money.allwomenstalk.com/the-best-grocery-shopping-money-saving-tips-for-single-girls/)
-- [cashsavvy](https://money.allwomenstalk.com/get-cash-savvy-with-these-money-saving-infographics/)
-- [starbucks kids temp](https://money.allwomenstalk.com/money-saving-starbucks-hacks-you-need-to-know-now/)
-- [signs of a frugal person](https://money.allwomenstalk.com/habits-of-frugal-women-with-tons-of-cash/)
-- [coupon matching sites](https://money.allwomenstalk.com/score-some-deals-with-these-coupon-websites/)
-- [starbucks hacks to save money](https://food.allwomenstalk.com/starbucks-hacks-to-help-you-save-money/)
 - [double wrap chipotle](https://food.allwomenstalk.com/chipotle-hacks-to-get-the-most-for-your-money/)
 - [budget infographics](https://money.allwomenstalk.com/money-infographics-that-will-save-your-budget-and-your-hard-earned-cash/)
+- [coupon matching sites](https://money.allwomenstalk.com/score-some-deals-with-these-coupon-websites/)
+- [grocery shopping for one on a budget](https://money.allwomenstalk.com/the-best-grocery-shopping-money-saving-tips-for-single-girls/)
+- [starbucks kids temp](https://money.allwomenstalk.com/money-saving-starbucks-hacks-you-need-to-know-now/)
 - [cash flow savvy](https://fitness.allwomenstalk.com/ways-to-keep-fit-when-youre-flat-broke/)
+- [signs of a frugal person](https://money.allwomenstalk.com/habits-of-frugal-women-with-tons-of-cash/)
+- [genius ways to save money](https://money.allwomenstalk.com/heres-how-to-save-money-without-even-trying/)
+- [cashsavvy](https://money.allwomenstalk.com/get-cash-savvy-with-these-money-saving-infographics/)
+- [starbucks hacks to save money](https://food.allwomenstalk.com/starbucks-hacks-to-help-you-save-money/)
 - [10 Ways to save Money by Being Frugal ...](https://money.allwomenstalk.com/ways-to-save-money-by-being-frugal/)
 - [8 Smart Tips on How to save Money ...](https://money.allwomenstalk.com/smart-tips-on-how-to-save-money/)
 

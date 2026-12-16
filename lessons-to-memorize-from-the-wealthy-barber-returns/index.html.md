@@ -42,16 +42,16 @@ I highly recommend that you pick up a copy of these little pieces of gold today;
 
 ## Related Posts
 
-- [sailor senshi heights](https://inspiration.allwomenstalk.com/lessons-to-learn-from-sailor-moon-that-will-give-you-hope/)
-- [things that frustrate you at work](https://lifestyle.allwomenstalk.com/frustrating-things-that-come-with-a-leadership-position/)
 - [benefit of constructive criticism](https://inspiration.allwomenstalk.com/very-good-reasons-you-should-learn-to-take-constructive-criticism/)
 - [types of development](https://health.allwomenstalk.com/types-of-development-that-affect-you-as-you-grow/)
-- [best gifts for introverts](https://lifestyle.allwomenstalk.com/things-introverts-will-never-tell-you-but-you-need-to-know/)
-- [learn the lesson and move on](https://inspiration.allwomenstalk.com/life-lessons-that-can-help-you-move-forward/)
-- [what makes a person indecisive](https://lifestyle.allwomenstalk.com/things-only-majorly-indecisive-individuals-understand/)
-- [different types of procrastination](https://lifestyle.allwomenstalk.com/very-common-types-of-procrastination/)
 - [lessons from disney](https://movies.allwomenstalk.com/life-lessons-to-learn-from-disney-villians/)
+- [best gifts for introverts](https://lifestyle.allwomenstalk.com/things-introverts-will-never-tell-you-but-you-need-to-know/)
+- [sailor senshi heights](https://inspiration.allwomenstalk.com/lessons-to-learn-from-sailor-moon-that-will-give-you-hope/)
+- [what makes a person indecisive](https://lifestyle.allwomenstalk.com/things-only-majorly-indecisive-individuals-understand/)
+- [learn the lesson and move on](https://inspiration.allwomenstalk.com/life-lessons-that-can-help-you-move-forward/)
 - [anger management lessons](https://inspiration.allwomenstalk.com/extremely-important-anger-management-lessons-no-one-should-miss/)
+- [things that frustrate you at work](https://lifestyle.allwomenstalk.com/frustrating-things-that-come-with-a-leadership-position/)
+- [different types of procrastination](https://lifestyle.allwomenstalk.com/very-common-types-of-procrastination/)
 - [7 Steps to Improve Your Finances ...](https://allwomenstalk.com/7-steps-to-improve-your-finances/)
 - [7 Tips on Saving Money ...](https://allwomenstalk.com/7-tips-on-saving-money/)
 
