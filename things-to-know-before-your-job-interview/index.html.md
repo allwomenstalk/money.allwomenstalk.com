@@ -3,7 +3,7 @@ title: "8 Things to Know before Your Job Interview ..."
 description: "Name That Boss!; Learn the Company's Role in the Industry; Successful Projects; Oh My-Oops!; Match Your Skill Set"
 url: "https://money.allwomenstalk.com/things-to-know-before-your-job-interview/"
 category: "money"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 8 Things to Know before Your Job Interview ...
@@ -46,16 +46,16 @@ By truly preparing yourself before your job interview, you make the best impress
 
 ## Related Posts
 
-- [how to sound professional on the phone](https://lifestyle.allwomenstalk.com/easy-ways-to-sound-more-professional/)
 - [surefire event staffing](https://money.allwomenstalk.com/surefire-ways-to-get-that-promotion-this-year/)
-- [advantages of working in different industries](https://lifestyle.allwomenstalk.com/advantages-of-working-for-an-employer/)
-- [value in work](https://money.allwomenstalk.com/essential-work-values-employers-look-for/)
-- [make catch boss](https://money.allwomenstalk.com/ways-to-catch-your-bosss-attention/)
-- [job dignity](https://money.allwomenstalk.com/ways-to-resign-from-your-job-with-dignity/)
-- [when is the syep lottery](https://teen.allwomenstalk.com/types-of-jobs-you-may-receive-from-syep/)
-- [how to get job references](https://money.allwomenstalk.com/easy-tips-to-help-you-get-a-new-job-without-references/)
-- [competition at work](https://lifestyle.allwomenstalk.com/ways-to-deal-with-competition-at-work/)
 - [how to work faster and smarter](https://lifestyle.allwomenstalk.com/ways-to-work-smarter-and-faster-on-your-computer/)
+- [make catch boss](https://money.allwomenstalk.com/ways-to-catch-your-bosss-attention/)
+- [value in work](https://money.allwomenstalk.com/essential-work-values-employers-look-for/)
+- [advantages of working in different industries](https://lifestyle.allwomenstalk.com/advantages-of-working-for-an-employer/)
+- [job dignity](https://money.allwomenstalk.com/ways-to-resign-from-your-job-with-dignity/)
+- [competition at work](https://lifestyle.allwomenstalk.com/ways-to-deal-with-competition-at-work/)
+- [how to get job references](https://money.allwomenstalk.com/easy-tips-to-help-you-get-a-new-job-without-references/)
+- [when is the syep lottery](https://teen.allwomenstalk.com/types-of-jobs-you-may-receive-from-syep/)
+- [how to sound professional on the phone](https://lifestyle.allwomenstalk.com/easy-ways-to-sound-more-professional/)
 - [10 Tips to Ace That Interview ...](https://allwomenstalk.com/10-tips-to-ace-that-interview/)
 - [10 Tips on Finding a Job ...](https://allwomenstalk.com/10-tips-on-finding-a-job/)
 

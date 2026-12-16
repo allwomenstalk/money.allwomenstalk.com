@@ -3,7 +3,7 @@ title: "Holiday Tipping Guide: Who to Tip, How Much and When to Give a Gift"
 description: "Find year-end tipping suggestions for the people who help you, with USPS gift rules and ways to say thanks on any budget."
 url: "https://money.allwomenstalk.com/holiday-tipping-guide/"
 category: "money"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Holiday Tipping Guide: Who to Tip, How Much and When to Give a Gift
