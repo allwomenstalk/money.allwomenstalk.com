@@ -3,7 +3,7 @@ title: "Every Broke College Student Needs to Hear This News ..."
 description: "If you're a college student in America, you're probably used to being broke. It's not because you're lazy. It's because it costs a ridiculous amount of money…"
 url: "https://money.allwomenstalk.com/every-broke-college-student-needs-to-hear-this-news/"
 category: "money"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Every Broke College Student Needs to Hear This News ...
@@ -22,16 +22,16 @@ Do you think that the price of college should be lowered?
 
 ## Related Posts
 
-- [that'll be 8 dollars gif](https://lifestyle.allwomenstalk.com/bad-habits-thatll-make-college-life-miserable/)
-- [things found outside the classroom](https://lifestyle.allwomenstalk.com/things-youll-learn-in-college-that-wont-be-taught-in-class/)
-- [college peer pressure](https://teen.allwomenstalk.com/how-to-resist-peer-pressure-in-college/)
-- [stress short story](https://lifestyle.allwomenstalk.com/shorty-story-school-stress/)
-- [making friends in med school](https://lifestyle.allwomenstalk.com/every-med-school-student-has-dealt-with-these-things/)
-- [homemade snacks for college students](https://food.allwomenstalk.com/how-to-turn-college-food-into-actual-edible-food/)
-- [travel tips for students](https://travel.allwomenstalk.com/you-have-to-see-these-top-travel-tips-for-college-students/)
-- [last minute tweaks](https://teen.allwomenstalk.com/last-minute-tweaks-to-make-to-your-college-application/)
-- [what does freshman 15 mean](https://weightloss.allwomenstalk.com/how-the-freshman-can-sneak-up-on-you/)
 - [sparknotes com](https://lifestyle.allwomenstalk.com/websites-like-spark-notes-thatll-help-you-in-school/)
+- [making friends in med school](https://lifestyle.allwomenstalk.com/every-med-school-student-has-dealt-with-these-things/)
+- [things found outside the classroom](https://lifestyle.allwomenstalk.com/things-youll-learn-in-college-that-wont-be-taught-in-class/)
+- [what does freshman 15 mean](https://weightloss.allwomenstalk.com/how-the-freshman-can-sneak-up-on-you/)
+- [last minute tweaks](https://teen.allwomenstalk.com/last-minute-tweaks-to-make-to-your-college-application/)
+- [travel tips for students](https://travel.allwomenstalk.com/you-have-to-see-these-top-travel-tips-for-college-students/)
+- [college peer pressure](https://teen.allwomenstalk.com/how-to-resist-peer-pressure-in-college/)
+- [homemade snacks for college students](https://food.allwomenstalk.com/how-to-turn-college-food-into-actual-edible-food/)
+- [that'll be 8 dollars gif](https://lifestyle.allwomenstalk.com/bad-habits-thatll-make-college-life-miserable/)
+- [stress short story](https://lifestyle.allwomenstalk.com/shorty-story-school-stress/)
 - [8 Great Ways to save Money as a College Student .....](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
 - [10 Ways to save Money for College ...](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
 

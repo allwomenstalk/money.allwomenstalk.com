@@ -3,7 +3,7 @@ title: "The Family Checklist for AI Scam Calls, Deepfakes and Fake Logins"
 description: "Write down who you’ll call back, where you’ll check an alert and what you’ll do if money has already moved."
 url: "https://money.allwomenstalk.com/ai-scams-family-safety-checklist/"
 category: "money"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # The Family Checklist for AI Scam Calls, Deepfakes and Fake Logins
