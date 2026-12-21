@@ -3,7 +3,7 @@ title: "Apple’s Siri Settlement Deadline Is Approaching: If You Qualify, File 
 description: "The deadline is December 21. Check whether your iPhone purchase qualifies and understand what accepting a payment entails."
 url: "https://money.allwomenstalk.com/apple-siri-settlement-claim-deadline/"
 category: "money"
-last_updated: "2026-12-18"
+last_updated: "2026-12-21"
 ---
 
 # Apple’s Siri Settlement Deadline Is Approaching: If You Qualify, File Your Claim

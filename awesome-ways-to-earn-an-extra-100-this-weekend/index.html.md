@@ -3,7 +3,7 @@ title: "7 Awesome Ways to Earn an Extra $100 This Weekend ..."
 description: "Have a Garage Sale; Sell Your Gold Jewelry; Mow Lawns; Babysit/pet Sit; Clean a Few Houses"
 url: "https://money.allwomenstalk.com/awesome-ways-to-earn-an-extra-100-this-weekend/"
 category: "money"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Awesome Ways to Earn an Extra $100 This Weekend ...
@@ -42,14 +42,14 @@ Earning an extra $100 in just two days may seem impossible, but there are ways t
 
 ## Related Posts
 
-- [money stashes](https://money.allwomenstalk.com/clever-and-crafty-tips-for-stashing-your-cash-at-home/)
-- [cashsavvy](https://money.allwomenstalk.com/get-cash-savvy-with-these-money-saving-infographics/)
-- [budget infographics](https://money.allwomenstalk.com/money-infographics-that-will-save-your-budget-and-your-hard-earned-cash/)
-- [coupon matching sites](https://money.allwomenstalk.com/score-some-deals-with-these-coupon-websites/)
 - [making frugal fun](https://money.allwomenstalk.com/need-to-save-money-learn-some-fun-frugal-skills/)
+- [money stashes](https://money.allwomenstalk.com/clever-and-crafty-tips-for-stashing-your-cash-at-home/)
+- [coupon matching sites](https://money.allwomenstalk.com/score-some-deals-with-these-coupon-websites/)
+- [budget infographics](https://money.allwomenstalk.com/money-infographics-that-will-save-your-budget-and-your-hard-earned-cash/)
+- [cashsavvy](https://money.allwomenstalk.com/get-cash-savvy-with-these-money-saving-infographics/)
 - [cash flow savvy](https://fitness.allwomenstalk.com/ways-to-keep-fit-when-youre-flat-broke/)
-- [genius ways to save money](https://money.allwomenstalk.com/heres-how-to-save-money-without-even-trying/)
 - [starbucks kids temp](https://money.allwomenstalk.com/money-saving-starbucks-hacks-you-need-to-know-now/)
+- [genius ways to save money](https://money.allwomenstalk.com/heres-how-to-save-money-without-even-trying/)
 - [alternative airports to boston](https://travel.allwomenstalk.com/alternate-airports-that-can-save-you-buckets-of-bucks/)
 - [you have been saving your allowance](https://teen.allwomenstalk.com/tips-for-saving-spending-your-allowance/)
 - [7 Ways to Earn Extra Money for a Big Goal ...](https://lifestyle.allwomenstalk.com/ways-to-earn-extra-money-for-a-big-goal/)

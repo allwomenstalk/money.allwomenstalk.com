@@ -3,7 +3,7 @@ title: "Professional Skills I'd Put at the Top of My 2027 Career List"
 description: "Build practical career skills for 2027, including clear writing, AI literacy, spreadsheets, negotiation and presenting."
 url: "https://money.allwomenstalk.com/professional-skills-to-learn/"
 category: "money"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
 # Professional Skills I'd Put at the Top of My 2027 Career List

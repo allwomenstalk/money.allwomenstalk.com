@@ -3,7 +3,7 @@ title: "7 Awful Jobs You'll Be Glad You Don't Have ..."
 description: "Hazmat Diver; Leather Tanner; Mortician; Poultry Processor; Crime Scene Cleaner"
 url: "https://money.allwomenstalk.com/awful-jobs-youll-be-glad-you-dont-have/"
 category: "money"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Awful Jobs You'll Be Glad You Don't Have ...
@@ -56,12 +56,12 @@ Does your job sound great now? These jobs are smelly, dirty and disgusting and, 
 
 ## Related Posts
 
+- [can you quit a part time job at any time](https://money.allwomenstalk.com/reasons-why-you-shouldnt-abruptly-quit-your-part-time-job/)
+- [rude interview questions](https://lifestyle.allwomenstalk.com/excellent-answers-for-awkward-interview-questions/)
 - [tips for phone interviews](https://money.allwomenstalk.com/phone-interview-tips-you-need-to-know-to-get-that-dream-job/)
 - [dream meaning of owning a restaurant](https://money.allwomenstalk.com/things-to-consider-if-you-dream-of-opening-a-restaurant/)
 - [creative job interview outfit](https://fashion.allwomenstalk.com/job-interviews-creative-ways-to-dress-up-your-outfit/)
-- [rude interview questions](https://lifestyle.allwomenstalk.com/excellent-answers-for-awkward-interview-questions/)
 - [passion and career](https://inspiration.allwomenstalk.com/ways-to-grow-your-passion-and-career/)
-- [can you quit a part time job at any time](https://money.allwomenstalk.com/reasons-why-you-shouldnt-abruptly-quit-your-part-time-job/)
 - [how to gain respect at workplace](https://money.allwomenstalk.com/ways-to-gain-respect-at-work/)
 - [jewellery interview questions and answers](https://money.allwomenstalk.com/tips-on-how-to-answer-tough-interview-questions/)
 - [6 months unemployed](https://money.allwomenstalk.com/reasons-why-youre-still-unemployed-after-several-months/)

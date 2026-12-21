@@ -3,7 +3,7 @@ title: "7 Things to do at Christmas for Free ..."
 description: "Make Hot Cocoa; Go Caroling; Decorate Your Home; Watch a Christmas Movie at Home; Bake Some Christmas Cheer"
 url: "https://money.allwomenstalk.com/things-to-do-at-christmas-for-free/"
 category: "money"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Things to do at Christmas for Free ...
@@ -44,14 +44,14 @@ Christmas is a time for cheer; so don’t hesitate to spread your share. It’s 
 
 - [interesting art forms](https://lifestyle.allwomenstalk.com/great-art-forms-you-should-try/)
 - [doing things alone](https://lifestyle.allwomenstalk.com/enjoyable-ways-to-do-things-alone/)
-- [things to put on your bucket list](https://lifestyle.allwomenstalk.com/things-to-put-on-your-bucket-list/)
-- [what's your favorite tradition](https://lifestyle.allwomenstalk.com/of-my-favorite-holiday-traditions/)
-- [what can you get for $5](https://money.allwomenstalk.com/things-to-do-for-5/)
-- [90 parties](https://lifestyle.allwomenstalk.com/fun-90s-themed-party-ideas/)
-- [what happens when you mix coke and toothpaste](https://parenting.allwomenstalk.com/fun-science-experiments-for-kids-you-can-do-at-home/)
 - [things that are spontaneous](https://lifestyle.allwomenstalk.com/fun-spontaneous-things-to-do-as-an-adult/)
 - [ideas first date](https://love.allwomenstalk.com/fun-first-date-ideas/)
 - [aun nud](https://beauty.allwomenstalk.com/things-to-do-in-the-nude/)
+- [90 parties](https://lifestyle.allwomenstalk.com/fun-90s-themed-party-ideas/)
+- [what can you get for $5](https://money.allwomenstalk.com/things-to-do-for-5/)
+- [what happens when you mix coke and toothpaste](https://parenting.allwomenstalk.com/fun-science-experiments-for-kids-you-can-do-at-home/)
+- [what's your favorite tradition](https://lifestyle.allwomenstalk.com/of-my-favorite-holiday-traditions/)
+- [things to put on your bucket list](https://lifestyle.allwomenstalk.com/things-to-put-on-your-bucket-list/)
 - [7 Ways to save on Christmas Gifts ...](https://allwomenstalk.com/7-ways-to-save-on-christmas-gifts/)
 - [7 Things to do in December ...](https://allwomenstalk.com/7-things-to-do-in-december/)
 

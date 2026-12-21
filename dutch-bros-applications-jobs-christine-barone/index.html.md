@@ -3,7 +3,7 @@ title: "Dutch Bros got 780,000 applications for about 19,000 roles. What does th
 description: "CEO Christine Barone says younger workers want more room to make decisions. Applicants can use that idea to ask better questions about training, schedules and what the job actually pays."
 url: "https://money.allwomenstalk.com/dutch-bros-applications-jobs-christine-barone/"
 category: "money"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Dutch Bros got 780,000 applications for about 19,000 roles. What does the number tell job seekers?
