@@ -32,7 +32,7 @@ It's also hard to save money if you can't tell yourself no. For example, you mig
 
 ## 6. You Don't Have a Savings Plan
 
-To reach your savings goals, you need a plan in place. For example, how much will you deposit each month? What is your target goal? How will you generate extra cash to increase your savings? Even if your plan isn’t perfect, it��ll keep you on track.
+To reach your savings goals, you need a plan in place. For example, how much will you deposit each month? What is your target goal? How will you generate extra cash to increase your savings? Even if your plan isn’t perfect, it’ll keep you on track.
 
 ## 7. You Don't Have a Target Goal
 
