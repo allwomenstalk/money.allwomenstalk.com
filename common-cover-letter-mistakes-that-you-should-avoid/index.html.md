@@ -1,12 +1,12 @@
 ---
-title: "7 Common Cover Letter Mistakes That You Should Avoid ..."
-description: "Failing to Personalize; Submitting a Cover Letter with Errors; Sending a Generic Letter; Starting off Weak; Underselling Your Talents"
+title: "7 Common Cover Letter Mistakes That You Should Avoid"
+description: "Because one of the first things most employers notice when they evaluate an applicant is their cover letter, here are a few common cover letter mistakes…"
 url: "https://money.allwomenstalk.com/common-cover-letter-mistakes-that-you-should-avoid/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# 7 Common Cover Letter Mistakes That You Should Avoid ...
+# 7 Common Cover Letter Mistakes That You Should Avoid
 
 Because one of the first things most employers notice when they evaluate an applicant is their cover letter, here are a few common cover letter mistakes that you should avoid. A good cover letter is designed to inform and keep your potential employer interested in your resume. Yet, there are some cover letters that offend, bore or even amuse (not in a good way) the people who read them. That’s why, when you decide to launch a job search, you should not only update your resume but improve your cover letter too, because this will increase your chances of getting that job that you always wanted. Every hiring manager will first assess your cover letter (and not your resume) and they will form an impression of you and your qualifications, so it’s important to take this document seriously. Here are 7 common cover letter mistakes that you should avoid:
 
@@ -49,18 +49,18 @@ Sources:
 
 ## Related Posts
 
+- [7 Job Interview Questions You Don't Have to Answer](https://money.allwomenstalk.com/job-interview-questions-you-dont-have-to-answer/)
+- [The Essential List of Things You Should do when You're Unemployed](https://money.allwomenstalk.com/things-you-should-be-doing-when-you-are-unemployed/)
+- [7 Ways to Be Successful Working from Home](https://money.allwomenstalk.com/ways-to-be-successful-working-from-home/)
 - [job trends 2015](https://money.allwomenstalk.com/workplace-and-career-trends-expected-in/)
-- [7 Myths about Choosing a Career That Aren't True ....](https://money.allwomenstalk.com/myths-about-choosing-a-career-that-arent-true/)
-- [Wait 'Til You See These 7 Ways Traveling Helps You...](https://travel.allwomenstalk.com/wait-til-you-see-these-ways-traveling-helps-your-career/)
-- [7 Ways to Be Successful Working from Home ...](https://money.allwomenstalk.com/ways-to-be-successful-working-from-home/)
-- [The Essential List of Things You Should do when Yo...](https://money.allwomenstalk.com/things-you-should-be-doing-when-you-are-unemployed/)
-- [7 Career Mistakes to Avoid in 2015 ...](https://money.allwomenstalk.com/career-mistakes-to-avoid-in/)
-- [7 Workplace Personalities That Grind Your Gears .....](https://money.allwomenstalk.com/workplace-personalities-that-grind-your-gears/)
-- [7 Job Interview Questions You Don't Have to Answer...](https://money.allwomenstalk.com/job-interview-questions-you-dont-have-to-answer/)
-- [7 Tips on How to Be Prepared and Calm during an In...](https://money.allwomenstalk.com/tips-on-how-to-be-prepared-and-calm-during-an-interview/)
-- [7 Life Skills That Will Impress Employers ...](https://money.allwomenstalk.com/life-skills-that-will-impress-employers/)
-- [7 Tips on How to Write a Job-Winning CV ...](https://money.allwomenstalk.com/tips-on-how-to-write-a-job-winning-cv/)
-- [7 Worst Interview Mistakes ...](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
+- [7 Workplace Personalities That Grind Your Gears](https://money.allwomenstalk.com/workplace-personalities-that-grind-your-gears/)
+- [7 Career Mistakes to Avoid in 2015](https://money.allwomenstalk.com/career-mistakes-to-avoid-in/)
+- [7 Myths about Choosing a Career That Aren't True](https://money.allwomenstalk.com/myths-about-choosing-a-career-that-arent-true/)
+- [7 Tips on How to Be Prepared and Calm during an Interview](https://money.allwomenstalk.com/tips-on-how-to-be-prepared-and-calm-during-an-interview/)
+- [Wait 'Til You See These 7 Ways Traveling Helps Your Career](https://travel.allwomenstalk.com/wait-til-you-see-these-ways-traveling-helps-your-career/)
+- [7 Life Skills That Will Impress Employers](https://money.allwomenstalk.com/life-skills-that-will-impress-employers/)
+- [7 Tips on How to Write a Job-Winning CV](https://money.allwomenstalk.com/tips-on-how-to-write-a-job-winning-cv/)
+- [7 Worst Interview Mistakes](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
 
 ## Site Information
 

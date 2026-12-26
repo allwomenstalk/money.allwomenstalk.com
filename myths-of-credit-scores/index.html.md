@@ -1,12 +1,12 @@
 ---
-title: "7 Myths of Credit Scores ..."
-description: "You Will Damage Your Credit Score by Checking It; Shopping around Will Harm Your Credit Score; Paying Debt is the Magic Cure; Marriage Equals a Joint Score"
+title: "7 Myths of Credit Scores"
+description: "Credit score myths are widespread, but I'm here to disprove some of them today!"
 url: "https://money.allwomenstalk.com/myths-of-credit-scores/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Myths of Credit Scores ...
+# 7 Myths of Credit Scores
 
 Credit score myths are widespread, but I'm here to disprove some of them today! There is no doubt that there are lots of credit score myths doing the rounds nowadays, partly due to the proliferation of the Internet in our lives. These credit score myths can cause people to unnecessarily worry, or do things that they normally wouldn’t merely because they think it may help them later in life. This article should help you to spot what credit score myths you have fallen victim to, so that you no longer worry about damaging your credit score.
 
@@ -42,18 +42,18 @@ Your credit score is something that will follow you through life, for better and
 
 ## Related Posts
 
-- [how to lend money to others smart](https://money.allwomenstalk.com/tips-for-smart-borrowing/)
 - [simple saving savvy](https://money.allwomenstalk.com/simple-and-savvy-financial-habits/)
 - [alternative ways to earn money](https://money.allwomenstalk.com/alternative-ways-to-make-money/)
-- [7 Common Money Fears and How to Tackle Them ...](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
-- [7 Steps to Financial Fitness in 2013 ...](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
-- [7 Bad Money Habits to Break in 2013 ...](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
-- [8 Financial Resolutions You Should Make in 2013 .....](https://money.allwomenstalk.com/financial-resolutions-you-should-make-in/)
-- [7 Tips to Help Beloved Seniors with Finances ...](https://money.allwomenstalk.com/tips-to-help-beloved-seniors-with-finances/)
-- [8 Tips to Help You Pay off Your Debt ...](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
-- [7 Smart Things to do with Your Tax Refund ...](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
-- [7 Common Myths about People with Money ...](https://money.allwomenstalk.com/common-myths-about-people-with-money/)
-- [7 of the Most Basic Financial Mistakes ...](https://money.allwomenstalk.com/of-the-most-basic-financial-mistakes/)
+- [7 Tips to Help Beloved Seniors with Finances](https://money.allwomenstalk.com/tips-to-help-beloved-seniors-with-finances/)
+- [how to lend money to others smart](https://money.allwomenstalk.com/tips-for-smart-borrowing/)
+- [8 Financial Resolutions You Should Make in 2013](https://money.allwomenstalk.com/financial-resolutions-you-should-make-in/)
+- [7 Smart Things to do with Your Tax Refund](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
+- [7 Bad Money Habits to Break in 2013](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
+- [7 Steps to Financial Fitness in 2013](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [7 Common Money Fears and How to Tackle Them](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
+- [8 Tips to Help You Pay off Your Debt](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
+- [7 Common Myths about People with Money](https://money.allwomenstalk.com/common-myths-about-people-with-money/)
+- [7 of the Most Basic Financial Mistakes](https://money.allwomenstalk.com/of-the-most-basic-financial-mistakes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on How to Deal with Office Rivalry ..."
-description: "Dine with Anyone in the Office; Befriend the Secretary; Do Your Job Really Well; Dress Smart and Pretty; Determine Your Rival(s)"
+title: "7 Tips on How to Deal with Office Rivalry"
+description: "Young professionals - especially the talented ones - are common targets of workplace envy; that is why it is best to learn about tips on how to deal with…"
 url: "https://money.allwomenstalk.com/tips-on-how-to-deal-with-office-rivalry/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2014-10-19"
 ---
 
-# 7 Tips on How to Deal with Office Rivalry ...
+# 7 Tips on How to Deal with Office Rivalry
 
 Young professionals - especially the talented ones - are common targets of workplace envy; that is why it is best to learn about tips on how to deal with office rivalry early on the start of your career. Office politics can be deadly and stressful that others succumb to its powers by walking out of the door and waving a tearful goodbye to the dearly beloved cubicle. Envious people lurk everywhere (in a coffee shop, an accounting firm or the newsroom) so there is a need to check your mental and emotional armory for ways on how to deal with office rivalry. Here's some of what In have learned over the years:
 
@@ -42,18 +42,18 @@ Any of you been subject to office gossip? Please feel free to share your experie
 
 ## Related Posts
 
-- [can't forgive someone](https://lifestyle.allwomenstalk.com/steps-to-take-when-you-cant-forgive-a-friend/)
-- [how to tell if someone is a liar](https://lifestyle.allwomenstalk.com/ways-to-tell-if-someone-is-lying/)
 - [how to get on your teachers good side](https://teen.allwomenstalk.com/tips-on-how-to-get-on-your-professors-good-side/)
-- [how to not hold a grudge](https://lifestyle.allwomenstalk.com/ways-to-stop-holding-grudges/)
-- [when someone lectures you](https://inspiration.allwomenstalk.com/ways-to-handle-unwanted-advice/)
-- [arguing in the alternative](https://love.allwomenstalk.com/alternatives-to-arguing-with-your-boyfriend/)
 - [how to stand up to peer pressure](https://teen.allwomenstalk.com/tips-on-how-to-stand-up-to-peer-pressure/)
-- [harassed in public](https://lifestyle.allwomenstalk.com/ways-to-deal-with-public-harassment/)
+- [when someone lectures you](https://inspiration.allwomenstalk.com/ways-to-handle-unwanted-advice/)
+- [how to tell if someone is a liar](https://lifestyle.allwomenstalk.com/ways-to-tell-if-someone-is-lying/)
 - [how to deal with controlling parents as a teenager](https://lifestyle.allwomenstalk.com/helpful-tips-on-dealing-with-a-controlling-parent/)
+- [how to not hold a grudge](https://lifestyle.allwomenstalk.com/ways-to-stop-holding-grudges/)
+- [arguing in the alternative](https://love.allwomenstalk.com/alternatives-to-arguing-with-your-boyfriend/)
+- [can't forgive someone](https://lifestyle.allwomenstalk.com/steps-to-take-when-you-cant-forgive-a-friend/)
+- [harassed in public](https://lifestyle.allwomenstalk.com/ways-to-deal-with-public-harassment/)
 - [bad fights](https://love.allwomenstalk.com/worst-ways-to-handle-a-fight-with-your-partner/)
-- [8 Tips to Settle Sibling Rivalry ...](https://parenting.allwomenstalk.com/8-tips-to-settle-sibling-rivalry/)
-- [8 Incredibly Helpful Ways to Survive in a Hostile ...](https://money.allwomenstalk.com/incredibly-helpful-ways-to-survive-in-a-hostile-work-place/)
+- [8 Tips to Settle Sibling Rivalry](https://parenting.allwomenstalk.com/8-tips-to-settle-sibling-rivalry/)
+- [8 Incredibly Helpful Ways to Survive in a Hostile Work Place](https://money.allwomenstalk.com/incredibly-helpful-ways-to-survive-in-a-hostile-work-place/)
 
 ## Site Information
 

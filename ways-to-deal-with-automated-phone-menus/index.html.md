@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Deal with Automated Phone Menus ..."
-description: "Learn the Shortcut; Take Another Route; Make It Cheaper; Plan Your Time Wisely; Improve the Situation"
+title: "7 Ways to Deal with Automated Phone Menus"
+description: "Hands up who would love some ways to deal with automated phone menus? When I happened on this subject recently on the BBC news website I was elated."
 url: "https://money.allwomenstalk.com/ways-to-deal-with-automated-phone-menus/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Deal with Automated Phone Menus ...
+# 7 Ways to Deal with Automated Phone Menus
 
 Hands up who would love some ways to deal with automated phone menus? When I happened on this subject recently on the BBC news website I was elated. To me one of the very worst things that modern technology has brought us is those god-damned awful automated phone answering services. You have to listen to more menu options that your brain can deal with, there’s often no way of going back if you make a mistake, the voice recognition software can’t deal with regional accents and when you finally get through, you are talking to someone with an unfathomable accent in a country on the other side of the world! Rant over and now let’s get down to the serious business of how to deal with automated phone menus and remain sane.
 
@@ -42,18 +42,18 @@ I do hope that if you have ever reached the end of your tether, you will give so
 
 ## Related Posts
 
-- [7 Methods of Dealing with Problem Parents ...](https://parenting.allwomenstalk.com/methods-of-dealing-with-problem-parents/)
-- [7 Smart Tips on What to do when Your Family Hates ...](https://love.allwomenstalk.com/smart-tips-on-what-to-do-when-your-family-hates-your-partner/)
-- [7 Fail-Proof Tips on How to Get Rid of a Persisten...](https://love.allwomenstalk.com/fail-proof-tips-on-how-to-get-rid-of-a-persistent-admirer/)
-- [7 Very Effective Tips on How to Deal with Difficul...](https://lifestyle.allwomenstalk.com/very-effective-tips-on-how-to-deal-with-difficult-co-workers/)
-- [7 Ways to Support a Friend in an Abusive Relations...](https://love.allwomenstalk.com/ways-to-support-a-friend-in-an-abusive-relationship/)
-- [7 Ways to Spot a True Friend over the Rest ...](https://lifestyle.allwomenstalk.com/ways-to-spot-a-true-friend-over-the-rest/)
-- [7 Easy Ways to Make Difficult Decisions ...](https://inspiration.allwomenstalk.com/easy-ways-to-make-difficult-decisions/)
+- [7 Ways to Be Safe Rather than Sorry](https://lifestyle.allwomenstalk.com/ways-to-be-safe-rather-than-sorry/)
+- [7 Smart Tips on What to do when Your Family Hates Your Partner](https://love.allwomenstalk.com/smart-tips-on-what-to-do-when-your-family-hates-your-partner/)
+- [7 Ways to Support a Friend in an Abusive Relationship](https://love.allwomenstalk.com/ways-to-support-a-friend-in-an-abusive-relationship/)
 - [how to make your in laws love you](https://love.allwomenstalk.com/ways-to-get-your-in-laws-to-love-you/)
-- [7 Ways to Be Safe Rather than Sorry ...](https://lifestyle.allwomenstalk.com/ways-to-be-safe-rather-than-sorry/)
-- [7 Extremely Useful Ways to Deal with Negative Peop...](https://lifestyle.allwomenstalk.com/extremely-useful-ways-to-deal-with-negative-people-that-you-should-know-about/)
-- [7 Ways to Say No to Your Boss ...](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
-- [8 Ways to Get Rid of Salesmen ...](https://allwomenstalk.com/8-ways-to-get-rid-of-salesmen/)
+- [7 Ways to Spot a True Friend over the Rest](https://lifestyle.allwomenstalk.com/ways-to-spot-a-true-friend-over-the-rest/)
+- [7 Methods of Dealing with Problem Parents](https://parenting.allwomenstalk.com/methods-of-dealing-with-problem-parents/)
+- [7 Easy Ways to Make Difficult Decisions](https://inspiration.allwomenstalk.com/easy-ways-to-make-difficult-decisions/)
+- [7 Very Effective Tips on How to Deal with Difficult Co-workers](https://lifestyle.allwomenstalk.com/very-effective-tips-on-how-to-deal-with-difficult-co-workers/)
+- [7 Extremely Useful Ways to Deal with Negative People That You Should Know about](https://lifestyle.allwomenstalk.com/extremely-useful-ways-to-deal-with-negative-people-that-you-should-know-about/)
+- [7 Fail-Proof Tips on How to Get Rid of a Persistent Admirer](https://love.allwomenstalk.com/fail-proof-tips-on-how-to-get-rid-of-a-persistent-admirer/)
+- [7 Ways to Say No to Your Boss](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
+- [8 Ways to Get Rid of Salesmen](https://allwomenstalk.com/8-ways-to-get-rid-of-salesmen/)
 
 ## Site Information
 

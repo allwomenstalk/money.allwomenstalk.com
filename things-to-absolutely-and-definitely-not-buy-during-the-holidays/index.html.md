@@ -1,12 +1,12 @@
 ---
-title: "10 Things to Absolutely and Definitely Not Buy during the Holidays ..."
-description: "Linen; Skis; Cameras; Bicycles; Furniture"
+title: "10 Things to Absolutely and Definitely Not Buy during the Holidays"
+description: "Even though the holidays is one mass expense and even though you have tons of gifts to buy, it is also the time of year when retailers try and get us to…"
 url: "https://money.allwomenstalk.com/things-to-absolutely-and-definitely-not-buy-during-the-holidays/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-11-03"
 ---
 
-# 10 Things to Absolutely and Definitely Not Buy during the Holidays ...
+# 10 Things to Absolutely and Definitely Not Buy during the Holidays
 
 Even though the holidays is one mass expense and even though you have tons of gifts to buy, it is also the time of year when retailers try and get us to spend even more by putting everything on sale or splashing special offer stickers all over the shop. AND, because we all love a bargain, many of can’t resist and we might spend far more money than we anticipate in pursuit of what we think is a good deal. I am here, however, to tell you that the great God of Retail is not actually at his benevolent best at this time of year and is likely to be favoring the sellers more than buyers actually realize. So, watch out for those traps that mean a bargain is not all it seems because there are better times of the year to make purchases of certain items. Here are 10 Things to Absolutely and Definitely Not Buy During the Holidays:
 
@@ -56,18 +56,18 @@ Top Photo Credit: [weheartit.com](https://weheartit.com/entry/20074358)
 
 ## Related Posts
 
-- [5 Things Not to do in the Garden ...](https://gardening.allwomenstalk.com/5-things-not-to-do-in-the-garden/)
-- [7 Things to Avoid when You Quit Smoking ...](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
-- [10 Things That Are Ruining Your Smile ...](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
-- [5 Thing Not to do in Your Garden ...](https://gardening.allwomenstalk.com/5-thing-not-to-do-in-your-garden/)
-- [5 Things NOT to do in a Garden ...](https://gardening.allwomenstalk.com/5-things-not-to-do-in-a-garden/)
+- [5 Things NOT to do in a Garden](https://gardening.allwomenstalk.com/5-things-not-to-do-in-a-garden/)
+- [5 Things Not to do in the Garden](https://gardening.allwomenstalk.com/5-things-not-to-do-in-the-garden/)
 - [nice dinner](https://cooking.allwomenstalk.com/7-foods-you-shouldnt-make-for-a-romantic-dinner/)
 - [healthtipstop](https://diet.allwomenstalk.com/most-useless-things-to-put-into-your-salad/)
+- [5 Thing Not to do in Your Garden](https://gardening.allwomenstalk.com/5-thing-not-to-do-in-your-garden/)
 - [jobs to avoid with copd](https://health.allwomenstalk.com/7-worst-jobs-for-the-health-of-your-lungs/)
-- [8 Habits That Are Bad for Your Heart ...](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
-- [7 Things to Stop Doing Right Now ...](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
-- [10 Ways to save on Holiday Shopping ...](https://lifestyle.allwomenstalk.com/ways-to-save-on-holiday-shopping/)
-- [8 Problems about Christmas ...](https://lifestyle.allwomenstalk.com/problems-about-christmas/)
+- [7 Things to Avoid when You Quit Smoking](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
+- [10 Things That Are Ruining Your Smile](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
+- [7 Things to Stop Doing Right Now](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
+- [8 Habits That Are Bad for Your Heart](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
+- [10 Ways to save on Holiday Shopping](https://lifestyle.allwomenstalk.com/ways-to-save-on-holiday-shopping/)
+- [8 Problems about Christmas](https://lifestyle.allwomenstalk.com/problems-about-christmas/)
 
 ## Site Information
 

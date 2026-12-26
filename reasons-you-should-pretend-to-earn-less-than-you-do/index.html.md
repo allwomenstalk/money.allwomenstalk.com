@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Should Pretend to Earn Less than You do ..."
-description: "You'll Live beneath Your Means; You Can Pay off Debt; You'll Avoid Debt; You'll Look for Deals and Discounts; No One Will Ask for a Handout"
+title: "7 Reasons You Should Pretend to Earn Less than You do"
+description: "Do you know someone who brags about his income and the things he's able to buy?"
 url: "https://money.allwomenstalk.com/reasons-you-should-pretend-to-earn-less-than-you-do/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons You Should Pretend to Earn Less than You do ...
+# 7 Reasons You Should Pretend to Earn Less than You do
 
 Do you know someone who brags about his income and the things he's able to buy? Some people are so proud of their financial success and they want everyone to know what they've accomplished. But even if you're doing well financially, there are good reasons why you should pretend to earn less.
 
@@ -42,18 +42,18 @@ Pretending to earn less than you do isn't a strange concept -- it's a concept th
 
 ## Related Posts
 
-- [Don't Be Fooled by These Common Online Scams ...](https://money.allwomenstalk.com/dont-be-fooled-by-these-common-online-scams/)
-- [Stop Prevaricating! 7 Financial Decisions You Can'...](https://money.allwomenstalk.com/stop-prevaricating-financial-decisions-you-cant-keep-putting-off/)
-- [This is Why You Should Check Your Bank Account Eve...](https://money.allwomenstalk.com/this-is-why-you-should-check-your-bank-account-every-week/)
-- [get smart with money book](https://money.allwomenstalk.com/are-you-smart-with-money-heres-how-to-tell/)
+- [7 Reasons Your Credit Score Isn't Going up](https://money.allwomenstalk.com/reasons-your-credit-score-isnt-going-up/)
+- [7 Times You're Better off without a Pay Increase](https://money.allwomenstalk.com/times-youre-better-off-without-a-pay-increase/)
+- [7 Credit Report Mistakes That Can Cost You Big Time](https://money.allwomenstalk.com/credit-report-mistakes-that-can-cost-you-big-time/)
+- [7 Ways to Avoid Getting into a Financial Mess](https://money.allwomenstalk.com/ways-to-avoid-getting-into-a-financial-mess/)
+- [This is Why You Should Check Your Bank Account Every Week](https://money.allwomenstalk.com/this-is-why-you-should-check-your-bank-account-every-week/)
+- [7 Main Reasons Why Your Budget Sucks](https://money.allwomenstalk.com/main-reasons-why-your-budget-sucks/)
+- [Stop Prevaricating! 7 Financial Decisions You Can't Keep Putting off](https://money.allwomenstalk.com/stop-prevaricating-financial-decisions-you-cant-keep-putting-off/)
+- [Don't Be Fooled by These Common Online Scams](https://money.allwomenstalk.com/dont-be-fooled-by-these-common-online-scams/)
 - [the most sensible thing](https://money.allwomenstalk.com/times-when-saying-no-to-a-loan-is-the-most-sensible-thing-to-do/)
-- [7 Ways to Avoid Getting into a Financial Mess ...](https://money.allwomenstalk.com/ways-to-avoid-getting-into-a-financial-mess/)
-- [7 Main Reasons Why Your Budget Sucks ...](https://money.allwomenstalk.com/main-reasons-why-your-budget-sucks/)
-- [7 Credit Report Mistakes That Can Cost You Big Tim...](https://money.allwomenstalk.com/credit-report-mistakes-that-can-cost-you-big-time/)
-- [7 Times You're Better off without a Pay Increase ....](https://money.allwomenstalk.com/times-youre-better-off-without-a-pay-increase/)
-- [7 Reasons Your Credit Score Isn't Going up ...](https://money.allwomenstalk.com/reasons-your-credit-score-isnt-going-up/)
-- [7 Signs That You Are a Cheapskate ...](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
-- [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
+- [get smart with money book](https://money.allwomenstalk.com/are-you-smart-with-money-heres-how-to-tell/)
+- [7 Signs That You Are a Cheapskate](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
+- [8 Reasons to Quit Your Job](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
 
 ## Site Information
 

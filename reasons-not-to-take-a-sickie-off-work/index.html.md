@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Not to Take a Sickie off Work ..."
-description: "It's Dishonest; Found out; Unfair to Co-Workers; Crying Wolf; In the Lurch"
+title: "7 Reasons Not to Take a Sickie off Work"
+description: "If you're ever tempted to call in sick just because you fancy a day off work, remind yourself of all the reasons not to take a sickie."
 url: "https://money.allwomenstalk.com/reasons-not-to-take-a-sickie-off-work/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons Not to Take a  Sickie off Work ...
+# 7 Reasons Not to Take a  Sickie off Work
 
 If you're ever tempted to call in sick just because you fancy a day off work, remind yourself of all the reasons not to take a sickie. A Scottish nursery worker decided to pull a sickie recently … and was then spotted on TV performing in the opening ceremony of the Commonwealth Games. As tempting as it may be to pretend you're ill, you really shouldn't pull this kind of tactic. Here are some of the reasons not to take a sickie …
 
@@ -42,18 +42,18 @@ You might think it doesn't matter if you fake illness every once in a while, but
 
 ## Related Posts
 
-- [7 Reasons Why We All Need Alone Time ...](https://lifestyle.allwomenstalk.com/reasons-why-we-all-need-alone-time/)
-- [Why is This Newlywed Choosing to Die? ...](https://health.allwomenstalk.com/why-is-this-newly-wed-choosing-to-die/)
+- [Understanding Why It's Cool to Embrace the Single Life](https://love.allwomenstalk.com/reasons-why-its-okay-to-be-single/)
+- [7 Possible Reasons You May Not Have an Early Retirement](https://money.allwomenstalk.com/possible-reasons-you-may-not-have-an-early-retirement/)
+- [11 Reasons Why the Worst Co-Workers Are the Most Successful](https://funny.allwomenstalk.com/reasons-why-the-worst-co-workers-are-the-most-successful/)
+- [Should You Ever Ditch a Friend for Good?](https://inspiration.allwomenstalk.com/reasons-to-ditch-a-friend-for-good/)
+- [7 Reasons You Won't Enjoy Sharing a House when You're over 30](https://lifestyle.allwomenstalk.com/reasons-you-wont-enjoy-sharing-a-house-when-youre-over-30/)
 - [disadvantages of popping pimples](https://skincare.allwomenstalk.com/majorly-important-reasons-not-to-pop-a-pimple/)
-- [Understanding Why It's Cool to Embrace the Single ...](https://love.allwomenstalk.com/reasons-why-its-okay-to-be-single/)
-- [11 Reasons Why the Worst Co-Workers Are the Most S...](https://funny.allwomenstalk.com/reasons-why-the-worst-co-workers-are-the-most-successful/)
-- [7 Possible Reasons You May Not Have an Early Retir...](https://money.allwomenstalk.com/possible-reasons-you-may-not-have-an-early-retirement/)
-- [Should You Ever Ditch a Friend for Good? ...](https://inspiration.allwomenstalk.com/reasons-to-ditch-a-friend-for-good/)
-- [7 Reasons You Should Learn to Say No to Others ...](https://inspiration.allwomenstalk.com/reasons-you-should-learn-to-say-no-to-others/)
-- [7 Reasons Not to Travel That do Not Compute ...](https://travel.allwomenstalk.com/reasons-not-to-travel-that-do-not-compute/)
-- [7 Reasons You Won't Enjoy Sharing a House when You...](https://lifestyle.allwomenstalk.com/reasons-you-wont-enjoy-sharing-a-house-when-youre-over-30/)
-- [7 Reasons to Stay out of the Sun ...](https://skincare.allwomenstalk.com/reasons-to-stay-out-of-the-sun/)
-- [7 Reasons Children do Not Want to Go to School ...](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
+- [Why is This Newlywed Choosing to Die?](https://health.allwomenstalk.com/why-is-this-newly-wed-choosing-to-die/)
+- [7 Reasons You Should Learn to Say No to Others](https://inspiration.allwomenstalk.com/reasons-you-should-learn-to-say-no-to-others/)
+- [7 Reasons Not to Travel That do Not Compute](https://travel.allwomenstalk.com/reasons-not-to-travel-that-do-not-compute/)
+- [7 Reasons Why We All Need Alone Time](https://lifestyle.allwomenstalk.com/reasons-why-we-all-need-alone-time/)
+- [7 Reasons to Stay out of the Sun](https://skincare.allwomenstalk.com/reasons-to-stay-out-of-the-sun/)
+- [7 Reasons Children do Not Want to Go to School](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
 
 ## Site Information
 

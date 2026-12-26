@@ -1,12 +1,12 @@
 ---
-title: "7 Smart Things to do with Your Tax Refund ..."
-description: "Build an Emergency Savings Account; Pay off Your Credit Card Debt; Refinance Your Mortgage Loan; Start Your Own Business; Remodel Your Home"
+title: "7 Smart Things to do with Your Tax Refund"
+description: "Rather than waste money from the government, consider smart things to do with your tax refund."
 url: "https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Smart Things to do with Your Tax Refund ...
+# 7 Smart Things to do with Your Tax Refund
 
 Rather than waste money from the government, consider smart things to do with your tax refund. Most people can't wait to file their annual tax return, especially if they're expecting money. There are many uses for this money, but unfortunately, a number of people squander their refunds. Be smart with your money. Here are seven smart things to do with your tax refund.
 
@@ -42,18 +42,18 @@ Getting a check from the federal government can make your day and you might thin
 
 ## Related Posts
 
-- [7 Bad Money Habits to Break in 2013 ...](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
-- [9 Advantages of Using Prepaid Cards to Manage Fina...](https://money.allwomenstalk.com/advantages-of-using-prepaid-cards-to-manage-finances/)
-- [impress mortgage](https://money.allwomenstalk.com/ways-to-impress-a-mortgage-lender/)
-- [8 Ways to Spring Clean Your Finances ...](https://money.allwomenstalk.com/ways-to-spring-clean-your-finances/)
-- [7 Ways to Increase Your Income in 2013 ...](https://money.allwomenstalk.com/ways-to-increase-your-income-in/)
-- [7 Common Money Fears and How to Tackle Them ...](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
-- [7 Ways to Increase Your Income This Year ...](https://money.allwomenstalk.com/ways-to-increase-your-income-this-year/)
+- [7 Bad Money Habits to Break in 2013](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
+- [7 Steps to Financial Fitness in 2013](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [7 Common Money Fears and How to Tackle Them](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
+- [8 Tips to Help You Pay off Your Debt](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
 - [money problems in marriage](https://money.allwomenstalk.com/ways-to-avoid-money-problems-in-marriage/)
-- [7 Steps to Financial Fitness in 2013 ...](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
-- [8 Tips to Help You Pay off Your Debt ...](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
-- [7 Ways to save Money While Spending It ...](https://money.allwomenstalk.com/ways-to-save-money-while-spending-it/)
-- [7 Ways to Prep for Tax Time ...](https://money.allwomenstalk.com/ways-to-prep-for-tax-time/)
+- [7 Ways to Increase Your Income This Year](https://money.allwomenstalk.com/ways-to-increase-your-income-this-year/)
+- [8 Ways to Spring Clean Your Finances](https://money.allwomenstalk.com/ways-to-spring-clean-your-finances/)
+- [9 Advantages of Using Prepaid Cards to Manage Finances](https://money.allwomenstalk.com/advantages-of-using-prepaid-cards-to-manage-finances/)
+- [impress mortgage](https://money.allwomenstalk.com/ways-to-impress-a-mortgage-lender/)
+- [7 Ways to Increase Your Income in 2013](https://money.allwomenstalk.com/ways-to-increase-your-income-in/)
+- [7 Ways to save Money While Spending It](https://money.allwomenstalk.com/ways-to-save-money-while-spending-it/)
+- [7 Ways to Prep for Tax Time](https://money.allwomenstalk.com/ways-to-prep-for-tax-time/)
 
 ## Site Information
 

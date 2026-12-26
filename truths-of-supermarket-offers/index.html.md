@@ -1,12 +1,12 @@
 ---
-title: "7 Truths of Supermarket Offers ..."
-description: "‘Yo-Yo’ Pricing; The Hidden ‘Yo-Yo’ Tactic; The Deal Doesn’t Apply to Everyone; The Deal Isn’t Real; By One Get One Free?"
+title: "7 Truths of Supermarket Offers"
+description: "Just what is the truth of supermarket offers?"
 url: "https://money.allwomenstalk.com/truths-of-supermarket-offers/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Truths of Supermarket Offers ...
+# 7 Truths of Supermarket Offers
 
 Just what is the truth of supermarket offers? I don’t know how mad it is in the US, but there has been a price war raging among the UK top supermarkets for a decade now, and you can see ads for supermarket offers just about anywhere and everywhere. The thing is, despite all these ‘fantastic’ offers and savings that are splashed all over the television, Internet, newspapers and radio, our grocery bills just keep on rising and rising. So what’s going on? Are all these supermarket offers there to hide what’s really happening to the prices – that really there is a cent here and a penny there added every week. Let’s try and unearth the truth of supermarket offers, shall we?
 
@@ -42,18 +42,18 @@ I think the lesson we can learn from the truth about supermarket offers is that 
 
 ## Related Posts
 
-- [unnecessary makeup products](https://beauty.allwomenstalk.com/ways-to-cut-unnecessary-beauty-costs/)
-- [save 10 dollars a day for a year](https://money.allwomenstalk.com/easy-ways-to-save-10-a-day/)
-- [coupons for beginners](https://money.allwomenstalk.com/tips-for-coupon-beginners/)
-- [best app for saving money](https://money.allwomenstalk.com/best-apps-to-help-you-save-money/)
 - [how to make money on weekend](https://money.allwomenstalk.com/ways-to-make-money-on-weekends/)
 - [how to save money on beauty products](https://beauty.allwomenstalk.com/valuable-pointers-on-how-to-save-money-on-beauty-products/)
 - [girls statement shoes](https://shoes.allwomenstalk.com/statement-shoes-that-wont-break-the-bank/)
+- [how to save money shipping on ebay](https://money.allwomenstalk.com/ways-to-save-money-on-ebay/)
+- [unnecessary makeup products](https://beauty.allwomenstalk.com/ways-to-cut-unnecessary-beauty-costs/)
+- [coupons for beginners](https://money.allwomenstalk.com/tips-for-coupon-beginners/)
+- [save 10 dollars a day for a year](https://money.allwomenstalk.com/easy-ways-to-save-10-a-day/)
+- [best app for saving money](https://money.allwomenstalk.com/best-apps-to-help-you-save-money/)
 - [thrifty clothing store](https://money.allwomenstalk.com/thrifty-tips-to-remember-when-shopping-for-clothes/)
 - [how to control my spending](https://money.allwomenstalk.com/tips-to-control-your-spending-habits/)
-- [how to save money shipping on ebay](https://money.allwomenstalk.com/ways-to-save-money-on-ebay/)
-- [7 Tips for Shopping Overseas ...](https://travel.allwomenstalk.com/7-tips-for-shopping-overseas/)
-- [7 Annoying Things about Supermarkets ...](https://lifestyle.allwomenstalk.com/annoying-things-about-supermarkets/)
+- [7 Tips for Shopping Overseas](https://travel.allwomenstalk.com/7-tips-for-shopping-overseas/)
+- [7 Annoying Things about Supermarkets](https://lifestyle.allwomenstalk.com/annoying-things-about-supermarkets/)
 
 ## Site Information
 

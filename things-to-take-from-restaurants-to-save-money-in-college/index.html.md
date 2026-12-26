@@ -1,12 +1,12 @@
 ---
-title: "8 Things to Take from Restaurants to save Money in College ..."
-description: "Napkins; Sugar and Sweeteners; Salt and Pepper; Condiments; Silverware"
+title: "8 Things to Take from Restaurants to save Money in College"
+description: "You may think it’s difficult to save money in college, but there are tons of tips and tricks that can help you shave off costs."
 url: "https://money.allwomenstalk.com/things-to-take-from-restaurants-to-save-money-in-college/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Things to Take from Restaurants to save Money in College ...
+# 8 Things to Take from Restaurants to save Money in College
 
 You may think it’s difficult to save money in college, but there are tons of tips and tricks that can help you shave off costs. Fast food restaurants are the ideal place for stocking your kitchen, so if you’re not afraid of getting a few dirty looks from the employees, follow these tips and you’ll definitely save money in college!
 
@@ -46,18 +46,18 @@ Keep in mind that all these things need to be taken in moderation. They may be f
 
 ## Related Posts
 
-- [8 Thrifty Tips to save Money on Health Food ...](https://money.allwomenstalk.com/thrifty-tips-to-save-money-on-health-food/)
-- [10 Generic Brand Items to Buy to save Money ...](https://money.allwomenstalk.com/generic-brand-items-to-buy-to-save-money/)
-- [ways to save money when you have a baby](https://money.allwomenstalk.com/ways-to-save-money-when-youre-having-a-baby/)
-- [8 Ways to save Money on Makeup ...](https://makeup.allwomenstalk.com/ways-to-save-money-on-makeup/)
-- [9 Ways to save Money at the Grocery Store ...](https://money.allwomenstalk.com/ways-to-save-money-at-the-grocery-store/)
+- [7 Frugal Tips for Cutting Pet Care Costs](https://money.allwomenstalk.com/frugal-tips-for-cutting-pet-care-costs/)
 - [conscientious consumerism](https://lifestyle.allwomenstalk.com/simple-ways-to-be-a-conscientious-consumer/)
-- [7 Tips to Re-do Your Baby's Nursery on a Dime ...](https://money.allwomenstalk.com/tips-to-re-do-your-babys-nursery-on-a-dime/)
-- [7 Ways to Use Grocery Coupons Effectively ...](https://money.allwomenstalk.com/ways-to-use-grocery-coupons-effectively/)
-- [8 Tips on How to save Money on Skincare ...](https://skincare.allwomenstalk.com/tips-on-how-to-save-money-on-skincare/)
-- [7 Frugal Tips for Cutting Pet Care Costs ...](https://money.allwomenstalk.com/frugal-tips-for-cutting-pet-care-costs/)
-- [8 Ways to save Money on Food ...](https://money.allwomenstalk.com/ways-to-save-money-on-food/)
-- [8 Smart Tips on How to save Money ...](https://money.allwomenstalk.com/smart-tips-on-how-to-save-money/)
+- [ways to save money when you have a baby](https://money.allwomenstalk.com/ways-to-save-money-when-youre-having-a-baby/)
+- [7 Ways to Use Grocery Coupons Effectively](https://money.allwomenstalk.com/ways-to-use-grocery-coupons-effectively/)
+- [8 Tips on How to save Money on Skincare](https://skincare.allwomenstalk.com/tips-on-how-to-save-money-on-skincare/)
+- [8 Thrifty Tips to save Money on Health Food](https://money.allwomenstalk.com/thrifty-tips-to-save-money-on-health-food/)
+- [10 Generic Brand Items to Buy to save Money](https://money.allwomenstalk.com/generic-brand-items-to-buy-to-save-money/)
+- [9 Ways to save Money at the Grocery Store](https://money.allwomenstalk.com/ways-to-save-money-at-the-grocery-store/)
+- [7 Tips to Re-do Your Baby's Nursery on a Dime](https://money.allwomenstalk.com/tips-to-re-do-your-babys-nursery-on-a-dime/)
+- [8 Ways to save Money on Makeup](https://makeup.allwomenstalk.com/ways-to-save-money-on-makeup/)
+- [8 Ways to save Money on Food](https://money.allwomenstalk.com/ways-to-save-money-on-food/)
+- [8 Smart Tips on How to save Money](https://money.allwomenstalk.com/smart-tips-on-how-to-save-money/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Questions to Ask before Lending Your Friends Money ..."
-description: "What’s the Money for?; Does Your Friend Have a Bad Money Reputation?; Has Your Friend Helped You in the past?; Do You Have the Money?"
+title: "7 Questions to Ask before Lending Your Friends Money"
+description: "There are several questions to ask before lending money. If a friend needs financial help, you might be quick to jump in and offer assistance."
 url: "https://money.allwomenstalk.com/questions-to-ask-before-lending-your-friends-money/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Questions to Ask before Lending Your Friends Money ...
+# 7 Questions to Ask before Lending Your Friends Money
 
 There are several questions to ask before lending money. If a friend needs financial help, you might be quick to jump in and offer assistance. This is especially true if you have additional cash. But sometimes, lending money can trigger problems with the borrower. To avoid any issues, here are seven questions to ask before lending money to friends.
 
@@ -42,18 +42,18 @@ Lending money to friends is risky business; but at the end of the day, you have 
 
 ## Related Posts
 
-- [how to avoid bad credit](https://money.allwomenstalk.com/dos-and-donts-when-you-have-poor-credit/)
 - [how does a young person get a credit card?](https://money.allwomenstalk.com/reasons-why-youre-too-young-for-a-credit-card/)
-- [where can i get help with money](https://money.allwomenstalk.com/tips-on-asking-for-financial-help/)
-- [collecting money in the workplace](https://money.allwomenstalk.com/hints-for-how-to-avoid-money-collections-at-work/)
-- [signs of a frugal person](https://money.allwomenstalk.com/obvious-signs-youre-becoming-less-frugal-with-your-money/)
+- [how to avoid bad credit](https://money.allwomenstalk.com/dos-and-donts-when-you-have-poor-credit/)
 - [what can i buy with credit](https://money.allwomenstalk.com/purchases-you-should-always-make-with-a-credit-card/)
 - [maximizing credit card rewards](https://money.allwomenstalk.com/simple-ways-to-maximize-credit-card-rewards/)
+- [collecting money in the workplace](https://money.allwomenstalk.com/hints-for-how-to-avoid-money-collections-at-work/)
 - [freeloading friend](https://money.allwomenstalk.com/best-ways-to-deal-with-a-moocher/)
 - [freehost valencia](https://money.allwomenstalk.com/lessons-you-learn-while-living-paycheck-to-paycheck/)
+- [where can i get help with money](https://money.allwomenstalk.com/tips-on-asking-for-financial-help/)
+- [signs of a frugal person](https://money.allwomenstalk.com/obvious-signs-youre-becoming-less-frugal-with-your-money/)
 - [cash money & marvelous](https://money.allwomenstalk.com/money-mantras-you-need-to-adopt-in/)
-- [7 Questions to Ask Yourself before Your First Time...](https://love.allwomenstalk.com/7-questions-to-ask-yourself-before-your-first-time/)
-- [7 Ways to Be a Great Friend ...](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
+- [7 Questions to Ask Yourself before Your First Time](https://love.allwomenstalk.com/7-questions-to-ask-yourself-before-your-first-time/)
+- [7 Ways to Be a Great Friend](https://allwomenstalk.com/7-ways-to-be-a-great-friend/)
 
 ## Site Information
 

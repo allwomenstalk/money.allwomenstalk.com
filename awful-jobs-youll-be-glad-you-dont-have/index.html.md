@@ -1,12 +1,12 @@
 ---
-title: "7 Awful Jobs You'll Be Glad You Don't Have ..."
-description: "Hazmat Diver; Leather Tanner; Mortician; Poultry Processor; Crime Scene Cleaner"
+title: "7 Awful Jobs You'll Be Glad You Don't Have"
+description: "If you think your job is bad, just wait until you hear about these awful jobs!"
 url: "https://money.allwomenstalk.com/awful-jobs-youll-be-glad-you-dont-have/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awful Jobs You'll Be Glad You Don't Have ...
+# 7 Awful Jobs You'll Be Glad You Don't Have
 
 If you think your job is bad, just wait until you hear about these awful jobs! These are real jobs that real people must do in order to keep the world functioning as it needs to, but let’s face it - you’re glad it’s not you that has to clean the puke from underneath roller coasters! Here are the top seven on my list of awful jobs I am so glad I don’t have!
 
@@ -56,18 +56,18 @@ Does your job sound great now? These jobs are smelly, dirty and disgusting and, 
 
 ## Related Posts
 
-- [can you quit a part time job at any time](https://money.allwomenstalk.com/reasons-why-you-shouldnt-abruptly-quit-your-part-time-job/)
-- [rude interview questions](https://lifestyle.allwomenstalk.com/excellent-answers-for-awkward-interview-questions/)
-- [tips for phone interviews](https://money.allwomenstalk.com/phone-interview-tips-you-need-to-know-to-get-that-dream-job/)
-- [dream meaning of owning a restaurant](https://money.allwomenstalk.com/things-to-consider-if-you-dream-of-opening-a-restaurant/)
-- [creative job interview outfit](https://fashion.allwomenstalk.com/job-interviews-creative-ways-to-dress-up-your-outfit/)
-- [passion and career](https://inspiration.allwomenstalk.com/ways-to-grow-your-passion-and-career/)
-- [how to gain respect at workplace](https://money.allwomenstalk.com/ways-to-gain-respect-at-work/)
-- [jewellery interview questions and answers](https://money.allwomenstalk.com/tips-on-how-to-answer-tough-interview-questions/)
-- [6 months unemployed](https://money.allwomenstalk.com/reasons-why-youre-still-unemployed-after-several-months/)
 - [skills of a writer](https://books.allwomenstalk.com/skills-of-successful-writers-to-master-today/)
-- [7 High Paying Jobs That do Not Need a College Degr...](https://lifestyle.allwomenstalk.com/high-paying-jobs-that-do-not-need-a-college-degree/)
-- [7 Ways to Ruin Your Resume ...](https://allwomenstalk.com/7-ways-to-ruin-your-resume/)
+- [6 months unemployed](https://money.allwomenstalk.com/reasons-why-youre-still-unemployed-after-several-months/)
+- [jewellery interview questions and answers](https://money.allwomenstalk.com/tips-on-how-to-answer-tough-interview-questions/)
+- [how to gain respect at workplace](https://money.allwomenstalk.com/ways-to-gain-respect-at-work/)
+- [passion and career](https://inspiration.allwomenstalk.com/ways-to-grow-your-passion-and-career/)
+- [creative job interview outfit](https://fashion.allwomenstalk.com/job-interviews-creative-ways-to-dress-up-your-outfit/)
+- [dream meaning of owning a restaurant](https://money.allwomenstalk.com/things-to-consider-if-you-dream-of-opening-a-restaurant/)
+- [tips for phone interviews](https://money.allwomenstalk.com/phone-interview-tips-you-need-to-know-to-get-that-dream-job/)
+- [rude interview questions](https://lifestyle.allwomenstalk.com/excellent-answers-for-awkward-interview-questions/)
+- [can you quit a part time job at any time](https://money.allwomenstalk.com/reasons-why-you-shouldnt-abruptly-quit-your-part-time-job/)
+- [7 High Paying Jobs That do Not Need a College Degree](https://lifestyle.allwomenstalk.com/high-paying-jobs-that-do-not-need-a-college-degree/)
+- [7 Ways to Ruin Your Resume](https://allwomenstalk.com/7-ways-to-ruin-your-resume/)
 
 ## Site Information
 

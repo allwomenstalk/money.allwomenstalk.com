@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Not Include in a Resume ..."
-description: "Irrelevant Information; Negative and/or Hateful Statements; Favorite Books/Movies Etc…; Jokes; Lies"
+title: "7 Things to Not Include in a Resume"
+description: "What Not To Include in a Resume, what to include in a resume, what to say only if you’re asked and which information should you hold on to until you’re…"
 url: "https://money.allwomenstalk.com/things-to-not-include-in-a-resume/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Things to Not Include in a Resume ...
+# 7 Things to Not Include in a Resume
 
 What Not To Include in a Resume, what to include in a resume, what to say only if you’re asked and which information should you hold on to until you’re invited for an interview? Yes, all these questions are a perfectly normal part of your job-seeking strategy, the most important of them, of course being what NOT to include in a resume! So, in case you’ve been turned down more times than you really want to remember, read these 7 tips on what not to include in a resume and you might be able to find the problem, fix it on time and land the job of your dreams!
 
@@ -44,18 +44,18 @@ Top Photo Credit: _data.whicdn.com_
 
 ## Related Posts
 
-- [5 Thing Not to do in Your Garden ...](https://gardening.allwomenstalk.com/5-thing-not-to-do-in-your-garden/)
-- [5 Things NOT to do in a Garden ...](https://gardening.allwomenstalk.com/5-things-not-to-do-in-a-garden/)
-- [10 Things to Absolutely and Definitely Not Buy dur...](https://money.allwomenstalk.com/things-to-absolutely-and-definitely-not-buy-during-the-holidays/)
-- [7 Things to Avoid when You Quit Smoking ...](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
-- [10 Things That Are Ruining Your Smile ...](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
-- [healthtipstop](https://diet.allwomenstalk.com/most-useless-things-to-put-into-your-salad/)
-- [7 Things You Should Definitely Not Buy for Kids .....](https://parenting.allwomenstalk.com/7-things-you-should-definitely-not-buy-for-kids/)
+- [7 Things You Should Definitely Not Buy for Kids](https://parenting.allwomenstalk.com/7-things-you-should-definitely-not-buy-for-kids/)
+- [10 Things to Absolutely and Definitely Not Buy during the Holidays](https://money.allwomenstalk.com/things-to-absolutely-and-definitely-not-buy-during-the-holidays/)
+- [5 Things NOT to do in a Garden](https://gardening.allwomenstalk.com/5-things-not-to-do-in-a-garden/)
+- [5 Things Not to do in the Garden](https://gardening.allwomenstalk.com/5-things-not-to-do-in-the-garden/)
 - [nice dinner](https://cooking.allwomenstalk.com/7-foods-you-shouldnt-make-for-a-romantic-dinner/)
+- [healthtipstop](https://diet.allwomenstalk.com/most-useless-things-to-put-into-your-salad/)
+- [5 Thing Not to do in Your Garden](https://gardening.allwomenstalk.com/5-thing-not-to-do-in-your-garden/)
 - [jobs to avoid with copd](https://health.allwomenstalk.com/7-worst-jobs-for-the-health-of-your-lungs/)
-- [5 Things Not to do in the Garden ...](https://gardening.allwomenstalk.com/5-things-not-to-do-in-the-garden/)
-- [7 Ways to Ruin Your Resume ...](https://allwomenstalk.com/7-ways-to-ruin-your-resume/)
-- [8 Job Interview No-Nos ...](https://allwomenstalk.com/8-job-interview-no-nos/)
+- [7 Things to Avoid when You Quit Smoking](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
+- [10 Things That Are Ruining Your Smile](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
+- [7 Ways to Ruin Your Resume](https://allwomenstalk.com/7-ways-to-ruin-your-resume/)
+- [8 Job Interview No-Nos](https://allwomenstalk.com/8-job-interview-no-nos/)
 
 ## Site Information
 

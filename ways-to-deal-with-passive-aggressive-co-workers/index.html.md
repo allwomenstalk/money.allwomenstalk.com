@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Deal with Passive Aggressive Co-Workers ..."
-description: "What to Look for; Its Roots; How It Manifests at Work; Embrace Conflict; Set Limits and Consequences"
+title: "7 Ways to Deal with Passive Aggressive Co-Workers"
+description: "I’m sure you’ve encountered a few passive aggressive co-workers in your lifetime."
 url: "https://money.allwomenstalk.com/ways-to-deal-with-passive-aggressive-co-workers/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Ways to Deal with Passive Aggressive Co\-Workers ...
+# 7 Ways to Deal with Passive Aggressive Co\-Workers
 
 I’m sure you’ve encountered a few passive aggressive co-workers in your lifetime. While everyone can be passive aggressive from time to time (particularly in an occupational environment), there are individuals who commonly display these attributes and routinely fall into the passive aggressive ‘camp.’ In the following paragraphs, I'll be informing you how to tell someone’s being passive aggressive, how their behavior manifests and ultimately ways in which you can deal with these types of co-workers.
 
@@ -44,18 +44,18 @@ What passive aggressive experiences have you had and how have you handled collea
 
 ## Related Posts
 
-- [Dealing with Passive, Aggressive Family, Friends a...](https://inspiration.allwomenstalk.com/dealing-with-passive-aggressive-family-friends-and-others/)
-- [7 Ways to Deal with the Chronic Complainer in Your...](https://inspiration.allwomenstalk.com/ways-to-deal-with-the-chronic-complainer-in-your-life/)
-- [What to do when You're Body Shamed ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
-- [Here's How to Deal with Annoying Co-workers ...](https://money.allwomenstalk.com/heres-how-to-deal-with-annoying-co-workers/)
-- [7 Ways to Handle Competitive Co-Workers ...](https://money.allwomenstalk.com/ways-to-handle-competitive-co-workers/)
-- [How to Make Friends if You're Not the "Popular" Ty...](https://inspiration.allwomenstalk.com/readerknows-how-to-make-friends-if-youre-not-the-popular-type/)
-- [Here Are the 7 Politest Ways to Break up with Some...](https://love.allwomenstalk.com/here-are-the-politest-ways-to-break-up-with-someone/)
-- [How to Make Peace with the Mean Girls in Your Work...](https://money.allwomenstalk.com/how-to-make-peace-with-the-mean-girls-in-your-workplace/)
-- [10 Worst Ways to Resolve a Fight with Your Girlfri...](https://funny.allwomenstalk.com/worst-ways-to-resolve-a-fight-with-your-girlfriend/)
-- [Be the Best BFF Ever with These Simple Suggestions...](https://inspiration.allwomenstalk.com/be-the-best-bff-ever-with-these-simple-suggestions/)
-- [7 Ways to Say No to Your Boss ...](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
-- [8 Easy and Effective Ways to Cope with Annoying Co...](https://lifestyle.allwomenstalk.com/easy-and-effective-ways-to-cope-with-annoying-co-workers/)
+- [7 Ways to Deal with the Chronic Complainer in Your Life](https://inspiration.allwomenstalk.com/ways-to-deal-with-the-chronic-complainer-in-your-life/)
+- [7 Ways to Handle Competitive Co-Workers](https://money.allwomenstalk.com/ways-to-handle-competitive-co-workers/)
+- [Here Are the 7 Politest Ways to Break up with Someone](https://love.allwomenstalk.com/here-are-the-politest-ways-to-break-up-with-someone/)
+- [Here's How to Deal with Annoying Co-workers](https://money.allwomenstalk.com/heres-how-to-deal-with-annoying-co-workers/)
+- [Dealing with Passive, Aggressive Family, Friends and Others](https://inspiration.allwomenstalk.com/dealing-with-passive-aggressive-family-friends-and-others/)
+- [10 Worst Ways to Resolve a Fight with Your Girlfriend](https://funny.allwomenstalk.com/worst-ways-to-resolve-a-fight-with-your-girlfriend/)
+- [How to Make Friends if You're Not the "Popular" Type](https://inspiration.allwomenstalk.com/readerknows-how-to-make-friends-if-youre-not-the-popular-type/)
+- [How to Make Peace with the Mean Girls in Your Workplace](https://money.allwomenstalk.com/how-to-make-peace-with-the-mean-girls-in-your-workplace/)
+- [What to do when You're Body Shamed](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
+- [Be the Best BFF Ever with These Simple Suggestions](https://inspiration.allwomenstalk.com/be-the-best-bff-ever-with-these-simple-suggestions/)
+- [7 Ways to Say No to Your Boss](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
+- [8 Easy and Effective Ways to Cope with Annoying Co-Workers](https://lifestyle.allwomenstalk.com/easy-and-effective-ways-to-cope-with-annoying-co-workers/)
 
 ## Site Information
 

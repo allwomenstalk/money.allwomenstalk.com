@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should do if You Are Stumped during a Job Interview ..."
-description: "Stay Calm; Don’t Say “I Don’t Know”; Ask Questions; Tell the Interviewer How You Would Find an Answer; Buy Some Time"
+title: "7 Things You Should do if You Are Stumped during a Job Interview"
+description: "The thought of not being able to answer an important question can be quite scary, so here are a few things you should do if you are stumped in the middle…"
 url: "https://money.allwomenstalk.com/things-you-should-do-if-you-are-stumped-during-a-job-interview/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# 7 Things You Should do if You Are Stumped during a Job Interview ...
+# 7 Things You Should do if You Are Stumped during a Job Interview
 
 The thought of not being able to answer an important question can be quite scary, so here are a few things you should do if you are stumped in the middle of the interview. You should know that this happens more often than you might think, so try not to panic. Even though the silence can seem excruciating, being prepared for not being able to answer a question can help you relax a bit and make the most of a difficult situation. So if you are strapped for an answer the next time you are at a job interview, here are a few important things you should do:
 
@@ -47,18 +47,18 @@ Sources:
 
 ## Related Posts
 
-- [laid back suit](https://fashion.allwomenstalk.com/how-to-do-laidback-style-at-the-office/)
-- [truity enneagram test](https://teen.allwomenstalk.com/problems-picking-a-major-personality-tests-thatll-tell-you-which-career-is-your-calling/)
 - [dilbert salary](https://funny.allwomenstalk.com/wry-observations-of-life-at-work-by-dilbert/)
 - [describe me in one word](https://money.allwomenstalk.com/words-to-describe-yourself-with-to-ace-an-interview/)
-- [guarantee interview q&as](https://money.allwomenstalk.com/interview-tips-thatll-guarantee-youll-get-a-position/)
-- [business biographies](https://books.allwomenstalk.com/must-read-business-leader-biographies-thatll-give-you-tips-to-succeed/)
 - [devenie young](https://fashion.allwomenstalk.com/do-you-dream-of-becoming-a-designer-heres-how-to-do-it-while-youre-young/)
-- [novel and adaptive thinking meaning](https://money.allwomenstalk.com/work-skills-youll-need-to-be-successful-in-the-future/)
-- [covering tattoos with other tattoos](https://beauty.allwomenstalk.com/methods-for-covering-up-your-tattoos-at-work/)
 - [how to make cubicle more private](https://money.allwomenstalk.com/dread-going-to-work-heres-how-to-have-the-best-cubicle-in-the-world/)
-- [10 Tips to Ace That Interview ...](https://allwomenstalk.com/10-tips-to-ace-that-interview/)
-- [10 Tips on Finding a Job ...](https://allwomenstalk.com/10-tips-on-finding-a-job/)
+- [laid back suit](https://fashion.allwomenstalk.com/how-to-do-laidback-style-at-the-office/)
+- [truity enneagram test](https://teen.allwomenstalk.com/problems-picking-a-major-personality-tests-thatll-tell-you-which-career-is-your-calling/)
+- [business biographies](https://books.allwomenstalk.com/must-read-business-leader-biographies-thatll-give-you-tips-to-succeed/)
+- [covering tattoos with other tattoos](https://beauty.allwomenstalk.com/methods-for-covering-up-your-tattoos-at-work/)
+- [guarantee interview q&as](https://money.allwomenstalk.com/interview-tips-thatll-guarantee-youll-get-a-position/)
+- [novel and adaptive thinking meaning](https://money.allwomenstalk.com/work-skills-youll-need-to-be-successful-in-the-future/)
+- [10 Tips to Ace That Interview](https://allwomenstalk.com/10-tips-to-ace-that-interview/)
+- [10 Tips on Finding a Job](https://allwomenstalk.com/10-tips-on-finding-a-job/)
 
 ## Site Information
 

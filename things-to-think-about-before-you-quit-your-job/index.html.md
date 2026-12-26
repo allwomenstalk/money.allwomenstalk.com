@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Think about before You Quit Your Job ..."
-description: "Do You Have a New Job Lined up?; Are You Stressed?; Do You like What You do?; Is Medical Insurance an Issue?; Do You Have Anything in Savings?"
+title: "7 Things to Think about before You Quit Your Job"
+description: "If you’re having a hard time at work and are considering leaving, take some time to consider these things to think about before you quit your job."
 url: "https://money.allwomenstalk.com/things-to-think-about-before-you-quit-your-job/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Things to Think about before You Quit Your Job ...
+# 7 Things to Think about before You Quit Your Job
 
 If you’re having a hard time at work and are considering leaving, take some time to consider these things to think about before you quit your job. I know what it is like to have jobs that make you feel unfulfilled and unhappy. What I can tell you is that now, I have a job I love and can’t imagine living without, but before I ever left any job, I considered all seven things below first. Get out a pen and paper, and write down answers to these important thought-provoking questions. These are some great things to think about before you quit your job! Just writing these out will not only help you make a decision, but also give you a peace of mind from answering these questions.
 
@@ -42,18 +42,18 @@ I know from leaving a job I hated that it can be a little scary, but finding a n
 
 ## Related Posts
 
-- [7 Ways to Be Happier at Work ...](https://inspiration.allwomenstalk.com/ways-to-be-happier-at-work/)
-- [9 Ways to Enhance Your Resume and Cover Letter and...](https://money.allwomenstalk.com/ways-to-enhance-your-resume-and-cover-letter-and-land-your-dream-job/)
 - [ways your network can help](https://lifestyle.allwomenstalk.com/ways-networking-can-help-better-your-life/)
-- [9 Steps to the Perfect CV to Land Your Dream Job (...](https://money.allwomenstalk.com/steps-to-the-perfect-cv-to-land-your-dream-job-or-any-job/)
-- [best luxury sedans 2013](https://lifestyle.allwomenstalk.com/luxury-cars-of-to-complement-your-new-job/)
-- [find perfect balance](https://money.allwomenstalk.com/tips-on-how-to-find-the-perfect-balance-between-your-career-and-your-personal-life/)
+- [7 Ways to Be Happier at Work](https://inspiration.allwomenstalk.com/ways-to-be-happier-at-work/)
 - [how to stop being a workaholic](https://money.allwomenstalk.com/great-tips-on-how-to-stop-being-a-workaholic/)
-- [7 Job Search Mistakes to Avoid at All Cost ...](https://money.allwomenstalk.com/job-search-mistakes-to-avoid-like-the-plague/)
+- [find perfect balance](https://money.allwomenstalk.com/tips-on-how-to-find-the-perfect-balance-between-your-career-and-your-personal-life/)
+- [9 Steps to the Perfect CV to Land Your Dream Job (or Any Job!)](https://money.allwomenstalk.com/steps-to-the-perfect-cv-to-land-your-dream-job-or-any-job/)
+- [9 Ways to Enhance Your Resume and Cover Letter and Land Your Dream Job](https://money.allwomenstalk.com/ways-to-enhance-your-resume-and-cover-letter-and-land-your-dream-job/)
+- [best luxury sedans 2013](https://lifestyle.allwomenstalk.com/luxury-cars-of-to-complement-your-new-job/)
 - [steps to becoming a freelance writer](https://lifestyle.allwomenstalk.com/simple-steps-to-becoming-a-freelance-writer-to-start-today/)
-- [7 Absolute Essentials to Keep at Your Office Job ....](https://lifestyle.allwomenstalk.com/absolute-essentials-to-keep-at-your-office-job/)
-- [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
-- [11 Things to do if You Get Laid off ...](https://allwomenstalk.com/11-things-to-do-if-you-get-laid-off/)
+- [7 Job Search Mistakes to Avoid at All Cost](https://money.allwomenstalk.com/job-search-mistakes-to-avoid-like-the-plague/)
+- [7 Absolute Essentials to Keep at Your Office Job](https://lifestyle.allwomenstalk.com/absolute-essentials-to-keep-at-your-office-job/)
+- [8 Reasons to Quit Your Job](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
+- [11 Things to do if You Get Laid off](https://allwomenstalk.com/11-things-to-do-if-you-get-laid-off/)
 
 ## Site Information
 

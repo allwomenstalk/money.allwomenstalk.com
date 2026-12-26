@@ -1,12 +1,12 @@
 ---
-title: "7 Practical Things to do with a Windfall ..."
-description: "Purchase Health Insurance; Buy a House; Get Life Insurance; Start Planning Your Retirement; Pay off Your Debt"
+title: "7 Practical Things to do with a Windfall"
+description: "There are several smart things to do with a windfall, but unfortunately some people put free money to bad use."
 url: "https://money.allwomenstalk.com/practical-things-to-do-with-a-windfall/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2014-06-13"
 ---
 
-# 7 Practical Things to do with a Windfall ...
+# 7 Practical Things to do with a Windfall
 
 There are several smart things to do with a windfall, but unfortunately some people put free money to bad use. A windfall is any extra cash that falls into your lap unexpectedly. It might be an insurance settlement, severance pay, a work bonus or other free money. Most people use this money to go shopping and buy things that they don't need. But as a financially savvy person, you undoubtedly know the importance of good financial choices. Here are seven practical things to do with a windfall.
 
@@ -42,18 +42,18 @@ Windfalls do not happen everyday; therefore, it's important that you make wise f
 
 ## Related Posts
 
-- [7 Essential Things to do in Cape Cod ...](https://travel.allwomenstalk.com/essential-things-to-do-in-cape-cod/)
-- [7 Fun Outdoor Activities to do This Fall ...](https://lifestyle.allwomenstalk.com/fun-outdoor-activities-to-do-this-fall/)
-- [7 Ways to Entertain Yourself if You're Stuck on Be...](https://health.allwomenstalk.com/ways-to-entertain-yourself-if-youre-stuck-on-bed-rest/)
-- [7 Fun Ideas to Help You Embrace Fall ...](https://inspiration.allwomenstalk.com/fun-ideas-to-help-you-embrace-fall/)
-- [7 Exciting Ways to Experience the Great Outdoors ....](https://travel.allwomenstalk.com/exciting-ways-to-experience-the-great-outdoors/)
-- [7 Free Things to do in Colorado with Your Kids ...](https://travel.allwomenstalk.com/free-things-to-do-in-colorado-with-your-kids/)
-- [7 Fun Ways to Make Memories with Your Kids This Fa...](https://parenting.allwomenstalk.com/fun-ways-to-make-memories-with-your-kids-this-fall/)
-- [Fun Activities to Fill Your Free Weekend ...](https://lifestyle.allwomenstalk.com/things-to-do-on-your-free-weekend/)
-- [7 Ways Adults Can Also Have Fun Back to School Sho...](https://money.allwomenstalk.com/ways-adults-can-also-have-fun-back-to-school-shopping/)
-- [7 Activities to do with Your Kids on Weekends ...](https://parenting.allwomenstalk.com/activities-to-do-with-your-kids-on-weekends/)
-- [7 Risky Ways to Make Money ...](https://lifestyle.allwomenstalk.com/risky-ways-to-make-money/)
-- [7 Green Ways to save Money ...](https://lifestyle.allwomenstalk.com/green-ways-to-save-money/)
+- [7 Activities to do with Your Kids on Weekends](https://parenting.allwomenstalk.com/activities-to-do-with-your-kids-on-weekends/)
+- [7 Ways to Entertain Yourself if You're Stuck on Bed-rest](https://health.allwomenstalk.com/ways-to-entertain-yourself-if-youre-stuck-on-bed-rest/)
+- [7 Essential Things to do in Cape Cod](https://travel.allwomenstalk.com/essential-things-to-do-in-cape-cod/)
+- [7 Free Things to do in Colorado with Your Kids](https://travel.allwomenstalk.com/free-things-to-do-in-colorado-with-your-kids/)
+- [7 Exciting Ways to Experience the Great Outdoors](https://travel.allwomenstalk.com/exciting-ways-to-experience-the-great-outdoors/)
+- [Fun Activities to Fill Your Free Weekend](https://lifestyle.allwomenstalk.com/things-to-do-on-your-free-weekend/)
+- [7 Ways Adults Can Also Have Fun Back to School Shopping](https://money.allwomenstalk.com/ways-adults-can-also-have-fun-back-to-school-shopping/)
+- [7 Fun Outdoor Activities to do This Fall](https://lifestyle.allwomenstalk.com/fun-outdoor-activities-to-do-this-fall/)
+- [7 Fun Ways to Make Memories with Your Kids This Fall](https://parenting.allwomenstalk.com/fun-ways-to-make-memories-with-your-kids-this-fall/)
+- [7 Fun Ideas to Help You Embrace Fall](https://inspiration.allwomenstalk.com/fun-ideas-to-help-you-embrace-fall/)
+- [7 Risky Ways to Make Money](https://lifestyle.allwomenstalk.com/risky-ways-to-make-money/)
+- [7 Green Ways to save Money](https://lifestyle.allwomenstalk.com/green-ways-to-save-money/)
 
 ## Site Information
 

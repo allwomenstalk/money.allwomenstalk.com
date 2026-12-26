@@ -1,12 +1,12 @@
 ---
-title: "6 Things That Job Hunters do That Piss off Recruiters ..."
-description: "A Poorly Put Together Resume; No Email Address; No Research on the Company; Functional Resume; Overenthusiasm"
+title: "6 Things That Job Hunters do That Piss off Recruiters"
+description: "There are a number of common mistakes made by job hunters when dealing with recruiters."
 url: "https://money.allwomenstalk.com/things-that-job-hunters-do-that-piss-off-recruiters/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 6 Things That Job Hunters do That Piss off Recruiters ...
+# 6 Things That Job Hunters do That Piss off Recruiters
 
 There are a number of **common mistakes made by job hunters** when dealing with recruiters. They are common pitfalls so knowing how to avoid them is invaluable. These most usual mistakes as identified by recruiters create a poor impression of the job seeker. In spite of the massive amount of career advice and resume advice available these days, the same basic mistakes crop up again and again. To give your application the best chance of success, take care to avoid the following howlers:
 
@@ -36,18 +36,18 @@ Ok, so Works or Word Perfect are not necessarily wrong, but Microsoft Word is th
 
 ## Related Posts
 
-- [7 Simple Ways to Enhance Your Business Productivit...](https://money.allwomenstalk.com/simple-ways-to-enhance-your-business-productivity/)
-- [Tips for Finding a Job after College ...](https://money.allwomenstalk.com/tips-for-finding-a-job-after-college/)
-- [Learn How to Be an Effective Leader Right Here ...](https://money.allwomenstalk.com/learn-how-to-be-an-effective-leader-right-here/)
-- [Using Internship as the First Step to a Successful...](https://money.allwomenstalk.com/using-internship-as-the-first-step-to-a-successful-career/)
-- [Well Paying Part Time Jobs for Students ...](https://money.allwomenstalk.com/good-paying-part-time-jobs-for-students/)
-- [How to Be Your Own Boss by 25 ...](https://money.allwomenstalk.com/how-to-be-your-own-boss-by/)
-- [How to Ask Your Boss for Flexible Working ...](https://money.allwomenstalk.com/how-to-ask-your-boss-for-flexible-working/)
-- [10 Simple Steps to Becoming a Freelancer ...](https://money.allwomenstalk.com/steps-to-becoming-a-freelancer/)
+- [7 Simple Ways to Enhance Your Business Productivity](https://money.allwomenstalk.com/simple-ways-to-enhance-your-business-productivity/)
 - [finding a job in london](https://money.allwomenstalk.com/tips-for-finding-a-job-in-london/)
-- [The 7 Essential Traits You Need to Be Your Own Bos...](https://money.allwomenstalk.com/the-essential-traits-you-need-to-be-your-own-boss/)
-- [7 Things to Not Include in a Resume ...](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
-- [5 Things That Annoy Most People...](https://allwomenstalk.com/5-things-that-annoy-most-people/)
+- [The 7 Essential Traits You Need to Be Your Own Boss](https://money.allwomenstalk.com/the-essential-traits-you-need-to-be-your-own-boss/)
+- [Tips for Finding a Job after College](https://money.allwomenstalk.com/tips-for-finding-a-job-after-college/)
+- [How to Be Your Own Boss by 25](https://money.allwomenstalk.com/how-to-be-your-own-boss-by/)
+- [Using Internship as the First Step to a Successful Career](https://money.allwomenstalk.com/using-internship-as-the-first-step-to-a-successful-career/)
+- [How to Ask Your Boss for Flexible Working](https://money.allwomenstalk.com/how-to-ask-your-boss-for-flexible-working/)
+- [10 Simple Steps to Becoming a Freelancer](https://money.allwomenstalk.com/steps-to-becoming-a-freelancer/)
+- [Learn How to Be an Effective Leader Right Here](https://money.allwomenstalk.com/learn-how-to-be-an-effective-leader-right-here/)
+- [Well Paying Part Time Jobs for Students](https://money.allwomenstalk.com/good-paying-part-time-jobs-for-students/)
+- [7 Things to Not Include in a Resume](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
+- [5 Things That Annoy Most People](https://allwomenstalk.com/5-things-that-annoy-most-people/)
 
 ## Site Information
 

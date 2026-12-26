@@ -1,12 +1,12 @@
 ---
-title: "7 Things You do Every Day That Can Ruin Your Savings ..."
-description: "Window Shopping; Forgetting to Pack a Lunch; Grabbing Coffee; Paying Bills Late; Overspending on a House or Car"
+title: "7 Things You do Every Day That Can Ruin Your Savings"
+description: "There are many things that ruin your savings."
 url: "https://money.allwomenstalk.com/things-you-do-every-day-that-can-ruin-your-savings/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things You do Every Day That Can Ruin Your Savings ...
+# 7 Things You do Every Day That Can Ruin Your Savings
 
 There are many things that ruin your savings. And if you never seem to have money in the bank, taking a look at your money habits can provide clues as to why you're stuck in the same spot financially. But of course, recognizing our own bad money habits isn't easy. We may justify our decisions, or think some decisions aren't a big deal. If you're looking to increase your savings, here are seven things that ruin your savings.
 
@@ -42,18 +42,18 @@ Rather than let bad habits and a non-frugal mindset ruin your savings, aim to ma
 
 ## Related Posts
 
-- [7 Reasons to Not Take Offense at Money Advice ...](https://money.allwomenstalk.com/reasons-to-not-take-offense-at-money-advice/)
-- [7 Reasons Why Your Blog Isn't Making Money ...](https://money.allwomenstalk.com/reasons-why-your-blog-isnt-making-money/)
-- [7 Personal Finance Rules You Should Break ...](https://money.allwomenstalk.com/personal-finance-rules-you-should-break/)
-- [How to Avoid Getting into Debt over Christmas ...](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt-over-christmas/)
-- [If You Haven't Planned for These Expenses, You Sho...](https://money.allwomenstalk.com/expenses-you-havent-planned-for-but-should/)
-- [7 Surefire Ways to Succeed in Any Economy ...](https://money.allwomenstalk.com/surefire-ways-to-succeed-in-any-economy/)
+- [7 Reasons Why Your Blog Isn't Making Money](https://money.allwomenstalk.com/reasons-why-your-blog-isnt-making-money/)
+- [How to Avoid Getting into Debt over Christmas](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt-over-christmas/)
 - [technology causes wastage of money](https://money.allwomenstalk.com/ways-youre-wasting-money-on-technology/)
-- [7 Ways Your Partner Can Ruin Your Finances ...](https://money.allwomenstalk.com/ways-your-partner-can-ruin-your-finances/)
-- [Are You Earning Enough Money? ...](https://money.allwomenstalk.com/signs-that-youre-not-earning-enough-money/)
-- [Everything You Need to Start an Online Business wi...](https://money.allwomenstalk.com/tools-to-start-an-online-business-without-breaking-the-bank/)
-- [7 Things That Secretly Suck up Your Money ...](https://allwomenstalk.com/7-things-that-secretly-suck-up-your-money/)
-- [7 Tips on Saving Money ...](https://allwomenstalk.com/7-tips-on-saving-money/)
+- [7 Personal Finance Rules You Should Break](https://money.allwomenstalk.com/personal-finance-rules-you-should-break/)
+- [Everything You Need to Start an Online Business without Breaking the Bank](https://money.allwomenstalk.com/tools-to-start-an-online-business-without-breaking-the-bank/)
+- [If You Haven't Planned for These Expenses, You Should](https://money.allwomenstalk.com/expenses-you-havent-planned-for-but-should/)
+- [7 Ways Your Partner Can Ruin Your Finances](https://money.allwomenstalk.com/ways-your-partner-can-ruin-your-finances/)
+- [7 Reasons to Not Take Offense at Money Advice](https://money.allwomenstalk.com/reasons-to-not-take-offense-at-money-advice/)
+- [7 Surefire Ways to Succeed in Any Economy](https://money.allwomenstalk.com/surefire-ways-to-succeed-in-any-economy/)
+- [Are You Earning Enough Money?](https://money.allwomenstalk.com/signs-that-youre-not-earning-enough-money/)
+- [7 Things That Secretly Suck up Your Money](https://allwomenstalk.com/7-things-that-secretly-suck-up-your-money/)
+- [7 Tips on Saving Money](https://allwomenstalk.com/7-tips-on-saving-money/)
 
 ## Site Information
 

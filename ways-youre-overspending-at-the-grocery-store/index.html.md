@@ -1,12 +1,12 @@
 ---
-title: "7 Ways You're Overspending at the Grocery Store ..."
-description: "Not Making a List; Buying Items You Already Have; Buying More than You Need for Meals; Bringing the Kids; Shopping While Hungry"
+title: "7 Ways You're Overspending at the Grocery Store"
+description: "If you're on a quest to save money in different areas of personal finance -- you can accomplish this, but you'll need to identify ways you're…"
 url: "https://money.allwomenstalk.com/ways-youre-overspending-at-the-grocery-store/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways You're Overspending at the Grocery Store ...
+# 7 Ways You're Overspending at the Grocery Store
 
 If you're on a quest to save money in different areas of personal finance -- you can accomplish this, but you'll need to identify ways you're overspending at the grocery store. Everything in life is expensive, from housing to food. But although you can't always control how much you spend in certain areas, you can control how much you spend for food at the checkout. Here are seven ways you're overspending at the grocery store.
 
@@ -42,18 +42,18 @@ Food is a necessity, but this doesn't mean a grocery bill has to break the bank.
 
 ## Related Posts
 
-- [cut down the internet](https://inspiration.allwomenstalk.com/ways-to-cut-down-the-time-you-spend-online/)
-- [cheapest clubbing holidays](https://travel.allwomenstalk.com/how-to-party-hard-on-holiday-without-spending-a-ton-of-cash/)
-- [should i buy myself something expensive](https://money.allwomenstalk.com/ways-to-talk-yourself-out-of-buying-something-you-do-not-even-need-or-like/)
-- [money stashes](https://money.allwomenstalk.com/clever-and-crafty-tips-for-stashing-your-cash-at-home/)
-- [make an extra 100 a week](https://money.allwomenstalk.com/awesome-ways-to-earn-an-extra-100-this-weekend/)
-- [the cure wallet](https://money.allwomenstalk.com/how-to-cure-your-shopping-addiction-and-keep-your-wallet-thick/)
-- [are fresh or frozen vegetables cheaper](https://food.allwomenstalk.com/save-money-on-groceries-by-buying-these-vegetables-frozen-rather-than-fresh/)
 - [how to have a cheap christmas](https://money.allwomenstalk.com/ways-to-spend-less-on-christmas-gifts-without-it-showing/)
+- [cut down the internet](https://inspiration.allwomenstalk.com/ways-to-cut-down-the-time-you-spend-online/)
 - [shop your own wardrobe](https://fashion.allwomenstalk.com/ways-to-shop-your-own-closet-and-save-money/)
+- [should i buy myself something expensive](https://money.allwomenstalk.com/ways-to-talk-yourself-out-of-buying-something-you-do-not-even-need-or-like/)
+- [are fresh or frozen vegetables cheaper](https://food.allwomenstalk.com/save-money-on-groceries-by-buying-these-vegetables-frozen-rather-than-fresh/)
+- [the cure wallet](https://money.allwomenstalk.com/how-to-cure-your-shopping-addiction-and-keep-your-wallet-thick/)
+- [cheapest clubbing holidays](https://travel.allwomenstalk.com/how-to-party-hard-on-holiday-without-spending-a-ton-of-cash/)
+- [make an extra 100 a week](https://money.allwomenstalk.com/awesome-ways-to-earn-an-extra-100-this-weekend/)
+- [money stashes](https://money.allwomenstalk.com/clever-and-crafty-tips-for-stashing-your-cash-at-home/)
 - [you have been saving your allowance](https://teen.allwomenstalk.com/tips-for-saving-spending-your-allowance/)
-- [7 Ways to save Money on Eating out ...](https://money.allwomenstalk.com/ways-to-save-money-on-eating-out/)
-- [7 Ways to save Money Eating out ...](https://allwomenstalk.com/7-ways-to-save-money-eating-out/)
+- [7 Ways to save Money on Eating out](https://money.allwomenstalk.com/ways-to-save-money-on-eating-out/)
+- [7 Ways to save Money Eating out](https://allwomenstalk.com/7-ways-to-save-money-eating-out/)
 
 ## Site Information
 

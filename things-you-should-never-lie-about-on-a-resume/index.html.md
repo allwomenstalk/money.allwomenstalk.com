@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Never Lie about on a Resume ..."
-description: "Your Skills; Your Education; Your Gaps in Employment; Your Criminal Record; Your past Salaries"
+title: "7 Things You Should Never Lie about on a Resume"
+description: "You might think that lying on a resume to make yourself look better will increase your chances of getting a job. Of course, you'd be wrong."
 url: "https://money.allwomenstalk.com/things-you-should-never-lie-about-on-a-resume/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2024-02-07"
 ---
 
-# 7 Things You Should Never Lie about on a Resume ...
+# 7 Things You Should Never Lie about on a Resume
 
 You might think that lying on a resume to make yourself look better will increase your chances of getting a job. Of course, you'd be wrong. If you lie, then you'll risk getting in trouble. Even if you get away with it all, do you really want a job that you don't deserve? It's better to tell the truth from the start. Here are a few things you should never lie about on a resume:
 
@@ -56,18 +56,18 @@ If you lie about any of these things, you're only hurting yourself. Have you eve
 
 ## Related Posts
 
-- [fremenies](https://inspiration.allwomenstalk.com/things-women-should-never-apologize-for/)
-- [shouldbesociallyacceptable](https://lifestyle.allwomenstalk.com/things-that-should-be-socially-acceptable/)
-- [things to consider cheating](https://love.allwomenstalk.com/these-things-arent-actually-considered-cheating/)
-- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
-- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
-- [7 Things You Should Never Ever do before Sex ...](https://love.allwomenstalk.com/things-you-should-never-ever-do-before-sex/)
-- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
-- [worst first date spots](https://love.allwomenstalk.com/the-absolute-worst-places-for-a-first-date/)
-- [what makes someone nosey](https://apps.allwomenstalk.com/types-of-people-you-should-un-friend-on-facebook/)
 - [what not to talk about on a first date](https://love.allwomenstalk.com/never-talk-about-these-things-during-a-first-date/)
-- [7 Things to Not Include in a Resume ...](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
-- [10 Things You Should Never Lie to Your Doctor abou...](https://allwomenstalk.com/10-things-you-should-never-lie-to-your-doctor-about/)
+- [what makes someone nosey](https://apps.allwomenstalk.com/types-of-people-you-should-un-friend-on-facebook/)
+- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
+- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
+- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
+- [shouldbesociallyacceptable](https://lifestyle.allwomenstalk.com/things-that-should-be-socially-acceptable/)
+- [fremenies](https://inspiration.allwomenstalk.com/things-women-should-never-apologize-for/)
+- [things to consider cheating](https://love.allwomenstalk.com/these-things-arent-actually-considered-cheating/)
+- [worst first date spots](https://love.allwomenstalk.com/the-absolute-worst-places-for-a-first-date/)
+- [7 Things You Should Never Ever do before Sex](https://love.allwomenstalk.com/things-you-should-never-ever-do-before-sex/)
+- [7 Things to Not Include in a Resume](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
+- [10 Things You Should Never Lie to Your Doctor about](https://allwomenstalk.com/10-things-you-should-never-lie-to-your-doctor-about/)
 
 ## Site Information
 

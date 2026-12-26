@@ -1,12 +1,12 @@
 ---
-title: "3 Tips to Survive Interview Rejection ..."
-description: "Be Selective; Assess Your Weaknesses; Request Feedback"
+title: "3 Tips to Survive Interview Rejection"
+description: "Being rejected after a job interview is never a pleasant experience, especially if all your hopes hung on it."
 url: "https://money.allwomenstalk.com/tips-to-survive-interview-rejection/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 3 Tips to Survive Interview Rejection ...
+# 3 Tips to Survive Interview Rejection
 
 Being rejected after a job interview is never a pleasant experience, especially if all your hopes hung on it. However, there is a tendency to be a little overdramatic when it comes to job rejection, and many individuals fail to view the situation rationally. If you follow these simple steps, and take on board what experience you gain from failed job interviews, you’re likely to become a stronger candidate and ultimately find that perfect job. Here are my top 3 **tips to survive interview rejection**.
 
@@ -28,18 +28,18 @@ You may not always feel comfortable hearing exactly what an interviewer has thou
 
 ## Related Posts
 
-- [The Rules for Designing a Winning ⭐️ Resume ...](https://money.allwomenstalk.com/the-rules-for-designing-a-winning-resume/)
-- [finding a job in london](https://money.allwomenstalk.com/tips-for-finding-a-job-in-london/)
-- [What to do 🤔 before a Job Interview ...](https://money.allwomenstalk.com/what-to-do-before-a-job-interview/)
-- [7 Simple Ways to Enhance Your Business Productivit...](https://money.allwomenstalk.com/simple-ways-to-enhance-your-business-productivity/)
-- [6 Things That Job Hunters do That Piss off Recruit...](https://money.allwomenstalk.com/things-that-job-hunters-do-that-piss-off-recruiters/)
-- [The 7 Essential Traits You Need to Be Your Own Bos...](https://money.allwomenstalk.com/the-essential-traits-you-need-to-be-your-own-boss/)
-- [Tips for Finding a Job after College ...](https://money.allwomenstalk.com/tips-for-finding-a-job-after-college/)
-- [A Humorous Guide to Success at Work ...](https://funny.allwomenstalk.com/a-humorous-guide-to-success-at-work/)
+- [A Humorous Guide to Success at Work](https://funny.allwomenstalk.com/a-humorous-guide-to-success-at-work/)
+- [Office Disease - How to Build a Career and Not Gain Extra Pounds](https://weightloss.allwomenstalk.com/office-disease-how-to-build-a-career-and-not-gain-extra-pounds/)
+- [The Rules for Designing a Winning ⭐️ Resume](https://money.allwomenstalk.com/the-rules-for-designing-a-winning-resume/)
 - [characteristics of a hunter](https://money.allwomenstalk.com/characteristics-of-a-successful-job-hunter/)
-- [Office Disease - How to Build a Career and Not Gai...](https://weightloss.allwomenstalk.com/office-disease-how-to-build-a-career-and-not-gain-extra-pounds/)
-- [7 Tips on Applying for a Job ...](https://parenting.allwomenstalk.com/7-tips-on-applying-for-a-job/)
-- [5 Tips on Dressing for a Successful Job Interview ...](https://allwomenstalk.com/5-tips-on-dressing-for-a-successful-job-interview/)
+- [What to do 🤔 before a Job Interview](https://money.allwomenstalk.com/what-to-do-before-a-job-interview/)
+- [6 Things That Job Hunters do That Piss off Recruiters](https://money.allwomenstalk.com/things-that-job-hunters-do-that-piss-off-recruiters/)
+- [7 Simple Ways to Enhance Your Business Productivity](https://money.allwomenstalk.com/simple-ways-to-enhance-your-business-productivity/)
+- [finding a job in london](https://money.allwomenstalk.com/tips-for-finding-a-job-in-london/)
+- [The 7 Essential Traits You Need to Be Your Own Boss](https://money.allwomenstalk.com/the-essential-traits-you-need-to-be-your-own-boss/)
+- [Tips for Finding a Job after College](https://money.allwomenstalk.com/tips-for-finding-a-job-after-college/)
+- [7 Tips on Applying for a Job](https://parenting.allwomenstalk.com/7-tips-on-applying-for-a-job/)
+- [5 Tips on Dressing for a Successful Job Interview](https://allwomenstalk.com/5-tips-on-dressing-for-a-successful-job-interview/)
 
 ## Site Information
 

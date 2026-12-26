@@ -1,12 +1,12 @@
 ---
-title: "7 Hints for How to Avoid Money Collections at Work ..."
-description: "Can't Afford It; Gather Reinforcements; Opt out; Simply Decline; Don't Feel Guilty"
+title: "7 Hints for How to Avoid Money Collections at Work"
+description: "Are you wondering how to avoid money collections at work?"
 url: "https://money.allwomenstalk.com/hints-for-how-to-avoid-money-collections-at-work/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2024-01-28"
 ---
 
-# 7 Hints for How to Avoid Money Collections at Work ...
+# 7 Hints for How to Avoid Money Collections at Work
 
 Are you wondering how to avoid money collections at work? In many workplaces it seems that the collection envelope is passed around daily for birthdays, weddings, engagements, and new babies. If you work in a large office this can get pretty expensive, and you may feel pressured to contribute even though you don't want to or can't afford to. It's particularly annoying if you hardly know the person being collected for. So here are some tips on how to avoid money collections at work …
 
@@ -42,18 +42,18 @@ Collections are a nice idea, but can quickly get out of control and end up costi
 
 ## Related Posts
 
-- [once you know how to ____________ money, your mone...](https://money.allwomenstalk.com/ways-to-stop-letting-money-control-your-life/)
 - [freeloading friend](https://money.allwomenstalk.com/best-ways-to-deal-with-a-moocher/)
-- [how to live on half your income](https://money.allwomenstalk.com/single-here-are-ways-to-live-off-half-your-income/)
 - [freehost valencia](https://money.allwomenstalk.com/lessons-you-learn-while-living-paycheck-to-paycheck/)
-- [why debt is bad](https://money.allwomenstalk.com/reasons-why-debt-is-bad-for-you/)
 - [where can i get help with money](https://money.allwomenstalk.com/tips-on-asking-for-financial-help/)
-- [spending personality](https://money.allwomenstalk.com/things-your-credit-card-says-about-your-spending-personality/)
-- [why credit matters](https://money.allwomenstalk.com/situations-when-your-credit-matters-the-most/)
-- [cash money & marvelous](https://money.allwomenstalk.com/money-mantras-you-need-to-adopt-in/)
 - [signs of a frugal person](https://money.allwomenstalk.com/obvious-signs-youre-becoming-less-frugal-with-your-money/)
-- [7 Budgeting Tips to save You Money ...](https://money.allwomenstalk.com/budgeting-tips-to-save-you-money/)
-- [7 Best Ways to Get out of Debt ...](https://money.allwomenstalk.com/best-ways-to-get-out-of-debt/)
+- [cash money & marvelous](https://money.allwomenstalk.com/money-mantras-you-need-to-adopt-in/)
+- [once you know how to ____________ money, your money will not take control of you or your life.](https://money.allwomenstalk.com/ways-to-stop-letting-money-control-your-life/)
+- [why credit matters](https://money.allwomenstalk.com/situations-when-your-credit-matters-the-most/)
+- [spending personality](https://money.allwomenstalk.com/things-your-credit-card-says-about-your-spending-personality/)
+- [how to live on half your income](https://money.allwomenstalk.com/single-here-are-ways-to-live-off-half-your-income/)
+- [why debt is bad](https://money.allwomenstalk.com/reasons-why-debt-is-bad-for-you/)
+- [7 Budgeting Tips to save You Money](https://money.allwomenstalk.com/budgeting-tips-to-save-you-money/)
+- [7 Best Ways to Get out of Debt](https://money.allwomenstalk.com/best-ways-to-get-out-of-debt/)
 
 ## Site Information
 

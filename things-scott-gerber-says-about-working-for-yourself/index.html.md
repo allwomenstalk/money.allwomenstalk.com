@@ -1,12 +1,12 @@
 ---
-title: "7 Things Scott Gerber Says about Working for Yourself ..."
-description: "You’re Not Invincible; Simplicity Equals Profits; The Worst Case Scenario; Unoriginality; Startup Costs"
+title: "7 Things Scott Gerber Says about Working for Yourself"
+description: "If you are currently already your own boss, or you are thinking about going self-employed, you should be interested in the things Scott Gerber says about…"
 url: "https://money.allwomenstalk.com/things-scott-gerber-says-about-working-for-yourself/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Things Scott Gerber Says about Working for Yourself ...
+# 7 Things Scott Gerber Says about Working for Yourself
 
 If you are currently already your own boss, or you are thinking about going self-employed, you should be interested in the things Scott Gerber says about working for yourself. There are plenty of people in this world who have lots to say on the subject of working for yourself and I happen to like Scott Gerber. He is the founder of Young Entrepreneur Council and is recognized as the most syndicated columnist on entrepreneurial affairs. But don’t think he is just for the youngster starting their own business. He is clear and precise and he makes sense whatever your age, if you are considering or already are working for yourself.
 
@@ -42,18 +42,18 @@ Working for yourself isn’t a breeze and having an inspirational guide to being
 
 ## Related Posts
 
-- [workersonboard weekly jobs](https://money.allwomenstalk.com/great-websites-to-find-work-at-home-jobs/)
-- [signs you are being headhunted](https://lifestyle.allwomenstalk.com/ways-you-know-youve-made-it-in-your-career/)
 - [bad first week at new job](https://money.allwomenstalk.com/helpful-tips-for-surviving-the-first-week-at-a-new-job/)
-- [things you need in your office](https://lifestyle.allwomenstalk.com/important-things-you-need-to-have-at-your-office-desk/)
 - [chat with boss](https://money.allwomenstalk.com/ways-to-talk-with-your-boss-about-your-future/)
+- [types of work people do](https://lifestyle.allwomenstalk.com/types-of-people-you-find-in-the-work-office/)
 - [how to get exposure](https://money.allwomenstalk.com/useful-tips-for-increasing-your-professional-visibility-and-exposure/)
 - [how to make your business look more professional](https://lifestyle.allwomenstalk.com/tips-to-make-your-business-look-more-professional/)
-- [types of work people do](https://lifestyle.allwomenstalk.com/types-of-people-you-find-in-the-work-office/)
-- [best saleswoman](https://money.allwomenstalk.com/ways-to-become-a-successful-saleswoman/)
+- [things you need in your office](https://lifestyle.allwomenstalk.com/important-things-you-need-to-have-at-your-office-desk/)
+- [signs you are being headhunted](https://lifestyle.allwomenstalk.com/ways-you-know-youve-made-it-in-your-career/)
 - [great first job](https://teen.allwomenstalk.com/best-first-jobs/)
-- [7 Pros and Cons of Starting Your Own Business ...](https://allwomenstalk.com/7-pros-and-cons-of-starting-your-own-business/)
-- [7 Reasons to Work for Yourself ...](https://allwomenstalk.com/7-reasons-to-work-for-yourself/)
+- [best saleswoman](https://money.allwomenstalk.com/ways-to-become-a-successful-saleswoman/)
+- [workersonboard weekly jobs](https://money.allwomenstalk.com/great-websites-to-find-work-at-home-jobs/)
+- [7 Pros and Cons of Starting Your Own Business](https://allwomenstalk.com/7-pros-and-cons-of-starting-your-own-business/)
+- [7 Reasons to Work for Yourself](https://allwomenstalk.com/7-reasons-to-work-for-yourself/)
 
 ## Site Information
 

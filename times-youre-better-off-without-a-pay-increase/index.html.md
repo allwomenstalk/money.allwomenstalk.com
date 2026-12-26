@@ -1,12 +1,12 @@
 ---
-title: "7 Times You're Better off without a Pay Increase ..."
-description: "You May Have to Work Longer Hours; Your New Job May Involve a Lot of Travel; You May Have to Relocate; You May Have to Go Back to School"
+title: "7 Times You're Better off without a Pay Increase"
+description: "Getting a promotion and a pay increase may be the answer to your prayers."
 url: "https://money.allwomenstalk.com/times-youre-better-off-without-a-pay-increase/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Times You're Better off without a Pay Increase ...
+# 7 Times You're Better off without a Pay Increase
 
 Getting a promotion and a pay increase may be the answer to your prayers. You might use this extra cash to start a retirement account, build your cash cushion or pay off debt. But unfortunately, a pay increase can come with a few strings attached, and you may quickly realize that you were better off without the promotion. Here's a look at seven possible consequences of getting a pay increase.
 
@@ -42,18 +42,18 @@ Being offered a promotion and pay increase means you're doing a good job and you
 
 ## Related Posts
 
+- [7 Credit Report Mistakes That Can Cost You Big Time](https://money.allwomenstalk.com/credit-report-mistakes-that-can-cost-you-big-time/)
+- [7 Ways to Avoid Getting into a Financial Mess](https://money.allwomenstalk.com/ways-to-avoid-getting-into-a-financial-mess/)
+- [This is Why You Should Check Your Bank Account Every Week](https://money.allwomenstalk.com/this-is-why-you-should-check-your-bank-account-every-week/)
+- [7 Main Reasons Why Your Budget Sucks](https://money.allwomenstalk.com/main-reasons-why-your-budget-sucks/)
+- [Stop Prevaricating! 7 Financial Decisions You Can't Keep Putting off](https://money.allwomenstalk.com/stop-prevaricating-financial-decisions-you-cant-keep-putting-off/)
+- [Don't Be Fooled by These Common Online Scams](https://money.allwomenstalk.com/dont-be-fooled-by-these-common-online-scams/)
 - [the most sensible thing](https://money.allwomenstalk.com/times-when-saying-no-to-a-loan-is-the-most-sensible-thing-to-do/)
-- [7 Ways to Avoid Getting into a Financial Mess ...](https://money.allwomenstalk.com/ways-to-avoid-getting-into-a-financial-mess/)
-- [7 Money Matters to Discuss before He Puts a Ring o...](https://money.allwomenstalk.com/money-matters-to-discuss-before-he-puts-a-ring-on-it/)
-- [7 Credit Report Mistakes That Can Cost You Big Tim...](https://money.allwomenstalk.com/credit-report-mistakes-that-can-cost-you-big-time/)
-- [This is Why You Should Check Your Bank Account Eve...](https://money.allwomenstalk.com/this-is-why-you-should-check-your-bank-account-every-week/)
 - [get smart with money book](https://money.allwomenstalk.com/are-you-smart-with-money-heres-how-to-tell/)
-- [Don't Be Fooled by These Common Online Scams ...](https://money.allwomenstalk.com/dont-be-fooled-by-these-common-online-scams/)
-- [Is Your Wallet Feeling Light? These Skills Could E...](https://money.allwomenstalk.com/is-your-wallet-feeling-light-these-skills-could-earn-you-extra-cash/)
-- [7 Main Reasons Why Your Budget Sucks ...](https://money.allwomenstalk.com/main-reasons-why-your-budget-sucks/)
-- [Stop Prevaricating! 7 Financial Decisions You Can'...](https://money.allwomenstalk.com/stop-prevaricating-financial-decisions-you-cant-keep-putting-off/)
-- [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
-- [7 Reasons to Leave a Bad Job ...](https://allwomenstalk.com/7-reasons-to-leave-a-bad-job/)
+- [Is Your Wallet Feeling Light? These Skills Could Earn You Extra Cash](https://money.allwomenstalk.com/is-your-wallet-feeling-light-these-skills-could-earn-you-extra-cash/)
+- [7 Money Matters to Discuss before He Puts a Ring on It](https://money.allwomenstalk.com/money-matters-to-discuss-before-he-puts-a-ring-on-it/)
+- [8 Reasons to Quit Your Job](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
+- [7 Reasons to Leave a Bad Job](https://allwomenstalk.com/7-reasons-to-leave-a-bad-job/)
 
 ## Site Information
 

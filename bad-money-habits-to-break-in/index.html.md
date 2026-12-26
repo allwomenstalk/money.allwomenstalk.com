@@ -1,12 +1,12 @@
 ---
-title: "7 Bad Money Habits to Break in 2013 ..."
-description: "Carrying a Credit Card Balance; Forgetting to Budget; Ignoring Your Emergency Savings; Inadequate Medical Coverage; Splurging on Things That You Don’t Need"
+title: "7 Bad Money Habits to Break in 2013"
+description: "If your finances are less-than-perfect, you might resolve to break a few bad money habits this year."
 url: "https://money.allwomenstalk.com/bad-money-habits-to-break-in/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2013-01-29"
 ---
 
-# 7 Bad Money Habits to Break in 2013 ...
+# 7 Bad Money Habits to Break in 2013
 
 If your finances are less-than-perfect, you might resolve to break a few bad money habits this year. Resolutions are common after the new year, but where do you start? Personal finance education isn’t taught in high school. But despite your lack of education in this subject, you can learn good financial moves and stop bad money habits.
 
@@ -42,18 +42,18 @@ Each day is a new day to improve your personal finances. And if you fall into ol
 
 ## Related Posts
 
-- [7 Steps to Financial Fitness in 2013 ...](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
-- [7 Common Money Fears and How to Tackle Them ...](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
-- [8 Ways to Spring Clean Your Finances ...](https://money.allwomenstalk.com/ways-to-spring-clean-your-finances/)
-- [7 Ways to Increase Your Income This Year ...](https://money.allwomenstalk.com/ways-to-increase-your-income-this-year/)
+- [7 Steps to Financial Fitness in 2013](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [7 Common Money Fears and How to Tackle Them](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
+- [8 Tips to Help You Pay off Your Debt](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
 - [money problems in marriage](https://money.allwomenstalk.com/ways-to-avoid-money-problems-in-marriage/)
-- [7 Ways to Increase Your Income in 2013 ...](https://money.allwomenstalk.com/ways-to-increase-your-income-in/)
+- [7 Ways to Increase Your Income This Year](https://money.allwomenstalk.com/ways-to-increase-your-income-this-year/)
+- [8 Ways to Spring Clean Your Finances](https://money.allwomenstalk.com/ways-to-spring-clean-your-finances/)
+- [9 Advantages of Using Prepaid Cards to Manage Finances](https://money.allwomenstalk.com/advantages-of-using-prepaid-cards-to-manage-finances/)
 - [impress mortgage](https://money.allwomenstalk.com/ways-to-impress-a-mortgage-lender/)
-- [8 Tips to Help You Pay off Your Debt ...](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
-- [7 Financial Scams to Avoid ...](https://money.allwomenstalk.com/financial-scams-to-avoid/)
-- [9 Advantages of Using Prepaid Cards to Manage Fina...](https://money.allwomenstalk.com/advantages-of-using-prepaid-cards-to-manage-finances/)
-- [7 Steps to Improve Your Finances ...](https://allwomenstalk.com/7-steps-to-improve-your-finances/)
-- [7 Ways to Stop Excessive Spending ...](https://allwomenstalk.com/ways-to-stop-excessive-spending/)
+- [7 Ways to Increase Your Income in 2013](https://money.allwomenstalk.com/ways-to-increase-your-income-in/)
+- [7 Financial Scams to Avoid](https://money.allwomenstalk.com/financial-scams-to-avoid/)
+- [7 Steps to Improve Your Finances](https://allwomenstalk.com/7-steps-to-improve-your-finances/)
+- [7 Ways to Stop Excessive Spending](https://allwomenstalk.com/ways-to-stop-excessive-spending/)
 
 ## Site Information
 

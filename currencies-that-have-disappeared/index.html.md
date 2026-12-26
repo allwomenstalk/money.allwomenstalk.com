@@ -1,12 +1,12 @@
 ---
-title: "7 Currencies That Have Disappeared ..."
-description: "The Shekel; Ducat; The Groat; Chinese Jiaozi; The Sudanese Dinar"
+title: "7 Currencies That Have Disappeared"
+description: "Many of the traditional European monies became extinct currencies , being replaced by the Euro, but there have been currencies throughout history and…"
 url: "https://money.allwomenstalk.com/currencies-that-have-disappeared/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Currencies That Have Disappeared ...
+# 7 Currencies That Have Disappeared
 
 Many of the traditional European monies became **extinct currencies**, being replaced by the Euro, but there have been currencies throughout history and around the world that, for one reason or another, have disappeared. Extinct currencies might be because they were simply replaced when a country gained independence, or because simple history, technology and human development took over. Here are 7 interesting extinct currencies.
 
@@ -42,18 +42,18 @@ Once you start digging into the details of currencies no longer used, it actuall
 
 ## Related Posts
 
-- [things like the olive theory](https://movies.allwomenstalk.com/great-how-i-met-your-mother-concepts/)
-- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
-- [old.mtv shows](https://movies.allwomenstalk.com/cool-mtv-shows-that-i-love/)
-- [sitcoms set in nyc](https://movies.allwomenstalk.com/ways-life-in-nyc-is-different-from-tv-shows/)
-- [sad death in movies](https://movies.allwomenstalk.com/sad-tv-deaths-im-still-not-over/)
-- [was tvs best partners](https://movies.allwomenstalk.com/of-the-best-partners-on-tv/)
-- [fictional president movies](https://movies.allwomenstalk.com/of-the-best-fictional-presidents/)
 - [prime suspect cancelled](https://movies.allwomenstalk.com/shows-cancelled-before-their-time/)
+- [fictional president movies](https://movies.allwomenstalk.com/of-the-best-fictional-presidents/)
+- [the 60s tv series](https://movies.allwomenstalk.com/enjoyable-60s-tv-series/)
+- [sitcoms set in nyc](https://movies.allwomenstalk.com/ways-life-in-nyc-is-different-from-tv-shows/)
 - [woody harrelson courtney love](https://movies.allwomenstalk.com/stellar-characters-played-by-woody-harrelson/)
+- [sad death in movies](https://movies.allwomenstalk.com/sad-tv-deaths-im-still-not-over/)
+- [things like the olive theory](https://movies.allwomenstalk.com/great-how-i-met-your-mother-concepts/)
+- [old.mtv shows](https://movies.allwomenstalk.com/cool-mtv-shows-that-i-love/)
+- [was tvs best partners](https://movies.allwomenstalk.com/of-the-best-partners-on-tv/)
 - [best unexpected kisses](https://movies.allwomenstalk.com/best-tv-show-first-kisses/)
-- [7 Cute Coin Purses ...](https://bags.allwomenstalk.com/7-cute-coin-purses/)
-- [7 Fantasy Destinations ...](https://lifestyle.allwomenstalk.com/fantasy-destinations/)
+- [7 Cute Coin Purses](https://bags.allwomenstalk.com/7-cute-coin-purses/)
+- [7 Fantasy Destinations](https://lifestyle.allwomenstalk.com/fantasy-destinations/)
 
 ## Site Information
 

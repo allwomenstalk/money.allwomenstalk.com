@@ -1,12 +1,12 @@
 ---
-title: "What Life in Digital Marketing is Really like ..."
-description: "“Your Ego Ain’t Your Amigo”; Crazy Can Catch on; Who Does Number 2 Work for?; Numbers Have Lost Their Value; Some Days Ya Got It, Some Days Ya Don’t"
+title: "What Life in Digital Marketing is Really like"
+description: "Not that I walk around checking out my coworkers, but I work with some incredibly smart and talented people."
 url: "https://money.allwomenstalk.com/what-working-in-digital-marketing-is-really-like/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# What Life in Digital Marketing is Really like ...
+# What Life in Digital Marketing is Really like
 
 Wondering **what working in digital marketing is really like**?Not that I walk around checking out my coworkers, but I work with some incredibly smart and talented people. The learning curve for many of the platforms we use is pretty steep, but once it clicks, magic happens! I look back at some of my struggles and wonder how I made it through my first few months of work. There are still conversations where I just smile and nod, but if you have a question about how the XML triggers the email then captures data to populate the broadlog which drives the prescriptive engine, I can tell you who to talk to. So here's **what working in digital marketing is really like**.
 
@@ -38,18 +38,18 @@ To be honest, I had no idea what I was getting myself into when I accepted the p
 
 ## Related Posts
 
-- [5 Stellar Ways to Impress 🤗 during a Phone Interv...](https://money.allwomenstalk.com/how-to-impress-on-a-phone-interview/)
-- [Perfect Tips to Help You Become an Entrepreneur .....](https://money.allwomenstalk.com/tips-for-becoming-an-entrepreneur-2/)
-- [5 Bossbabe Time Management Tips to Take a Cue from...](https://lifestyle.allwomenstalk.com/bossbabe-time-management-tips/)
-- [The Benefits of Working from Home You May Not Have...](https://money.allwomenstalk.com/the-benefits-of-working-from-home/)
-- [The 4 Keys to Finding a Career You Love 🧡 ...](https://money.allwomenstalk.com/keys-to-finding-a-career-you-love/)
-- [Awesome Ways to Constantly ⏳ Improve Your IT Skill...](https://lifestyle.allwomenstalk.com/awesome-ways-to-constantly-improve-your-it-skills/)
-- [Interview Mistakes to Avoid if You Want to Look Qu...](https://money.allwomenstalk.com/interview-mistakes-to-avoid-if-you-want-to-look-qualified-for-the-job/)
-- [How to Be Prepared for the 'Why Should We Hire You...](https://money.allwomenstalk.com/how-to-be-prepared-for-the-why-should-we-hire-you-question/)
-- [Easy Ways to Land a Killer Summer Internship This ...](https://money.allwomenstalk.com/how-to-get-ahead-of-the-competition-for-a-summer-internship/)
-- [Genius Tips on How to Write a Killer Resume ...](https://money.allwomenstalk.com/tips-for-writing-a-stand-out-resume/)
-- [10 Reasons to Work Online ...](https://allwomenstalk.com/10-reasons-to-work-online/)
-- [7 Tips for a Successful Freelancing Career ...](https://allwomenstalk.com/7-tips-for-a-successful-freelancing-career/)
+- [5 Stellar Ways to Impress 🤗 during a Phone Interview](https://money.allwomenstalk.com/how-to-impress-on-a-phone-interview/)
+- [Perfect Tips to Help You Become an Entrepreneur](https://money.allwomenstalk.com/tips-for-becoming-an-entrepreneur-2/)
+- [The 4 Keys to Finding a Career You Love 🧡](https://money.allwomenstalk.com/keys-to-finding-a-career-you-love/)
+- [How to Be Prepared for the 'Why Should We Hire You?' 🤔 Question ⁉️](https://money.allwomenstalk.com/how-to-be-prepared-for-the-why-should-we-hire-you-question/)
+- [Easy Ways to Land a Killer Summer Internship This Year](https://money.allwomenstalk.com/how-to-get-ahead-of-the-competition-for-a-summer-internship/)
+- [The Benefits of Working from Home You May Not Have Considered](https://money.allwomenstalk.com/the-benefits-of-working-from-home/)
+- [Awesome Ways to Constantly ⏳ Improve Your IT Skills](https://lifestyle.allwomenstalk.com/awesome-ways-to-constantly-improve-your-it-skills/)
+- [Interview Mistakes to Avoid if You Want to Look Qualified for the Job](https://money.allwomenstalk.com/interview-mistakes-to-avoid-if-you-want-to-look-qualified-for-the-job/)
+- [Genius Tips on How to Write a Killer Resume](https://money.allwomenstalk.com/tips-for-writing-a-stand-out-resume/)
+- [5 Bossbabe Time Management Tips to Take a Cue from](https://lifestyle.allwomenstalk.com/bossbabe-time-management-tips/)
+- [10 Reasons to Work Online](https://allwomenstalk.com/10-reasons-to-work-online/)
+- [7 Tips for a Successful Freelancing Career](https://allwomenstalk.com/7-tips-for-a-successful-freelancing-career/)
 
 ## Site Information
 

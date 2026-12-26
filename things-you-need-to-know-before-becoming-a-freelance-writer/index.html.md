@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Need to Know before Becoming a Freelance Writer ..."
-description: "You Might Be Broke; You Have to Work Longer and Harder; You May Hate Your Assignments; You Might Have Physical Effects; You’ll Need a Savings Account"
+title: "7 Things You Need to Know before Becoming a Freelance Writer"
+description: "Freelance writing might be the perfect occupation if you enjoy writing and you want to work for yourself; but before becoming a freelance writer, there…"
 url: "https://money.allwomenstalk.com/things-you-need-to-know-before-becoming-a-freelance-writer/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things You Need to Know before Becoming a Freelance Writer ...
+# 7 Things You Need to Know before Becoming a Freelance Writer
 
 Freelance writing might be the perfect occupation if you enjoy writing and you want to work for yourself; but before becoming a freelance writer, there are a few things you should know. Not that you can’t enjoy life as a writer. There is the flexibility of being your own boss, plus you can control your income. But this life is not all sunshine and roses. Here are seven things you need to know before becoming a freelance writer.
 
@@ -44,18 +44,18 @@ What additional tips can you offer aspiring freelance writers?
 
 ## Related Posts
 
-- [7 Fast Growing Career Paths You Should Consider .....](https://money.allwomenstalk.com/fast-growing-career-paths-you-should-consider/)
-- [7 Things You Can do to Become More Hireable ...](https://money.allwomenstalk.com/things-you-can-do-to-become-more-hireable/)
-- [7 Common Mistakes That Young Professionals Make .....](https://money.allwomenstalk.com/common-mistakes-that-young-professionals-make/)
-- [7 Practical Ways to Motivate Employees ...](https://money.allwomenstalk.com/practical-ways-to-motivate-employees/)
+- [7 Practical Ways to Motivate Employees](https://money.allwomenstalk.com/practical-ways-to-motivate-employees/)
+- [7 Fast Growing Career Paths You Should Consider](https://money.allwomenstalk.com/fast-growing-career-paths-you-should-consider/)
 - [freelancer interview questions](https://money.allwomenstalk.com/most-common-lies-you-will-hear-before-starting-your-career-as-a-freelancer/)
 - [7 common mistakes job seekers](https://money.allwomenstalk.com/ways-to-avoid-the-most-common-job-seeker-mistakes/)
-- [songs about quitting your job](https://money.allwomenstalk.com/ways-to-feel-confident-about-quitting-your-job/)
-- [11 Ways to Be More Positive at Work ...](https://inspiration.allwomenstalk.com/ways-to-be-more-positive-at-work/)
 - [to-do list maker](https://inspiration.allwomenstalk.com/benefits-of-being-a-list-maker/)
+- [songs about quitting your job](https://money.allwomenstalk.com/ways-to-feel-confident-about-quitting-your-job/)
+- [11 Ways to Be More Positive at Work](https://inspiration.allwomenstalk.com/ways-to-be-more-positive-at-work/)
+- [7 Things You Can do to Become More Hireable](https://money.allwomenstalk.com/things-you-can-do-to-become-more-hireable/)
 - [important questions to ask in a job interview](https://money.allwomenstalk.com/important-questions-to-ask-in-a-job-interview/)
-- [10 Tips on How to Start Working Online ...](https://allwomenstalk.com/10-tips-on-how-to-start-working-online/)
-- [7 Downsides of Being a Freelancer ...](https://allwomenstalk.com/7-downsides-of-being-a-freelancer/)
+- [7 Common Mistakes That Young Professionals Make](https://money.allwomenstalk.com/common-mistakes-that-young-professionals-make/)
+- [10 Tips on How to Start Working Online](https://allwomenstalk.com/10-tips-on-how-to-start-working-online/)
+- [7 Downsides of Being a Freelancer](https://allwomenstalk.com/7-downsides-of-being-a-freelancer/)
 
 ## Site Information
 

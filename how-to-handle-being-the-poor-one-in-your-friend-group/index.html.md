@@ -1,12 +1,12 @@
 ---
-title: "How to Handle Being the Poor One in Your Friend Group ..."
-description: "Don't Pretend You're Wealthier than You Are; Suggest Affordable Outings; You Can't Keep up with Them, so Don't Try; Look for Ways of Keeping the Costs down"
+title: "How to Handle Being the Poor One in Your Friend Group"
+description: "Are you part of a group of friends - and are they all better off financially than you are?"
 url: "https://money.allwomenstalk.com/how-to-handle-being-the-poor-one-in-your-friend-group/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2015-06-06"
 ---
 
-# How to Handle Being the Poor One in Your Friend Group ...
+# How to Handle Being the Poor One in Your Friend Group
 
 Are you part of a group of friends - and are they all better off financially than you are? It's tough when your friends have plenty of spare cash, and you're wondering how you're going to pay your bills. But having less money doesn't mean that you can't be friends; if they're good friends, they won't judge you by your bank balance. Here's how to handle being the poor one in your friend group …
 
@@ -42,18 +42,18 @@ Whether you're the 'poor student' at college or have friends who earn more, be h
 
 ## Related Posts
 
-- [why do i cry in confrontations](https://inspiration.allwomenstalk.com/how-to-handle-confrontation-without-crying/)
-- [people that annoy you](https://lifestyle.allwomenstalk.com/how-to-establish-social-boundaries-with-people-who-annoy-you/)
-- [sometimes all you need are your friends](https://teen.allwomenstalk.com/how-do-you-handle-being-left-out-by-friends/)
 - [how can i get rid of jealousy](https://love.allwomenstalk.com/these-tricks-will-get-rid-of-your-jealousy/)
 - [is it normal to have a crush on your professor](https://teen.allwomenstalk.com/how-to-handle-an-embarrassing-crush-on-a-teacher/)
 - [my immature lover drama](https://lifestyle.allwomenstalk.com/how-to-deal-with-immature-friends-for-drama-free-relationships/)
-- [friend lie](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-friend-lying-to-you/)
+- [why do i cry in confrontations](https://inspiration.allwomenstalk.com/how-to-handle-confrontation-without-crying/)
 - [love 911 drama queen](https://inspiration.allwomenstalk.com/ways-to-get-over-your-drama-queen-tendencies-for-good/)
+- [people that annoy you](https://lifestyle.allwomenstalk.com/how-to-establish-social-boundaries-with-people-who-annoy-you/)
+- [sometimes all you need are your friends](https://teen.allwomenstalk.com/how-do-you-handle-being-left-out-by-friends/)
 - [positive attribute](https://inspiration.allwomenstalk.com/how-to-turn-your-jealousy-into-a-positive-thing/)
+- [friend lie](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-friend-lying-to-you/)
 - [it's not you it's me truth](https://love.allwomenstalk.com/when-its-not-you-its-me-is-the-truth/)
-- [How to Be a Good Friend: 7 Ways to Avoid Friendshi...](https://lifestyle.allwomenstalk.com/how-to-be-a-good-friend-7-ways-to-avoid-friendship-failures/)
-- [8 Excellent Ways to Support a Friend in Trouble .....](https://lifestyle.allwomenstalk.com/excellent-ways-to-support-a-friend-in-trouble/)
+- [How to Be a Good Friend: 7 Ways to Avoid Friendship Failures](https://lifestyle.allwomenstalk.com/how-to-be-a-good-friend-7-ways-to-avoid-friendship-failures/)
+- [8 Excellent Ways to Support a Friend in Trouble](https://lifestyle.allwomenstalk.com/excellent-ways-to-support-a-friend-in-trouble/)
 
 ## Site Information
 

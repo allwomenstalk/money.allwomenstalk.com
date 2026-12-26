@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Get Names for Your Personal Mailing List ..."
-description: "Teachers; Sports Teams; After School Programs; Previous Sports Classes or Activities; Music Recitals"
+title: "8 Ways to Get Names for Your Personal Mailing List"
+description: "Carolyn Howard-Johnson knows ways to get names for your personal mailing list , and provided authors with a most helpful list when her book, Frugal Book…"
 url: "https://money.allwomenstalk.com/ways-to-get-names-for-your-personal-mailing-list/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Ways to Get Names for Your Personal Mailing List ...
+# 8 Ways to Get Names for Your Personal Mailing List
 
 Carolyn Howard-Johnson knows **ways to get names for your personal mailing list**, and provided authors with a most helpful list when her book, Frugal Book Promoter, was published. Unfortunately, some of her suggestions did not apply to young ladies. For example, young ladies might not be on a parent list at a local school. So, here is a list of 8 alternative sources for **how to get names for your personal mailing list**.
 
@@ -44,18 +44,18 @@ Did you join a theatrical group at your high school or college? Did you play spo
 
 ## Related Posts
 
-- [5 Website Content Survey Questions to Help Creator...](https://money.allwomenstalk.com/website-content-survey-questions/)
-- [identify the place shown in the picture.photograph...](https://money.allwomenstalk.com/ways-to-create-an-eyecatching-booth/)
+- [identify the place shown in the picture.photograph of a pyramid with the background of mountain and white cloud sky a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://money.allwomenstalk.com/ways-to-create-an-eyecatching-booth/)
 - [how to build a funnel website](https://apps.allwomenstalk.com/how-to-build-a-sales-funnel-for-your-website/)
 - [how to get media coverage for your event](https://money.allwomenstalk.com/how-to-get-the-media-to-attend-your-event/)
 - [how to engage users on your website](https://money.allwomenstalk.com/how-to-engage-users-on-your-website/)
-- [How to Fuel Properly for a Marathon ...](https://running.allwomenstalk.com/how-to-fuel-properly-for-a-marathon/)
-- [4 Ways to Use Videos to Get More Conversions for Y...](https://money.allwomenstalk.com/ways-to-use-videos-to-get-more-conversions/)
-- [The Ultimate Guide on How to Prepare for an Emerge...](https://lifestyle.allwomenstalk.com/how-to-prepare-for-an-emergency/)
-- [7 Ways to Improve Your Website Content ...](https://money.allwomenstalk.com/ways-to-improve-your-website-content/)
+- [The Ultimate Guide on How to Prepare for an Emergency](https://lifestyle.allwomenstalk.com/how-to-prepare-for-an-emergency/)
 - [how to get backlinks to your website](https://money.allwomenstalk.com/how-to-get-backlinks-to-your-website/)
-- [8 Tops Reasons to Make Lists ...](https://lifestyle.allwomenstalk.com/tops-reasons-to-make-lists/)
-- [8 Great Magazines to Keep You up-to-Date ...](https://allwomenstalk.com/8-great-magazines-to-keep-you-up-to-date/)
+- [4 Ways to Use Videos to Get More Conversions for Your Website](https://money.allwomenstalk.com/ways-to-use-videos-to-get-more-conversions/)
+- [5 Website Content Survey Questions to Help Creators](https://money.allwomenstalk.com/website-content-survey-questions/)
+- [How to Fuel Properly for a Marathon](https://running.allwomenstalk.com/how-to-fuel-properly-for-a-marathon/)
+- [7 Ways to Improve Your Website Content](https://money.allwomenstalk.com/ways-to-improve-your-website-content/)
+- [8 Tops Reasons to Make Lists](https://lifestyle.allwomenstalk.com/tops-reasons-to-make-lists/)
+- [8 Great Magazines to Keep You up-to-Date](https://allwomenstalk.com/8-great-magazines-to-keep-you-up-to-date/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Indications That You Are Spending Too Much Money ..."
-description: "Minimum Payments; Tags on Clothes; Unpaid Bills; Things You Don’t Use; Putting Essentials on Credit Cards"
+title: "8 Indications That You Are Spending Too Much Money"
+description: "Are you worried that you are spending too much money? Perhaps the more worrying situation is when you think that you are not."
 url: "https://money.allwomenstalk.com/indications-that-you-are-spending-too-much-money/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2013-01-04"
 ---
 
-# 8 Indications That You Are Spending Too Much Money ...
+# 8 Indications That You Are Spending Too Much Money
 
 Are you worried that you are spending too much money? Perhaps the more worrying situation is when you think that you are not. It certainly won’t do any harm to take a good look at your financial situation and spending patterns; if a healthy picture emerges then keep up the good work. But many people are in denial about how much money they are getting through. Here are some signs that you are spending too much money …
 
@@ -47,17 +47,17 @@ Spending too much can not only cause you short-term problems, but have a serious
 ## Related Posts
 
 - [how to compliment new haircut](https://hair.allwomenstalk.com/signs-you-need-a-new-haircut/)
+- [signs someone is living beyond their means](https://money.allwomenstalk.com/signs-that-youre-living-beyond-your-means/)
 - [signs of love addiction](https://love.allwomenstalk.com/signs-youre-a-love-addict/)
+- [7 Ways to Tell if You Are Gay](https://love.allwomenstalk.com/ways-to-tell-if-you-are-gay/)
+- [what is a diva girl](https://fashion.allwomenstalk.com/signs-youre-a-diva/)
+- [signs of overspending](https://money.allwomenstalk.com/signs-you-are-overspending/)
+- [signs you maybe pregnant](https://parenting.allwomenstalk.com/signs-you-may-be-pregnant/)
 - [hormones out of wack](https://health.allwomenstalk.com/signs-your-hormones-are-out-of-whack/)
 - [how to tell if someone is wearing makeup](https://makeup.allwomenstalk.com/signs-that-you-wear-too-much-makeup/)
 - [whats my hair color](https://hair.allwomenstalk.com/signs-that-you-need-a-hair-color-change/)
-- [what is a diva girl](https://fashion.allwomenstalk.com/signs-youre-a-diva/)
-- [signs you maybe pregnant](https://parenting.allwomenstalk.com/signs-you-may-be-pregnant/)
-- [signs someone is living beyond their means](https://money.allwomenstalk.com/signs-that-youre-living-beyond-your-means/)
-- [signs of overspending](https://money.allwomenstalk.com/signs-you-are-overspending/)
-- [7 Ways to Tell if You Are Gay ...](https://love.allwomenstalk.com/ways-to-tell-if-you-are-gay/)
-- [7 Signs That You Are a Cheapskate ...](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
-- [8 Ways to Tell You're a Shopaholic ...](https://allwomenstalk.com/8-ways-to-tell-youre-a-shopaholic/)
+- [7 Signs That You Are a Cheapskate](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
+- [8 Ways to Tell You're a Shopaholic](https://allwomenstalk.com/8-ways-to-tell-youre-a-shopaholic/)
 
 ## Site Information
 

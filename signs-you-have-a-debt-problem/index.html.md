@@ -1,12 +1,12 @@
 ---
-title: "7 Signs You Have a Debt Problem ..."
-description: "Avoidance; Vagueness; Bouncing Checks; Money Drama; Wishful Thinking"
+title: "7 Signs You Have a Debt Problem"
+description: "Although you may be familiar with all of the signs you have a debt problem, you may not feel ready to take action."
 url: "https://money.allwomenstalk.com/signs-you-have-a-debt-problem/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Signs You Have a Debt Problem ...
+# 7 Signs You Have a Debt Problem
 
 Although you may be familiar with all of the signs you have a debt problem, you may not feel ready to take action. In my case, I saw the signs for years, but couldn't seem to climb out of the debt hole I had created. I used credit cards to pay other credit card bills, rewarded myself with shopping binges and racked up plenty of overdraft fees. A popular saying that helped me put my situation in perspective was, "You can't get out of debt by debting." If you are unsure whether or not your finances are in trouble, read on to see if you can identify with some of the signs you have a debt problem.
 
@@ -42,18 +42,18 @@ There are plenty of other signs pointing to a debt problem, but these are the to
 
 ## Related Posts
 
-- [7 Signs Your Child Suffers from Allergies ...](https://parenting.allwomenstalk.com/signs-your-child-suffers-from-allergies/)
-- [7 Sure Signs That Prove the Vamps Are the Next Big...](https://music.allwomenstalk.com/sure-signs-that-prove-the-vamps-are-the-next-big-thing/)
-- [7 Signs of PMDD That You Shouldn't Ignore ...](https://health.allwomenstalk.com/signs-of-pmdd-that-you-shouldnt-ignore/)
-- [7 Sure Signs Your Diet is out of Balance ...](https://diet.allwomenstalk.com/sure-signs-your-diet-is-out-of-balance/)
-- [7 Signs You Should Be Practicing More Self Care .....](https://health.allwomenstalk.com/signs-you-should-be-practicing-more-self-care/)
-- [9 Signs You Are a Hoarder ...](https://mindfulness.allwomenstalk.com/signs-you-are-a-hoarder/)
-- [7 Signs You're Having a Panic Attack to Look out f...](https://health.allwomenstalk.com/signs-youre-having-a-panic-attack-to-look-out-for/)
-- [7 Signs Someone You Know is Suicidal ...](https://health.allwomenstalk.com/signs-someone-you-know-is-suicidal/)
-- [7 Signs Your Elder is Being Abused ...](https://health.allwomenstalk.com/signs-your-elder-is-being-abused/)
-- [7 Signs You Are Completely and Utterly Lost in a B...](https://books.allwomenstalk.com/signs-you-are-completely-and-utterly-lost-in-a-book/)
-- [7 Signs That You Are a Cheapskate ...](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
-- [7 Signs You Need to Move out of Your Home ...](https://allwomenstalk.com/7-signs-you-need-to-move-out-of-your-home/)
+- [7 Signs Your Child Suffers from Allergies](https://parenting.allwomenstalk.com/signs-your-child-suffers-from-allergies/)
+- [7 Signs You're Having a Panic Attack to Look out for](https://health.allwomenstalk.com/signs-youre-having-a-panic-attack-to-look-out-for/)
+- [7 Signs You Are Completely and Utterly Lost in a Book](https://books.allwomenstalk.com/signs-you-are-completely-and-utterly-lost-in-a-book/)
+- [7 Sure Signs That Prove the Vamps Are the Next Big Thing](https://music.allwomenstalk.com/sure-signs-that-prove-the-vamps-are-the-next-big-thing/)
+- [7 Signs You Should Be Practicing More Self Care](https://health.allwomenstalk.com/signs-you-should-be-practicing-more-self-care/)
+- [7 Signs of PMDD That You Shouldn't Ignore](https://health.allwomenstalk.com/signs-of-pmdd-that-you-shouldnt-ignore/)
+- [7 Signs Someone You Know is Suicidal](https://health.allwomenstalk.com/signs-someone-you-know-is-suicidal/)
+- [7 Sure Signs Your Diet is out of Balance](https://diet.allwomenstalk.com/sure-signs-your-diet-is-out-of-balance/)
+- [9 Signs You Are a Hoarder](https://mindfulness.allwomenstalk.com/signs-you-are-a-hoarder/)
+- [7 Signs Your Elder is Being Abused](https://health.allwomenstalk.com/signs-your-elder-is-being-abused/)
+- [7 Signs That You Are a Cheapskate](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
+- [7 Signs You Need to Move out of Your Home](https://allwomenstalk.com/7-signs-you-need-to-move-out-of-your-home/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Financial Resolutions You Should Make in 2013 ..."
-description: "Pension; Smart Spending; Savings; Boost Your Income; Be Informed"
+title: "8 Financial Resolutions You Should Make in 2013"
+description: "We may be a few months into 2013 already, but it's never too late to make your financial resolutions for the year."
 url: "https://money.allwomenstalk.com/financial-resolutions-you-should-make-in/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Financial Resolutions You Should Make in 2013 ...
+# 8 Financial Resolutions You Should Make in 2013
 
 We may be a few months into 2013 already, but it's never too late to make your financial resolutions for the year. Taking care of your finances may not be a particularly sexy subject, but it's certainly the smart thing to do. It's important to be financially aware and organised, especially in the current difficult climate. So make these financial resolutions and stick to them …
 
@@ -46,18 +46,18 @@ Every woman needs to be smart with money. We have to be able to take care of our
 
 ## Related Posts
 
-- [7 Common Money Fears and How to Tackle Them ...](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
-- [impress mortgage](https://money.allwomenstalk.com/ways-to-impress-a-mortgage-lender/)
-- [8 Ways to Spring Clean Your Finances ...](https://money.allwomenstalk.com/ways-to-spring-clean-your-finances/)
-- [7 Steps to Financial Fitness in 2013 ...](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [7 Smart Things to do with Your Tax Refund](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
+- [7 Bad Money Habits to Break in 2013](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
+- [7 Steps to Financial Fitness in 2013](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [7 Common Money Fears and How to Tackle Them](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
+- [8 Tips to Help You Pay off Your Debt](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
 - [money problems in marriage](https://money.allwomenstalk.com/ways-to-avoid-money-problems-in-marriage/)
-- [9 Advantages of Using Prepaid Cards to Manage Fina...](https://money.allwomenstalk.com/advantages-of-using-prepaid-cards-to-manage-finances/)
-- [7 Ways to Increase Your Income This Year ...](https://money.allwomenstalk.com/ways-to-increase-your-income-this-year/)
-- [7 Bad Money Habits to Break in 2013 ...](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
-- [8 Tips to Help You Pay off Your Debt ...](https://money.allwomenstalk.com/tips-to-help-you-pay-off-your-debt/)
-- [7 Smart Things to do with Your Tax Refund ...](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
-- [8 Ways to Make Yourself a Better Person ...](https://lifestyle.allwomenstalk.com/ways-to-make-yourself-a-better-person/)
-- [8 Ways to Start a Healthy Lifestyle ...](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
+- [7 Ways to Increase Your Income This Year](https://money.allwomenstalk.com/ways-to-increase-your-income-this-year/)
+- [8 Ways to Spring Clean Your Finances](https://money.allwomenstalk.com/ways-to-spring-clean-your-finances/)
+- [9 Advantages of Using Prepaid Cards to Manage Finances](https://money.allwomenstalk.com/advantages-of-using-prepaid-cards-to-manage-finances/)
+- [impress mortgage](https://money.allwomenstalk.com/ways-to-impress-a-mortgage-lender/)
+- [8 Ways to Make Yourself a Better Person](https://lifestyle.allwomenstalk.com/ways-to-make-yourself-a-better-person/)
+- [8 Ways to Start a Healthy Lifestyle](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
 
 ## Site Information
 

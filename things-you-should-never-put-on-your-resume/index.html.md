@@ -1,12 +1,12 @@
 ---
-title: "Things You Should Never Put on Your Resume ..."
-description: "Past Employer Criticism; Excuses; Irrelevant Skills; Old Achievements; Poor Grammar and Spelling"
+title: "Things You Should Never Put on Your Resume"
+description: "To get your dream job, you first need to ace an interview, but in order to book that interview in the first place, you need to have an impressive…"
 url: "https://money.allwomenstalk.com/things-you-should-never-put-on-your-resume/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2026-06-25"
 ---
 
-# Things You Should Never Put on Your Resume ...
+# Things You Should Never Put on Your Resume
 
 To get your dream job, you first need to ace an interview, but in order to book that interview in the first place, you need to have an impressive, standout resume! In truth, it isn’t hard to produce a strong resume. It’s all about having a clear and concise layout, with just enough personal information to boost your profile and intrigue the potential employer. However, on the other hand, there are definitely a LOT of things that you can do to completely ruin a resume, things that can make you an immediate throw in the office trash can. Here are some **things that you should never put on your resume**!
 
@@ -40,18 +40,18 @@ It is not uncommon for people to exaggerate on their resume. After all, you want
 
 ## Related Posts
 
-- [10 Things He Really Doesn't Want to Hear from You ...](https://love.allwomenstalk.com/things-he-really-doesnt-want-to-hear-from-you/)
-- [never leave in your car](https://lifestyle.allwomenstalk.com/things-to-always-never-leave-in-your-car/)
-- [Don't Let Your Holiday Season Turn into a Class Re...](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
-- [things that take no talent](https://inspiration.allwomenstalk.com/things-in-that-require-no-talent/)
-- [Top Ten Bad Dating Habits to Avoid ...](https://love.allwomenstalk.com/top-ten-bad-dating-habits-to-avoid/)
+- [50 Words That Can Ruin Your Resume](https://money.allwomenstalk.com/words-that-can-ruin-your-resume/)
 - [what gifts should you never give](https://lifestyle.allwomenstalk.com/presents-you-should-never-give/)
-- [Different Types of Content That Does Not Appeal to...](https://lifestyle.allwomenstalk.com/types-of-content-that-does-not-appeal-to-the-majority-of-site-visitors/)
-- [50 Words That Can Ruin Your Resume ...](https://money.allwomenstalk.com/words-that-can-ruin-your-resume/)
-- [10 Things to Give up for Lent ...](https://inspiration.allwomenstalk.com/things-to-give-up-for-lent/)
-- [Body Language to Avoid to Create a Good Impression...](https://love.allwomenstalk.com/body-language-to-avoid-to-create-a-good-impression-on-a-first-date/)
-- [10 Things You Should Never Admit to Anyone ...](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
-- [7 Things You Should Not Share ...](https://allwomenstalk.com/7-things-you-should-not-share/)
+- [Don't Let Your Holiday Season Turn into a Class Reunion](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
+- [10 Things He Really Doesn't Want to Hear from You](https://love.allwomenstalk.com/things-he-really-doesnt-want-to-hear-from-you/)
+- [things that take no talent](https://inspiration.allwomenstalk.com/things-in-that-require-no-talent/)
+- [Body Language to Avoid to Create a Good Impression on a First Date](https://love.allwomenstalk.com/body-language-to-avoid-to-create-a-good-impression-on-a-first-date/)
+- [10 Things to Give up for Lent](https://inspiration.allwomenstalk.com/things-to-give-up-for-lent/)
+- [Top Ten Bad Dating Habits to Avoid](https://love.allwomenstalk.com/top-ten-bad-dating-habits-to-avoid/)
+- [Different Types of Content That Does Not Appeal to the Majority of Site-Visitors](https://lifestyle.allwomenstalk.com/types-of-content-that-does-not-appeal-to-the-majority-of-site-visitors/)
+- [never leave in your car](https://lifestyle.allwomenstalk.com/things-to-always-never-leave-in-your-car/)
+- [10 Things You Should Never Admit to Anyone](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
+- [7 Things You Should Not Share](https://allwomenstalk.com/7-things-you-should-not-share/)
 
 ## Site Information
 

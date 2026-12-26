@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Ethical Shopping at the Supermarket ..."
-description: "Buy Local; Buy Less Meat; Buy More Plants; Look for Eco-friendly; Opt for Paper, Not Plastic"
+title: "7 Tips for Ethical Shopping at the Supermarket"
+description: "Ethical shopping at the supermarket is all about being aware and making the best decisions for animals, the planet, and others around you."
 url: "https://money.allwomenstalk.com/tips-for-ethical-shopping-at-the-supermarket/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Tips for Ethical Shopping at the Supermarket ...
+# 7 Tips for Ethical Shopping at the Supermarket
 
 Ethical shopping at the supermarket is all about being aware and making the best decisions for animals, the planet, and others around you. It can also be done on a budget and doesn’t have to be intimidating at all. Start small with these tips for ethical shopping at the supermarket and you'll make a huge difference in more ways than you could imagine. Remember to vote with your dollars and what you put on your plate!
 
@@ -44,18 +44,18 @@ Take small steps here and there wherever you can to make more ethical choices. I
 
 ## Related Posts
 
-- [vivian v boyfriend](https://parenting.allwomenstalk.com/ways-to-cut-down-on-prom-costs/)
-- [how do you spend your allowance](https://money.allwomenstalk.com/worst-ways-to-spend-your-allowance/)
-- [girls night out accessories](https://lifestyle.allwomenstalk.com/inexpensive-but-fun-girls-night-out-ideas/)
-- [what to do instead of buying stuff](https://diy.allwomenstalk.com/things-to-do-instead-of-shopping-for-something-new/)
-- [living on a small budget](https://money.allwomenstalk.com/amazing-ways-to-live-large-on-a-small-budget/)
-- [one frugal girl](https://money.allwomenstalk.com/reasons-why-you-shouldnt-apologize-for-being-frugal/)
-- [what is a refurbished computer](https://money.allwomenstalk.com/ways-to-save-money-when-buying-a-computer/)
 - [splurge budget](https://money.allwomenstalk.com/ways-to-splurge-without-breaking-your-budget/)
-- [reasonable college budget](https://money.allwomenstalk.com/places-to-shop-on-a-college-budget/)
+- [what to do instead of buying stuff](https://diy.allwomenstalk.com/things-to-do-instead-of-shopping-for-something-new/)
+- [vivian v boyfriend](https://parenting.allwomenstalk.com/ways-to-cut-down-on-prom-costs/)
+- [one frugal girl](https://money.allwomenstalk.com/reasons-why-you-shouldnt-apologize-for-being-frugal/)
+- [living on a small budget](https://money.allwomenstalk.com/amazing-ways-to-live-large-on-a-small-budget/)
 - [how to stop going out to eat](https://food.allwomenstalk.com/best-tricks-and-ways-to-eat-out-for-cheap/)
-- [7 Surprisingly Useful Tips to Frugal Shopping ...](https://money.allwomenstalk.com/surprisingly-useful-tips-to-frugal-shopping/)
-- [7 Tips for Thrift Shopping ...](https://allwomenstalk.com/7-tips-for-thrift-shopping/)
+- [what is a refurbished computer](https://money.allwomenstalk.com/ways-to-save-money-when-buying-a-computer/)
+- [girls night out accessories](https://lifestyle.allwomenstalk.com/inexpensive-but-fun-girls-night-out-ideas/)
+- [reasonable college budget](https://money.allwomenstalk.com/places-to-shop-on-a-college-budget/)
+- [how do you spend your allowance](https://money.allwomenstalk.com/worst-ways-to-spend-your-allowance/)
+- [7 Surprisingly Useful Tips to Frugal Shopping](https://money.allwomenstalk.com/surprisingly-useful-tips-to-frugal-shopping/)
+- [7 Tips for Thrift Shopping](https://allwomenstalk.com/7-tips-for-thrift-shopping/)
 
 ## Site Information
 

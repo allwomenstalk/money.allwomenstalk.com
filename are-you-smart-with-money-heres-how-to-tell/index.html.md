@@ -1,12 +1,12 @@
 ---
-title: "Are You Smart with Money? Here's How to Tell ..."
-description: "You Earn More than You Spend; Your Savings Account Grows Each Month; You Pay Cash and Have Little Debt; You Don't Care about the Joneses"
+title: "Are You Smart with Money? Here's How to Tell"
+description: "Many people want to be smart with their money. But saying and doing are two entirely different things."
 url: "https://money.allwomenstalk.com/are-you-smart-with-money-heres-how-to-tell/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Are You Smart with Money? Here's How to Tell ...
+# Are You Smart with Money? Here's How to Tell
 
 Many people want to be smart with their money. But saying and doing are two entirely different things. If you want an accurate picture of how you balance finances, you need to ask yourself a few questions and take a long honest look at your personal finances. Here are seven ways to tell if you're smart with money.
 
@@ -42,18 +42,18 @@ Some people downplay the importance of being smart with money, but there are ben
 
 ## Related Posts
 
-- [explain how your wants can sabotage your budget.](https://money.allwomenstalk.com/ways-youre-sabotaging-your-budget-without-realizing-it/)
-- [7 Signs You'll End up with a Big Bank Account when...](https://money.allwomenstalk.com/signs-youll-end-up-with-a-big-bank-account-when-grown-up/)
-- [Setting Your First Ever Budget: How to do It in 7 ...](https://money.allwomenstalk.com/setting-your-first-ever-budget-how-to-do-it-in-easy-steps/)
-- [7 Money Matters to Discuss before He Puts a Ring o...](https://money.allwomenstalk.com/money-matters-to-discuss-before-he-puts-a-ring-on-it/)
-- [You Won't Believe How These Millionaires Earned Th...](https://celebs.allwomenstalk.com/you-wont-believe-how-these-millionaires-earned-their-money/)
-- [To Share or Not to Share Income and Bills ...](https://money.allwomenstalk.com/to-share-or-not-to-share-income-and-bills/)
+- [Is Your Wallet Feeling Light? These Skills Could Earn You Extra Cash](https://money.allwomenstalk.com/is-your-wallet-feeling-light-these-skills-could-earn-you-extra-cash/)
+- [7 Money Matters to Discuss before He Puts a Ring on It](https://money.allwomenstalk.com/money-matters-to-discuss-before-he-puts-a-ring-on-it/)
+- [You Won't Believe How These Millionaires Earned Their Money](https://celebs.allwomenstalk.com/you-wont-believe-how-these-millionaires-earned-their-money/)
+- [7 Signs You'll End up with a Big Bank Account when Grown-up](https://money.allwomenstalk.com/signs-youll-end-up-with-a-big-bank-account-when-grown-up/)
 - [2007 c$1m coin](https://money.allwomenstalk.com/these-old-coins-are-worth-more-than-what-kim-k-makes-a-year/)
-- [Is Your Wallet Feeling Light? These Skills Could E...](https://money.allwomenstalk.com/is-your-wallet-feeling-light-these-skills-could-earn-you-extra-cash/)
-- [What to do when Financial Aid Doesn't Come through...](https://money.allwomenstalk.com/what-to-do-when-financial-aid-doesnt-come-through/)
-- [7 Major Money Mistakes Many People Are Making 🤐 ....](https://money.allwomenstalk.com/money-mistakes-young-people-dont-realize-theyre-making/)
-- [8 Smart Tips on How to save Money ...](https://money.allwomenstalk.com/smart-tips-on-how-to-save-money/)
-- [10 Tips for Smart Budget Planning ...](https://allwomenstalk.com/10-tips-for-smart-budget-planning/)
+- [What to do when Financial Aid Doesn't Come through](https://money.allwomenstalk.com/what-to-do-when-financial-aid-doesnt-come-through/)
+- [Setting Your First Ever Budget: How to do It in 7 Easy Steps](https://money.allwomenstalk.com/setting-your-first-ever-budget-how-to-do-it-in-easy-steps/)
+- [To Share or Not to Share Income and Bills](https://money.allwomenstalk.com/to-share-or-not-to-share-income-and-bills/)
+- [explain how your wants can sabotage your budget.](https://money.allwomenstalk.com/ways-youre-sabotaging-your-budget-without-realizing-it/)
+- [7 Major Money Mistakes Many People Are Making 🤐](https://money.allwomenstalk.com/money-mistakes-young-people-dont-realize-theyre-making/)
+- [8 Smart Tips on How to save Money](https://money.allwomenstalk.com/smart-tips-on-how-to-save-money/)
+- [10 Tips for Smart Budget Planning](https://allwomenstalk.com/10-tips-for-smart-budget-planning/)
 
 ## Site Information
 

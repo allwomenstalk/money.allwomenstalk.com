@@ -1,12 +1,12 @@
 ---
-title: "School's Almost out! Don't Make These Post-Grad Money Mistakes ..."
-description: "Student Loan Deferment; Not Looking into Loan Forgiveness; Moving out Early; Not Saving Money; Ignoring Health Insurance"
+title: "School's Almost out! Don't Make These Post-Grad Money Mistakes"
+description: "Whether you're finishing school with an undergraduate or a graduate degree, you might be excited to leave the books and classroom behind you."
 url: "https://money.allwomenstalk.com/schools-almost-out-dont-make-these-post-grad-money-mistakes/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# School's Almost out! Don't Make These Post\-Grad Money Mistakes ...
+# School's Almost out! Don't Make These Post\-Grad Money Mistakes
 
 Whether you're finishing school with an undergraduate or a graduate degree, you might be excited to leave the books and classroom behind you. Maybe you've started interviewing for jobs and you're looking to become more independent. But unfortunately, you might acquire too much too soon and find yourself in financial hot water. Here are seven post-grad money mistakes to avoid.
 
@@ -42,18 +42,18 @@ Understandably, you're ready to move forward with your life, but this isn't an e
 
 ## Related Posts
 
-- [How to Stay Motivated as the School Year Draws to ...](https://teen.allwomenstalk.com/how-to-stay-motivated-as-the-school-year-draws-to-a-close/)
-- [Heading to College ? Here's How to Make the Most o...](https://teen.allwomenstalk.com/heres-how-to-make-the-most-of-your-last-summer-before-college/)
-- [Be Your Own Boss: How College Kids Can Make Money ...](https://money.allwomenstalk.com/be-your-own-boss-how-college-kids-can-make-money-without-an-actual-job/)
 - [shhh secrets reviews](https://teen.allwomenstalk.com/shhh-no-one-ever-tells-you-these-secrets-about-college/)
+- [Heading to College ? Here's How to Make the Most of the Summer before](https://teen.allwomenstalk.com/heres-how-to-make-the-most-of-your-last-summer-before-college/)
+- [7 Lifesaving Tips for Filling out Those Endless College Applications](https://teen.allwomenstalk.com/lifesaving-tips-for-filling-out-those-endless-college-applications/)
+- [Be Your Own Boss: How College Kids Can Make Money without an Actual Job](https://money.allwomenstalk.com/be-your-own-boss-how-college-kids-can-make-money-without-an-actual-job/)
+- [Beat the School Blues - Tips for a Lazy Student](https://teen.allwomenstalk.com/beat-the-school-blues-life-hacks-for-a-lazy-student/)
+- [7 Things to do during Your Study Break That Can Actually Help You Get a Better Grade](https://teen.allwomenstalk.com/things-to-do-during-your-study-break-that-can-actually-help-you-get-a-better-grade/)
+- [Failure Isn't an Option - Study Hacks That'll Get You an a, Guaranteed](https://teen.allwomenstalk.com/failure-isnt-an-option-study-hacks-thatll-get-you-an-a-guaranteed/)
+- [How to Stay Motivated as the School Year Draws to a Close](https://teen.allwomenstalk.com/how-to-stay-motivated-as-the-school-year-draws-to-a-close/)
+- [The Amazing Things You'll Learn from a Study Year Abroad](https://lifestyle.allwomenstalk.com/the-amazing-things-youll-learn-from-a-study-year-abroad/)
 - [ramen pick up lines](https://food.allwomenstalk.com/on-a-college-kids-budget-tasty-things-you-should-add-to-your-ramen-noodles/)
-- [7 Lifesaving Tips for Filling out Those Endless Co...](https://teen.allwomenstalk.com/lifesaving-tips-for-filling-out-those-endless-college-applications/)
-- [The Amazing Things You'll Learn from a Study Year ...](https://lifestyle.allwomenstalk.com/the-amazing-things-youll-learn-from-a-study-year-abroad/)
-- [Beat the School Blues - Tips for a Lazy Student .....](https://teen.allwomenstalk.com/beat-the-school-blues-life-hacks-for-a-lazy-student/)
-- [Failure Isn't an Option - Study Hacks That'll Get ...](https://teen.allwomenstalk.com/failure-isnt-an-option-study-hacks-thatll-get-you-an-a-guaranteed/)
-- [7 Things to do during Your Study Break That Can Ac...](https://teen.allwomenstalk.com/things-to-do-during-your-study-break-that-can-actually-help-you-get-a-better-grade/)
-- [10 Ways to save Money for College ...](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
-- [7 Smart Ways to Graduate with Less Debt ...](https://money.allwomenstalk.com/ways-to-graduate-with-less-debt/)
+- [10 Ways to save Money for College](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
+- [7 Smart Ways to Graduate with Less Debt](https://money.allwomenstalk.com/ways-to-graduate-with-less-debt/)
 
 ## Site Information
 

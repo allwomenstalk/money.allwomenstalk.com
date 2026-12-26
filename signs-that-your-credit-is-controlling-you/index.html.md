@@ -1,12 +1,12 @@
 ---
-title: "7 Signs That Your Credit is Controlling You ..."
-description: "You Spend for Reward Points; All Your Extra Cash Goes to Minimums; You’re Struggling to Pay Bills; You Can't Buy a House; You’re Afraid to Open Statements"
+title: "7 Signs That Your Credit is Controlling You"
+description: "There are several signs your credit is controlling you but if you learn to recognize these signs early, you can get your personal finances back on track."
 url: "https://money.allwomenstalk.com/signs-that-your-credit-is-controlling-you/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Signs That Your Credit is Controlling You ...
+# 7 Signs That Your Credit is Controlling You
 
 There are several signs your credit is controlling you but if you learn to recognize these signs early, you can get your personal finances back on track. Getting a credit account is an excellent way to build a credit score. Also, a credit card is useful during an emergency. But if you're not careful, credit can slowly take over your life. Here are seven signs your credit is controlling you.
 
@@ -42,18 +42,18 @@ You may not realize that credit is controlling your life. However, if you can’
 
 ## Related Posts
 
-- [7 Signs That You've Outgrown a Prepaid Credit Card...](https://money.allwomenstalk.com/signs-that-youve-outgrown-a-prepaid-credit-card/)
-- [7 Signs That You Need to See a Dermatologist ...](https://skincare.allwomenstalk.com/signs-that-you-need-to-see-a-dermatologist/)
-- [7 Signs You Have a Sugar Addiction ...](https://health.allwomenstalk.com/signs-you-have-a-sugar-addiction/)
-- [7 Alarming Signs of Overworking All Workaholics Sh...](https://money.allwomenstalk.com/signs-you-need-to-take-a-break-from-work/)
-- [These Signs Suggest You Might Have OCD ...](https://funny.allwomenstalk.com/signs-you-may-have-ocd/)
-- [7 Signs It's Time to Scale Back Your Schedule ...](https://inspiration.allwomenstalk.com/signs-its-time-to-scale-back-your-schedule/)
+- [7 Signs That You've Outgrown a Prepaid Credit Card](https://money.allwomenstalk.com/signs-that-youve-outgrown-a-prepaid-credit-card/)
+- [7 Signs It's Time to Scale Back Your Schedule](https://inspiration.allwomenstalk.com/signs-its-time-to-scale-back-your-schedule/)
 - [signs you drink too much water](https://health.allwomenstalk.com/signs-youre-drinking-too-much-water/)
-- [20 Signs You're Succeeding in Life Even if You Don...](https://lifestyle.allwomenstalk.com/signs-youre-succeeding-in-life-even-if-you-dont-feel-you-are/)
+- [7 Signs You Have a Sugar Addiction](https://health.allwomenstalk.com/signs-you-have-a-sugar-addiction/)
+- [20 Signs You're Succeeding in Life Even if You Don't Feel You Are](https://lifestyle.allwomenstalk.com/signs-youre-succeeding-in-life-even-if-you-dont-feel-you-are/)
+- [7 Signs That You Need to See a Dermatologist](https://skincare.allwomenstalk.com/signs-that-you-need-to-see-a-dermatologist/)
+- [17 Signs You're a Technology Addict](https://apps.allwomenstalk.com/signs-youre-a-technology-addict/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/signs-of-immune-disorders/)
-- [17 Signs You're a Technology Addict ...](https://apps.allwomenstalk.com/signs-youre-a-technology-addict/)
-- [7 Reasons to Avoid Credit Problems ...](https://allwomenstalk.com/7-reasons-to-avoid-credit-problems/)
-- [7 Signs You Might Be a Control Freak ...](https://allwomenstalk.com/7-signs-you-might-be-a-control-freak/)
+- [These Signs Suggest You Might Have OCD](https://funny.allwomenstalk.com/signs-you-may-have-ocd/)
+- [7 Alarming Signs of Overworking All Workaholics Should Look out for](https://money.allwomenstalk.com/signs-you-need-to-take-a-break-from-work/)
+- [7 Reasons to Avoid Credit Problems](https://allwomenstalk.com/7-reasons-to-avoid-credit-problems/)
+- [7 Signs You Might Be a Control Freak](https://allwomenstalk.com/7-signs-you-might-be-a-control-freak/)
 
 ## Site Information
 

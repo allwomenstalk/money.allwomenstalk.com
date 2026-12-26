@@ -1,12 +1,12 @@
 ---
-title: "Want a Bigger Salary? Here's Where You Need to Live ..."
-description: "Jacksonville, NC - 127.12%; Indi0, CA - 114.64%; Inglewood, CA - 113.96%; Mount Vernon, NY - 112.22%; Pharr, Tx - 111.51%"
+title: "Want a Bigger Salary? Here's Where You Need to Live"
+description: "For anyone who thinks the glass ceiling is a myth, here's a very pertinent fact."
 url: "https://money.allwomenstalk.com/want-a-bigger-salary-heres-where-you-need-to-live/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Want a Bigger Salary? Here's Where You Need to Live ...
+# Want a Bigger Salary? Here's Where You Need to Live
 
 For anyone who thinks the glass ceiling is a myth, here's a very pertinent fact. In the United States, there are just 16, I repeat SIXTEEN, cities where women earn more money than men. That figure comes from the US Census Bureau American Community Survey - based on data collected for 2013 - the figures are expressed as a percentage of men's salaries. Here are those 16 cities:
 
@@ -97,17 +97,17 @@ _nerdwallet.com_
 ## Related Posts
 
 - [live at home while studying meaning](https://teen.allwomenstalk.com/tips-for-living-at-home-while-youre-studying/)
-- [when you graduate and find a place to live on your...](https://money.allwomenstalk.com/ready-to-live-on-your-own-heres-how-to-find-a-house-after-graduation/)
-- [Don't like Dorms? 7 Stellar Tips for Finding an of...](https://lifestyle.allwomenstalk.com/dont-like-dorms-stellar-tips-for-finding-an-off-campus-apartment/)
-- [How to Make New Friends in a New Location ...](https://lifestyle.allwomenstalk.com/how-to-make-new-friends-in-a-new-location/)
-- [7 Bona Fide Tips to Navigate Living Together for G...](https://love.allwomenstalk.com/tips-for-mastering-the-fine-art-of-living-together/)
-- [How to Stop Struggling to Pay Your Rent ...](https://money.allwomenstalk.com/how-to-stop-struggling-to-pay-your-rent/)
-- [7 Things You Should do before Moving in with Him ....](https://love.allwomenstalk.com/things-you-should-do-before-moving-in-with-him/)
-- [How to Make Hosting a Party a Breeze ...](https://lifestyle.allwomenstalk.com/how-to-make-hosting-a-party-a-breeze/)
-- [How to Make Moving Day 🚚 Marvelous Instead of Mad...](https://lifestyle.allwomenstalk.com/how-to-make-moving-day-marvelous-instead-of-maddening/)
-- [Temporary ⏲ Ways to Decorate Your Rented Apartment...](https://diy.allwomenstalk.com/temporary-ways-to-decorate-your-rented-apartment-without-ruining-it/)
-- [Cheapest Places to Live in America ...](https://allwomenstalk.com/cheapest-places-to-live-in-america/)
-- [8 Cheap Countries to Move to ...](https://allwomenstalk.com/8-cheap-countries-to-move-to/)
+- [when you graduate and find a place to live on your own, do you expect to rent or buy your home?](https://money.allwomenstalk.com/ready-to-live-on-your-own-heres-how-to-find-a-house-after-graduation/)
+- [Don't like Dorms? 7 Stellar Tips for Finding an off-campus Apartment](https://lifestyle.allwomenstalk.com/dont-like-dorms-stellar-tips-for-finding-an-off-campus-apartment/)
+- [How to Make New Friends in a New Location](https://lifestyle.allwomenstalk.com/how-to-make-new-friends-in-a-new-location/)
+- [7 Bona Fide Tips to Navigate Living Together for Girls Who Just Moved in with Their Man](https://love.allwomenstalk.com/tips-for-mastering-the-fine-art-of-living-together/)
+- [How to Stop Struggling to Pay Your Rent](https://money.allwomenstalk.com/how-to-stop-struggling-to-pay-your-rent/)
+- [7 Things You Should do before Moving in with Him](https://love.allwomenstalk.com/things-you-should-do-before-moving-in-with-him/)
+- [How to Make Hosting a Party a Breeze](https://lifestyle.allwomenstalk.com/how-to-make-hosting-a-party-a-breeze/)
+- [How to Make Moving Day 🚚 Marvelous Instead of Maddening](https://lifestyle.allwomenstalk.com/how-to-make-moving-day-marvelous-instead-of-maddening/)
+- [Temporary ⏲ Ways to Decorate Your Rented Apartment without Ruining It](https://diy.allwomenstalk.com/temporary-ways-to-decorate-your-rented-apartment-without-ruining-it/)
+- [Cheapest Places to Live in America](https://allwomenstalk.com/cheapest-places-to-live-in-america/)
+- [8 Cheap Countries to Move to](https://allwomenstalk.com/8-cheap-countries-to-move-to/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "Do You Really Hate Your Job? or Are You Just Bored?"
-description: "When Was the Last Time You Learnt Something New at Work?; Do You Have “Very” Good Friends at Work?; Do You Hate Mornings?"
+description: "Do you hate hearing the alarm knowing you’ve got to get up to work?"
 url: "https://money.allwomenstalk.com/do-you-really-hate-your-job-or-are-you-just-bored/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # Do You Really Hate Your Job? or Are You Just Bored?
@@ -50,17 +50,17 @@ I count myself very lucky to absolutely love my job. How do you feel about yours
 
 ## Related Posts
 
-- [hitguys](https://love.allwomenstalk.com/hot-guys-which-one-is-your-type/)
-- [what to do when the girl you like is taken](https://love.allwomenstalk.com/what-do-you-do-when-your-crush-is-taken/)
-- [amulets of egypt](https://jewelry.allwomenstalk.com/how-much-do-you-know-about-ancient-egyptian-amulets/)
 - [destined with you break up](https://love.allwomenstalk.com/are-you-destined-to-break-up/)
 - [someone with good values](https://inspiration.allwomenstalk.com/what-values-make-you-a-good-person/)
-- [what type of reader am i](https://books.allwomenstalk.com/what-type-of-reader-are-you/)
 - [following footsteps](https://lifestyle.allwomenstalk.com/do-your-parents-want-you-to-follow-in-their-footsteps/)
+- [amulets of egypt](https://jewelry.allwomenstalk.com/how-much-do-you-know-about-ancient-egyptian-amulets/)
 - [cutting hair shorter](https://hair.allwomenstalk.com/is-it-time-to-cut-your-hair-short/)
+- [what to do when the girl you like is taken](https://love.allwomenstalk.com/what-do-you-do-when-your-crush-is-taken/)
 - [capsule wardrobe books](https://fashion.allwomenstalk.com/what-on-earth-is-a-capsule-wardrobe-and-why-do-you-need-to-try-it-asap/)
+- [hitguys](https://love.allwomenstalk.com/hot-guys-which-one-is-your-type/)
+- [what type of reader am i](https://books.allwomenstalk.com/what-type-of-reader-are-you/)
 - [newlywed show questions](https://love.allwomenstalk.com/can-you-and-your-bf-answer-these-newlywed-show-questions/)
-- [Should You Hate Twitter, or Merely Hate the Hype S...](https://allwomenstalk.com/should-you-hate-twitter-or-merely-hate-the-hype-surrounding-it/)
+- [Should You Hate Twitter, or Merely Hate the Hype Surrounding It?](https://allwomenstalk.com/should-you-hate-twitter-or-merely-hate-the-hype-surrounding-it/)
 - [Is Daydreaming Just a Waste of Your Time?](https://allwomenstalk.com/is-daydreaming-just-a-waste-of-your-time/)
 
 ## Site Information

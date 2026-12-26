@@ -1,12 +1,12 @@
 ---
-title: "20 Dying Professions ..."
-description: "Travel Agent; Mortgage Broker; Bookkeeper; Lawyer; Broadcaster"
+title: "20 Dying Professions"
+description: "It seems crazy when you think about it, but from as young as high school age, we are consistently pushed into making big decisions about future careers…"
 url: "https://money.allwomenstalk.com/dying-professions/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2021-01-05"
 ---
 
-# 20 Dying Professions ...
+# 20 Dying Professions
 
 It seems crazy when you think about it, but from as young as high school age, we are consistently pushed into making big decisions about future careers that haven’t even started yet. There will always be those kids who have wanted to become doctors since they were ten and are pretty much destined to follow through on that goal, but for the rest of us, we might not have any idea what we want to do all the way up through college! I can’t suggest things that you might be good at, but I can tell you about things that might not be such a great idea. Here are 20 **dying professions** you might want to reconsider.
 
@@ -92,18 +92,18 @@ At this point, it’s cheaper to just buy a new piece of furniture from IKEA tha
 
 ## Related Posts
 
-- [Fewer Flight Delays Due to Ash Clouds ...](https://travel.allwomenstalk.com/fewer-flight-delays-due-to-ash-clouds/)
+- [newest harry potter](https://apps.allwomenstalk.com/wizards-unite-the-newest-harry-potter-game-fans-will-be-thrilled-by/)
+- [7 Organizations to Help Ukraine Right Now](https://allwomenstalk.com/organizations-help-ukraine/)
+- [10 Surprising Fun Facts About John Oliver and His Hit Satirical Show](https://celebs.allwomenstalk.com/fun-facts-john-oliver-last-week-tonight/)
+- [Short Story : Attack of the Foyer](https://books.allwomenstalk.com/short-story-called-attack-of-the-foyer/)
 - [twilight character names](https://twilight.allwomenstalk.com/5-interesting-twilight-characters/)
 - [ginger vampire twilight](https://twilight.allwomenstalk.com/5-cool-werewolves/)
-- [5 Confessions of a Twilight Addict ...](https://twilight.allwomenstalk.com/5-confessions-of-a-twilight-addict/)
-- [Short Story : Attack of the Foyer ...](https://books.allwomenstalk.com/short-story-called-attack-of-the-foyer/)
-- [10 Surprising Fun Facts About John Oliver and His ...](https://celebs.allwomenstalk.com/fun-facts-john-oliver-last-week-tonight/)
-- [5 Things about True Blood ...](https://twilight.allwomenstalk.com/5-things-about-true-blood/)
-- [7 Organizations to Help Ukraine Right Now ...](https://allwomenstalk.com/organizations-help-ukraine/)
-- [newest harry potter](https://apps.allwomenstalk.com/wizards-unite-the-newest-harry-potter-game-fans-will-be-thrilled-by/)
+- [Fewer Flight Delays Due to Ash Clouds](https://travel.allwomenstalk.com/fewer-flight-delays-due-to-ash-clouds/)
+- [5 Things about True Blood](https://twilight.allwomenstalk.com/5-things-about-true-blood/)
 - [twilight confessions](https://twilight.allwomenstalk.com/5-confessions-from-twilight-fans/)
-- [7 Good Reasons to Change Careers ...](https://money.allwomenstalk.com/good-reasons-to-change-careers/)
-- [10 Signs You Will Be Made Redundant ...](https://lifestyle.allwomenstalk.com/signs-you-will-be-made-redundant/)
+- [5 Confessions of a Twilight Addict](https://twilight.allwomenstalk.com/5-confessions-of-a-twilight-addict/)
+- [7 Good Reasons to Change Careers](https://money.allwomenstalk.com/good-reasons-to-change-careers/)
+- [10 Signs You Will Be Made Redundant](https://lifestyle.allwomenstalk.com/signs-you-will-be-made-redundant/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "50 Words That Can Ruin Your Resume ..."
-description: "Exceptional Organizational Skills; Innovative; Proven Track Record of Success; Leadership Skills; Managed Cross-functional Teams"
+title: "50 Words That Can Ruin Your Resume"
+description: "When you are looking to change your career, get a promotion, or simply move to a better job, you need to re-write or update your resume."
 url: "https://money.allwomenstalk.com/words-that-can-ruin-your-resume/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 50 Words That Can Ruin Your Resume ...
+# 50 Words That Can Ruin Your Resume
 
 When you are looking to change your career, get a promotion, or simply move to a better job, you need to re-write or update your resume. A recent study shows that there some ‘buzzwords’ which send a clear message to employers that you aren’t original, and rather are just like everyone else.
 
@@ -116,18 +116,18 @@ Here are the buzzwords most disliked by recruiting managers ... definitely, **wo
 
 ## Related Posts
 
-- [10 Things to Give up for Lent ...](https://inspiration.allwomenstalk.com/things-to-give-up-for-lent/)
-- [Body Language to Avoid to Create a Good Impression...](https://love.allwomenstalk.com/body-language-to-avoid-to-create-a-good-impression-on-a-first-date/)
-- [what can't vampires do](https://twilight.allwomenstalk.com/5-things-vampires-may-be-afraid-of/)
-- [Top Ten Bad Dating Habits to Avoid ...](https://love.allwomenstalk.com/top-ten-bad-dating-habits-to-avoid/)
-- [never leave in your car](https://lifestyle.allwomenstalk.com/things-to-always-never-leave-in-your-car/)
 - [what gifts should you never give](https://lifestyle.allwomenstalk.com/presents-you-should-never-give/)
-- [Don't Let Your Holiday Season Turn into a Class Re...](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
-- [10 Things He Really Doesn't Want to Hear from You ...](https://love.allwomenstalk.com/things-he-really-doesnt-want-to-hear-from-you/)
+- [Don't Let Your Holiday Season Turn into a Class Reunion](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
+- [10 Things He Really Doesn't Want to Hear from You](https://love.allwomenstalk.com/things-he-really-doesnt-want-to-hear-from-you/)
 - [things that take no talent](https://inspiration.allwomenstalk.com/things-in-that-require-no-talent/)
-- [Different Types of Content That Does Not Appeal to...](https://lifestyle.allwomenstalk.com/types-of-content-that-does-not-appeal-to-the-majority-of-site-visitors/)
-- [7 Things to Not Include in a Resume ...](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
-- [7 Things You Are Doing That Could Get You Fired .....](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
+- [Body Language to Avoid to Create a Good Impression on a First Date](https://love.allwomenstalk.com/body-language-to-avoid-to-create-a-good-impression-on-a-first-date/)
+- [10 Things to Give up for Lent](https://inspiration.allwomenstalk.com/things-to-give-up-for-lent/)
+- [Top Ten Bad Dating Habits to Avoid](https://love.allwomenstalk.com/top-ten-bad-dating-habits-to-avoid/)
+- [Different Types of Content That Does Not Appeal to the Majority of Site-Visitors](https://lifestyle.allwomenstalk.com/types-of-content-that-does-not-appeal-to-the-majority-of-site-visitors/)
+- [never leave in your car](https://lifestyle.allwomenstalk.com/things-to-always-never-leave-in-your-car/)
+- [what can't vampires do](https://twilight.allwomenstalk.com/5-things-vampires-may-be-afraid-of/)
+- [7 Things to Not Include in a Resume](https://money.allwomenstalk.com/things-to-not-include-in-a-resume/)
+- [7 Things You Are Doing That Could Get You Fired](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
 
 ## Site Information
 

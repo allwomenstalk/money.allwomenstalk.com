@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Sending a Follow up Email after an Interview ..."
-description: "Be Patient and Wait a Couple of Days; Keep Your Email Message Brief; Make a Final Pitch for the Job; Skip the Informal Tone"
+title: "7 Tips for Sending a Follow up Email after an Interview"
+description: "So, you just had a job interview and everything went well."
 url: "https://money.allwomenstalk.com/tips-for-sending-a-follow-up-email-after-an-interview/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for Sending a Follow up Email after an Interview ...
+# 7 Tips for Sending a Follow up Email after an Interview
 
 So, you just had a job interview and everything went well. Since you don't want to miss out on this opportunity, you might decide to send a follow-up email after the interview thanking the employer. This is an excellent move, and it definitely keeps your name on the employer's mind. However, there's a wrong and a right way to send a follow-up email after an interview.
 
@@ -44,18 +44,18 @@ What are other tips for following up after a job interview?
 
 ## Related Posts
 
-- [How to Turn Getting Fired to Your Advantage ...](https://money.allwomenstalk.com/how-to-turn-getting-fired-to-your-advantage/)
-- [8 Essential Tips for Finding Your Dream Job This Y...](https://money.allwomenstalk.com/essential-tips-for-finding-your-dream-job-this-year/)
-- [How to Get Rid of Interview Anxiety and Land Your ...](https://money.allwomenstalk.com/how-to-get-rid-of-interview-anxiety-and-land-your-dream-job/)
-- [This is What You Should Wear to an Interview ...](https://money.allwomenstalk.com/this-is-what-you-should-wear-to-an-interview/)
-- [7 Social Media Mistakes That Could Hurt Your Job H...](https://money.allwomenstalk.com/social-media-mistakes-that-could-hurt-your-job-hunt/)
-- [Extraordinary Ways a Part Time Job Will Make You a...](https://teen.allwomenstalk.com/what-can-a-part-time-job-teach-you/)
-- [Take It Step-by-Step to Be Invincible in the Pursu...](https://money.allwomenstalk.com/how-to-pursue-the-career-of-your-dreams/)
-- [How to Handle a Second Interview ...](https://money.allwomenstalk.com/how-to-handle-a-second-interview/)
+- [How to Get Rid of Interview Anxiety and Land Your Dream Job](https://money.allwomenstalk.com/how-to-get-rid-of-interview-anxiety-and-land-your-dream-job/)
 - [how to stop overworking](https://money.allwomenstalk.com/stop-overworking-yourself-and-still-remain-successful/)
-- [Ways to Boost Your Creativity at Work ...](https://inspiration.allwomenstalk.com/ways-to-boost-your-creativity-at-work/)
-- [7 Tips on Applying for a Job ...](https://parenting.allwomenstalk.com/7-tips-on-applying-for-a-job/)
-- [7 Ways to Prepare for a Job Interview ...](https://allwomenstalk.com/7-ways-to-prepare-for-a-job-interview/)
+- [How to Turn Getting Fired to Your Advantage](https://money.allwomenstalk.com/how-to-turn-getting-fired-to-your-advantage/)
+- [8 Essential Tips for Finding Your Dream Job This Year](https://money.allwomenstalk.com/essential-tips-for-finding-your-dream-job-this-year/)
+- [How to Handle a Second Interview](https://money.allwomenstalk.com/how-to-handle-a-second-interview/)
+- [Ways to Boost Your Creativity at Work](https://inspiration.allwomenstalk.com/ways-to-boost-your-creativity-at-work/)
+- [Extraordinary Ways a Part Time Job Will Make You a Strong and Awesome Person](https://teen.allwomenstalk.com/what-can-a-part-time-job-teach-you/)
+- [Take It Step-by-Step to Be Invincible in the Pursuit of Your Dream Career](https://money.allwomenstalk.com/how-to-pursue-the-career-of-your-dreams/)
+- [7 Social Media Mistakes That Could Hurt Your Job Hunt](https://money.allwomenstalk.com/social-media-mistakes-that-could-hurt-your-job-hunt/)
+- [This is What You Should Wear to an Interview](https://money.allwomenstalk.com/this-is-what-you-should-wear-to-an-interview/)
+- [7 Tips on Applying for a Job](https://parenting.allwomenstalk.com/7-tips-on-applying-for-a-job/)
+- [7 Ways to Prepare for a Job Interview](https://allwomenstalk.com/7-ways-to-prepare-for-a-job-interview/)
 
 ## Site Information
 

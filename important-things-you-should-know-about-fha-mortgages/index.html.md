@@ -1,12 +1,12 @@
 ---
-title: "7 Important Things You Should Know about FHA Mortgages ..."
-description: "The FHA Doesn't Issue Loans; You Don't Need Perfect Credit; Low down Payment Requirement; No Cash Reserve Required"
+title: "7 Important Things You Should Know about FHA Mortgages"
+description: "A conventional mortgage loan isn't your only option when buying a house; depending on your circumstances, FHA mortgages make sense."
 url: "https://money.allwomenstalk.com/important-things-you-should-know-about-fha-mortgages/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Important Things You Should Know about FHA Mortgages ...
+# 7 Important Things You Should Know about FHA Mortgages
 
 A conventional mortgage loan isn't your only option when buying a house; depending on your circumstances, FHA mortgages make sense. However, you might not consider this option if you’re unfamiliar with these particular loans. The truth is, FHA mortgages have helped countless achieve their dream of ownership. Here are a few important things to know about these loans.
 
@@ -44,18 +44,18 @@ Did an FHA mortgage help you get a home?
 
 ## Related Posts
 
-- [opposite gender roommate](https://lifestyle.allwomenstalk.com/things-to-consider-before-moving-in-with-a-male-roommate/)
-- [slumlord](https://money.allwomenstalk.com/reasons-why-some-renters-are-happier-than-homeowners/)
-- [how to deal with moving](https://lifestyle.allwomenstalk.com/ways-to-deal-with-a-move/)
-- [how to build a panic room for a home invasion](https://lifestyle.allwomenstalk.com/ways-to-handle-a-home-invasion/)
-- [trailer that looks like a house](https://diy.allwomenstalk.com/ways-to-create-more-space-in-a-single-wide-trailer/)
-- [tips for having a garage sale](https://money.allwomenstalk.com/safety-tips-to-remember-when-having-a-garage-sale-at-your-home/)
-- [bad living habits](https://lifestyle.allwomenstalk.com/bad-habits-to-avoid-when-you-live-alone/)
-- [common myths about traveling abroad](https://travel.allwomenstalk.com/common-misconceptions-about-moving-abroad/)
 - [benefits of being house poor](https://money.allwomenstalk.com/reasons-to-buy-the-least-expensive-house-you-can-afford/)
+- [common myths about traveling abroad](https://travel.allwomenstalk.com/common-misconceptions-about-moving-abroad/)
+- [how to build a panic room for a home invasion](https://lifestyle.allwomenstalk.com/ways-to-handle-a-home-invasion/)
+- [opposite gender roommate](https://lifestyle.allwomenstalk.com/things-to-consider-before-moving-in-with-a-male-roommate/)
+- [bad living habits](https://lifestyle.allwomenstalk.com/bad-habits-to-avoid-when-you-live-alone/)
 - [furnishing my apartment](https://diy.allwomenstalk.com/ways-to-furnish-a-small-apartment/)
-- [10 Top Mortgage Mistakes to Avoid ...](https://lifestyle.allwomenstalk.com/top-mortgage-mistakes-to-avoid/)
-- [5 Important Things You Should Know...](https://allwomenstalk.com/5-important-things-you-should-know/)
+- [how to deal with moving](https://lifestyle.allwomenstalk.com/ways-to-deal-with-a-move/)
+- [tips for having a garage sale](https://money.allwomenstalk.com/safety-tips-to-remember-when-having-a-garage-sale-at-your-home/)
+- [trailer that looks like a house](https://diy.allwomenstalk.com/ways-to-create-more-space-in-a-single-wide-trailer/)
+- [slumlord](https://money.allwomenstalk.com/reasons-why-some-renters-are-happier-than-homeowners/)
+- [10 Top Mortgage Mistakes to Avoid](https://lifestyle.allwomenstalk.com/top-mortgage-mistakes-to-avoid/)
+- [5 Important Things You Should Know](https://allwomenstalk.com/5-important-things-you-should-know/)
 
 ## Site Information
 

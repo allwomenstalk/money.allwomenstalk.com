@@ -1,12 +1,12 @@
 ---
-title: "7 Costly Consequences of a Materialistic Mindset ..."
-description: "You're Never Content; False Sense of Success; You Might Have Higher Debts; You Might Sacrifice Your Savings Account; Creates a Love of Money"
+title: "7 Costly Consequences of a Materialistic Mindset"
+description: "If you work hard, you might think you deserve everything you want, but there are costly consequences of a materialistic mindset."
 url: "https://money.allwomenstalk.com/costly-consequences-of-a-materialistic-mindset/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2021-02-09"
 ---
 
-# 7 Costly Consequences of a Materialistic Mindset ...
+# 7 Costly Consequences of a Materialistic Mindset
 
 If you work hard, you might think you deserve everything you want, but there are costly consequences of a materialistic mindset. The fact that you're striving to buy certain things doesn't make you materialistic. Additionally, you don't need a lot of money to have a materialistic mindset. But if your primary focus is buying in acquiring stuff, to the point where other things in life get pushed aside, you might be dealing with materialism. Here are seven potentially costly consequences of a materialistic mindset.
 
@@ -43,17 +43,17 @@ Materialism is a dangerous problem that can advance if left unchecked. It can re
 ## Related Posts
 
 - [you're not a bad person it's just a bad world](https://inspiration.allwomenstalk.com/bad-things-that-dont-make-you-a-bad-person/)
-- [it won't matter](https://inspiration.allwomenstalk.com/things-stressing-you-out-now-that-wont-matter-a-year-from-now/)
-- [best friend comparison](https://funny.allwomenstalk.com/differences-between-friends-and-bffs/)
-- [interesting theories](https://lifestyle.allwomenstalk.com/obscure-theories-that-will-change-your-vision-of-the-world/)
-- [dislikes of a person](https://inspiration.allwomenstalk.com/traits-you-hate-about-yourself-that-are-actually-positive/)
 - [candid naturists](https://health.allwomenstalk.com/things-we-can-learn-from-naturists/)
 - [jamila lyiscott ted talk](https://teen.allwomenstalk.com/ted-talks-every-teen-should-watch/)
+- [best friend comparison](https://funny.allwomenstalk.com/differences-between-friends-and-bffs/)
+- [interesting theories](https://lifestyle.allwomenstalk.com/obscure-theories-that-will-change-your-vision-of-the-world/)
 - [misconceptions of extroverts](https://inspiration.allwomenstalk.com/common-misconceptions-about-extroverts/)
-- [best friend wallpaper](https://lifestyle.allwomenstalk.com/life-lessons-only-your-best-friends-can-teach-you/)
+- [it won't matter](https://inspiration.allwomenstalk.com/things-stressing-you-out-now-that-wont-matter-a-year-from-now/)
 - [what makes a good town](https://lifestyle.allwomenstalk.com/neighborly-traits-small-town-people-possess/)
-- [7 Shopping Mistakes ...](https://lifestyle.allwomenstalk.com/7-shopping-mistakes/)
-- [7 Harmful Effects of Gossip to Think of ...](https://health.allwomenstalk.com/harmful-effects-of-gossip-to-think-of/)
+- [best friend wallpaper](https://lifestyle.allwomenstalk.com/life-lessons-only-your-best-friends-can-teach-you/)
+- [dislikes of a person](https://inspiration.allwomenstalk.com/traits-you-hate-about-yourself-that-are-actually-positive/)
+- [7 Shopping Mistakes](https://lifestyle.allwomenstalk.com/7-shopping-mistakes/)
+- [7 Harmful Effects of Gossip to Think of](https://health.allwomenstalk.com/harmful-effects-of-gossip-to-think-of/)
 
 ## Site Information
 

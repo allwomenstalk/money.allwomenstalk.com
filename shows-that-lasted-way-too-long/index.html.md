@@ -1,12 +1,12 @@
 ---
-title: "15 Shows That Lasted Way Too Long ..."
-description: "Friends; E.R; SNL; Glee; Grey’s Anatomy"
+title: "15 Shows That Lasted Way Too Long"
+description: "It’s the sad truth of television that there are sometimes shows that lasted too long."
 url: "https://money.allwomenstalk.com/shows-that-lasted-way-too-long/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2021-10-18"
 ---
 
-# 15 Shows That Lasted Way Too Long ...
+# 15 Shows That Lasted Way Too Long
 
 It’s the sad truth of television that there are sometimes shows that lasted too long. This isn’t a rule that says a show is on too long when it lasts 10 seasons; sometimes a show could be ready to be pulled off the air after only three seasons. It’s not about when the show is on too long, it’s about when a show loses the qualities that kept the show on in the first place. Here are seven shows that I would have cancelled, because in my opinion they’re shows that lasted too long for their own good.
 
@@ -74,18 +74,18 @@ I’m sure there are a few shows on this list that will get people mad at me. Ex
 
 ## Related Posts
 
-- [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
-- [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
-- [regular show acid trip episode](https://movies.allwomenstalk.com/kids-cartoons-that-adults-watch-too/)
-- [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
-- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
 - [anonymous acts of kindness](https://lifestyle.allwomenstalk.com/random-acts-of-kindness-2/)
-- [top 10 worst series finales](https://movies.allwomenstalk.com/worst-tv-series-finales-that-should-be-changed/)
-- [taken miniseries streaming](https://movies.allwomenstalk.com/completed-tv-series-to-stream-instantly-on-netflix/)
+- [most annoying characters](https://celebs.allwomenstalk.com/most-annoying-tv-characters/)
 - [childhood tv programmes](https://movies.allwomenstalk.com/childhood-tv-shows-they-should-bring-back/)
+- [sudden dance in public](https://lifestyle.allwomenstalk.com/spectacular-dancing-flash-mobs/)
+- [mysteries of the mayans](https://travel.allwomenstalk.com/mysteries-of-the-mayans-revealed/)
+- [felicia day chris hardwick](https://lifestyle.allwomenstalk.com/great-youtube-shows/)
 - [videos of funny pranks](https://lifestyle.allwomenstalk.com/funny-youtube-pranks-thatll-surely-make-you-smile/)
-- [7 Interesting Reality TV Shows ...](https://allwomenstalk.com/7-interesting-reality-tv-shows/)
-- [8 Worst Reality Shows ...](https://allwomenstalk.com/8-worst-reality-shows/)
+- [top 10 worst series finales](https://movies.allwomenstalk.com/worst-tv-series-finales-that-should-be-changed/)
+- [regular show acid trip episode](https://movies.allwomenstalk.com/kids-cartoons-that-adults-watch-too/)
+- [taken miniseries streaming](https://movies.allwomenstalk.com/completed-tv-series-to-stream-instantly-on-netflix/)
+- [7 Interesting Reality TV Shows](https://allwomenstalk.com/7-interesting-reality-tv-shows/)
+- [8 Worst Reality Shows](https://allwomenstalk.com/8-worst-reality-shows/)
 
 ## Site Information
 

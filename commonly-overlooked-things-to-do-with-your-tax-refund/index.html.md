@@ -1,12 +1,12 @@
 ---
-title: "7 Commonly Overlooked Things to do with Your Tax Refund ..."
-description: "Pay Daycare Expenses; Emergency Preparation; Give Back; Pay Cash for a Car; Make an Extra Mortgage Payment Each Year"
+title: "7 Commonly Overlooked Things to do with Your Tax Refund"
+description: "You can probably think of a million things to do with your tax refund."
 url: "https://money.allwomenstalk.com/commonly-overlooked-things-to-do-with-your-tax-refund/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Commonly Overlooked Things to do with Your Tax Refund ...
+# 7 Commonly Overlooked Things to do with Your Tax Refund
 
 You can probably think of a million things to do with your tax refund. These might include the obvious, such as paying down debt, putting cash into savings or making home improvements. However, these are not the only things to do with free money from the government. Here are seven commonly overlooked things to do with your tax refund this year.
 
@@ -44,18 +44,18 @@ What do you plan to do with your tax refund?
 
 ## Related Posts
 
-- [7 Must-Dos after a Mortgage Loan Pre-Approval ...](https://money.allwomenstalk.com/must-dos-after-a-mortgage-loan-pre-approval/)
-- [7 Smart Ways to Prevent Identity Theft ...](https://money.allwomenstalk.com/smart-ways-to-prevent-identity-theft/)
+- [7 Reasons Why You Should Talk about Money](https://money.allwomenstalk.com/reasons-why-you-should-talk-about-money/)
+- [7 Must-Dos after a Mortgage Loan Pre-Approval](https://money.allwomenstalk.com/must-dos-after-a-mortgage-loan-pre-approval/)
+- [7 Simple Ways to Avoid Tax Debt Stress](https://money.allwomenstalk.com/simple-ways-to-avoid-tax-debt-stress/)
+- [7 Smart Ways to Prevent Identity Theft](https://money.allwomenstalk.com/smart-ways-to-prevent-identity-theft/)
+- [7 Justifiable Reasons to Dip into Your Emergency Fund](https://money.allwomenstalk.com/justifiable-reasons-to-dip-into-your-emergency-fund/)
 - [what to expect when refinancing mortgage](https://money.allwomenstalk.com/things-to-expect-when-refinancing-your-mortgage/)
-- [7 Things You Could do with Extra Money ...](https://money.allwomenstalk.com/things-you-could-do-with-extra-money/)
+- [7 Smart Ways to Deal with Paying Your Bills](https://money.allwomenstalk.com/smart-ways-to-deal-with-paying-your-bills/)
 - [crummy credit](https://money.allwomenstalk.com/simple-tricks-to-rent-with-crummy-credit/)
-- [7 Smart Ways to Deal with Paying Your Bills ...](https://money.allwomenstalk.com/smart-ways-to-deal-with-paying-your-bills/)
-- [7 Justifiable Reasons to Dip into Your Emergency F...](https://money.allwomenstalk.com/justifiable-reasons-to-dip-into-your-emergency-fund/)
-- [7 Reasons Why You Should Talk about Money ...](https://money.allwomenstalk.com/reasons-why-you-should-talk-about-money/)
-- [7 Simple Ways to Avoid Tax Debt Stress ...](https://money.allwomenstalk.com/simple-ways-to-avoid-tax-debt-stress/)
-- [7 Mortgage Related Myths That Need to Die ...](https://money.allwomenstalk.com/mortgage-related-myths-that-need-to-die/)
-- [7 Ways to save Money While Spending It ...](https://money.allwomenstalk.com/ways-to-save-money-while-spending-it/)
-- [7 Ways to Prep for Tax Time ...](https://money.allwomenstalk.com/ways-to-prep-for-tax-time/)
+- [7 Mortgage Related Myths That Need to Die](https://money.allwomenstalk.com/mortgage-related-myths-that-need-to-die/)
+- [7 Things You Could do with Extra Money](https://money.allwomenstalk.com/things-you-could-do-with-extra-money/)
+- [7 Ways to save Money While Spending It](https://money.allwomenstalk.com/ways-to-save-money-while-spending-it/)
+- [7 Ways to Prep for Tax Time](https://money.allwomenstalk.com/ways-to-prep-for-tax-time/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Say in Your Interview Follow-up Letter ..."
-description: "Say Thank You; Something You Forgot to Say; Reference an Article of Interest; Include Examples of Your Work"
+title: "7 Things to Say in Your Interview Follow-up Letter"
+description: "Since it’s always important to say thank you after a job interview, here are a few things to say in an interview follow-up letter."
 url: "https://money.allwomenstalk.com/things-to-say-in-your-interview-follow-up-letter/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2024-01-15"
 ---
 
-# 7 Things to Say in Your Interview Follow\-up Letter ...
+# 7 Things to Say in Your Interview Follow\-up Letter
 
 Since it’s always important to say thank you after a job interview, here are a few things to say in an interview follow-up letter. Even though it may seem like just a simple formality, sending a thank you note after a job interview can mean the difference between landing that job and going back to square one. You could use your follow-up letter to highlight the ways your experience and your skills are a good match for that position. Only about 20 percent of the candidates send a follow-up letter but this simple gesture brings them to the top of the pile. Here are 7 important things to say in an interview follow-up letter that will maximize your chances for success:
 
@@ -49,18 +49,18 @@ Sources:
 
 ## Related Posts
 
-- [i don't want to become a doctor](https://money.allwomenstalk.com/careers-in-medicine-if-you-dont-want-to-be-a-doctor/)
-- [how to make cubicle more private](https://money.allwomenstalk.com/dread-going-to-work-heres-how-to-have-the-best-cubicle-in-the-world/)
 - [lawyer personality types](https://money.allwomenstalk.com/useful-infographics-to-help-your-career/)
-- [truity enneagram test](https://teen.allwomenstalk.com/problems-picking-a-major-personality-tests-thatll-tell-you-which-career-is-your-calling/)
-- [laid back suit](https://fashion.allwomenstalk.com/how-to-do-laidback-style-at-the-office/)
-- [so you got stumped in a job interview. here s how ...](https://money.allwomenstalk.com/things-you-should-do-if-you-are-stumped-during-a-job-interview/)
 - [careers that pay you to travel](https://travel.allwomenstalk.com/careers-that-could-take-you-around-the-world/)
+- [i don't want to become a doctor](https://money.allwomenstalk.com/careers-in-medicine-if-you-dont-want-to-be-a-doctor/)
+- [so you got stumped in a job interview. here s how to handle it.](https://money.allwomenstalk.com/things-you-should-do-if-you-are-stumped-during-a-job-interview/)
+- [dilbert salary](https://funny.allwomenstalk.com/wry-observations-of-life-at-work-by-dilbert/)
 - [describe me in one word](https://money.allwomenstalk.com/words-to-describe-yourself-with-to-ace-an-interview/)
 - [devenie young](https://fashion.allwomenstalk.com/do-you-dream-of-becoming-a-designer-heres-how-to-do-it-while-youre-young/)
-- [dilbert salary](https://funny.allwomenstalk.com/wry-observations-of-life-at-work-by-dilbert/)
-- [7 Worst Interview Mistakes ...](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
-- [10 Tips to Ace That Interview ...](https://allwomenstalk.com/10-tips-to-ace-that-interview/)
+- [how to make cubicle more private](https://money.allwomenstalk.com/dread-going-to-work-heres-how-to-have-the-best-cubicle-in-the-world/)
+- [laid back suit](https://fashion.allwomenstalk.com/how-to-do-laidback-style-at-the-office/)
+- [truity enneagram test](https://teen.allwomenstalk.com/problems-picking-a-major-personality-tests-thatll-tell-you-which-career-is-your-calling/)
+- [7 Worst Interview Mistakes](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
+- [10 Tips to Ace That Interview](https://allwomenstalk.com/10-tips-to-ace-that-interview/)
 
 ## Site Information
 

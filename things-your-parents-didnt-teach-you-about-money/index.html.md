@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Parents Didn't Teach You about Money ..."
-description: "Money Doesn't Buy Happiness; Spend Less than You Earn; Always Use a Contract; It's Okay to Splurge; Explore Other Savings Options"
+title: "7 Things Your Parents Didn't Teach You about Money"
+description: "Your parents probably taught you how to ride a bike and do other tasks, but there may be things your parents didn't teach you about money."
 url: "https://money.allwomenstalk.com/things-your-parents-didnt-teach-you-about-money/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Your Parents Didn't Teach You about Money ...
+# 7 Things Your Parents Didn't Teach You about Money
 
 Your parents probably taught you how to ride a bike and do other tasks, but there may be things your parents didn't teach you about money. It's important that everyone knows how to manage their finances. Unfortunately, basic credit, budgeting and money management skills aren’t taught in all schools. These lessons might come from our parents but sometimes, our parents aren't that financially savvy. As a result, they might forget to teach important financial lessons. Here are seven things your parents didn't teach you about money.
 
@@ -43,17 +43,17 @@ The way you manage your finances can have a tremendous impact on your financial 
 ## Related Posts
 
 - [how to separate business and personal finances](https://money.allwomenstalk.com/ways-to-run-your-personal-finances-like-a-business/)
-- [used car buying mistakes](https://lifestyle.allwomenstalk.com/car-buying-mistakes-and-how-to-avoid-them/)
-- [friends money manager](https://money.allwomenstalk.com/ways-to-politely-give-friends-financial-advice/)
-- [house money pit](https://money.allwomenstalk.com/ways-to-cope-with-a-money-pit/)
-- [songs about being broke](https://money.allwomenstalk.com/reasons-why-being-broke-is-a-blessing-in-disguise/)
-- [does having a job build credit](https://money.allwomenstalk.com/ways-to-build-credit-when-you-work-as-a-freelancer/)
 - [best credit card for lifestyle](https://money.allwomenstalk.com/best-credit-cards-for-different-lifestyles/)
-- [good excuses to borrow money](https://money.allwomenstalk.com/lame-excuses-for-not-saving-money/)
 - [financial buddy reviews](https://money.allwomenstalk.com/things-to-look-for-in-a-financial-buddy/)
+- [used car buying mistakes](https://lifestyle.allwomenstalk.com/car-buying-mistakes-and-how-to-avoid-them/)
+- [good excuses to borrow money](https://money.allwomenstalk.com/lame-excuses-for-not-saving-money/)
+- [songs about being broke](https://money.allwomenstalk.com/reasons-why-being-broke-is-a-blessing-in-disguise/)
 - [cope or drop](https://money.allwomenstalk.com/ways-to-cope-with-a-drop-in-income/)
-- [7 Important Things Students Are Not Taught in High...](https://parenting.allwomenstalk.com/important-things-students-are-not-taught-in-high-school/)
-- [7 Things Every Teen Should Know about Money before...](https://money.allwomenstalk.com/things-every-teen-should-know-about-money-before-graduating/)
+- [house money pit](https://money.allwomenstalk.com/ways-to-cope-with-a-money-pit/)
+- [does having a job build credit](https://money.allwomenstalk.com/ways-to-build-credit-when-you-work-as-a-freelancer/)
+- [friends money manager](https://money.allwomenstalk.com/ways-to-politely-give-friends-financial-advice/)
+- [7 Important Things Students Are Not Taught in High School](https://parenting.allwomenstalk.com/important-things-students-are-not-taught-in-high-school/)
+- [7 Things Every Teen Should Know about Money before Graduating](https://money.allwomenstalk.com/things-every-teen-should-know-about-money-before-graduating/)
 
 ## Site Information
 

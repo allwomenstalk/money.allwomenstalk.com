@@ -1,12 +1,12 @@
 ---
-title: "7 Types of Friends Who Are Bad for Your Personal Finances ..."
-description: "Bragging Friends; Jealous Friends; The Shopaholic; Rich Friends; The Pryer"
+title: "7 Types of Friends Who Are Bad for Your Personal Finances"
+description: "Friends who are bad for your personal finances can stop you from reaching many financial goals."
 url: "https://money.allwomenstalk.com/types-of-friends-who-are-bad-for-your-personal-finances/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Types of Friends Who Are Bad for Your Personal Finances ...
+# 7 Types of Friends Who Are Bad for Your Personal Finances
 
 Friends who are bad for your personal finances can stop you from reaching many financial goals. If you're a strong-minded person, you may feel that no one can get you off track – and maybe you're right. But friends can have a strong influence over us, and sometimes they impact how we spend our money. Here are seven types of friends who are bad for your personal finances.
 
@@ -42,18 +42,18 @@ Whether you're looking to save money or pay off debt, smart financial decisions 
 
 ## Related Posts
 
-- [7 Things You do Every Day That Can Ruin Your Savin...](https://money.allwomenstalk.com/things-you-do-every-day-that-can-ruin-your-savings/)
-- [6 bad money habits to break in 2023](https://money.allwomenstalk.com/bad-money-habits-you-should-outgrow-by-30/)
-- [Everything You Need to Start an Online Business wi...](https://money.allwomenstalk.com/tools-to-start-an-online-business-without-breaking-the-bank/)
-- [7 Reasons Why Your Blog Isn't Making Money ...](https://money.allwomenstalk.com/reasons-why-your-blog-isnt-making-money/)
-- [7 Personal Finance Rules You Should Break ...](https://money.allwomenstalk.com/personal-finance-rules-you-should-break/)
-- [How to Avoid Getting into Debt over Christmas ...](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt-over-christmas/)
+- [You Never Have to Make a Late Payment Again](https://money.allwomenstalk.com/easy-tips-to-never-make-a-late-payment-again/)
 - [fights between roommates](https://money.allwomenstalk.com/ways-to-stop-fighting-with-your-roommate-about-money/)
-- [You Never Have to Make a Late Payment Again ...](https://money.allwomenstalk.com/easy-tips-to-never-make-a-late-payment-again/)
-- [If You Haven't Planned for These Expenses, You Sho...](https://money.allwomenstalk.com/expenses-you-havent-planned-for-but-should/)
+- [6 bad money habits to break in 2023](https://money.allwomenstalk.com/bad-money-habits-you-should-outgrow-by-30/)
+- [7 Things You do Every Day That Can Ruin Your Savings](https://money.allwomenstalk.com/things-you-do-every-day-that-can-ruin-your-savings/)
+- [7 Reasons Why Your Blog Isn't Making Money](https://money.allwomenstalk.com/reasons-why-your-blog-isnt-making-money/)
+- [How to Avoid Getting into Debt over Christmas](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt-over-christmas/)
 - [technology causes wastage of money](https://money.allwomenstalk.com/ways-youre-wasting-money-on-technology/)
-- [Friendship 101: 7 Things to Avoid ...](https://allwomenstalk.com/friendship-101-7-things-to-avoid/)
-- [8 Signs That You Are a Bad Friend ...](https://allwomenstalk.com/signs-that-you-are-a-bad-friend/)
+- [7 Personal Finance Rules You Should Break](https://money.allwomenstalk.com/personal-finance-rules-you-should-break/)
+- [Everything You Need to Start an Online Business without Breaking the Bank](https://money.allwomenstalk.com/tools-to-start-an-online-business-without-breaking-the-bank/)
+- [If You Haven't Planned for These Expenses, You Should](https://money.allwomenstalk.com/expenses-you-havent-planned-for-but-should/)
+- [Friendship 101: 7 Things to Avoid](https://allwomenstalk.com/friendship-101-7-things-to-avoid/)
+- [8 Signs That You Are a Bad Friend](https://allwomenstalk.com/signs-that-you-are-a-bad-friend/)
 
 ## Site Information
 

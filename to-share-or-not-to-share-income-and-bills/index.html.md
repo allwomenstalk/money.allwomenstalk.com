@@ -1,12 +1,12 @@
 ---
-title: "To Share or Not to Share Income and Bills ..."
-description: "Retain Your Independence, Just in Case …; What Each of You Earns; What Have You Each Contributed to the Purchase; 50/50"
+title: "To Share or Not to Share Income and Bills"
+description: "When you move in with your partner, one very important consideration is how you're going to manage your finances."
 url: "https://money.allwomenstalk.com/to-share-or-not-to-share-income-and-bills/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# To Share or Not to Share Income and Bills ...
+# To Share or Not to Share Income and Bills
 
 When you move in with your partner, one very important consideration is how you're going to manage your finances. Should it all go into one pot, or should you retain your own bank accounts? How do you split bills? What if one of you earns more than the other? Here's some points to help you decide what to do about finances …
 
@@ -42,18 +42,18 @@ Deciding on how to manage joint finances can take some negotiating, but always l
 
 ## Related Posts
 
-- [this face makes more money](https://love.allwomenstalk.com/the-realities-of-you-earning-more-than-your-man/)
-- [9 Ways You Can Give Back Even when You're Broke .....](https://lifestyle.allwomenstalk.com/ways-you-can-give-back-even-when-youre-broke/)
-- [7 Major Money Mistakes Many People Are Making 🤐 ....](https://money.allwomenstalk.com/money-mistakes-young-people-dont-realize-theyre-making/)
-- [9 Weird Ways to Amp up Your Savings Account Today ...](https://money.allwomenstalk.com/weird-ways-to-amp-up-your-savings-account/)
-- [How to Earn Extra Cash to Pay off Your Holiday Spl...](https://money.allwomenstalk.com/how-to-earn-extra-cash-to-pay-off-your-holiday-splurges/)
-- [Credit Card Mistakes That Will (Literally) Cost Yo...](https://money.allwomenstalk.com/credit-card-mistakes-that-will-literally-cost-you/)
 - [explain how your wants can sabotage your budget.](https://money.allwomenstalk.com/ways-youre-sabotaging-your-budget-without-realizing-it/)
-- [7 Things to Always Look at for People Who Want The...](https://money.allwomenstalk.com/if-you-shop-with-credit-cards-these-you-need-to-watch-out-for/)
-- [Smart Ways to Invest in Your Future ...](https://money.allwomenstalk.com/smart-ways-to-invest-in-your-future/)
-- [7 Hidden Expenses Draining Your Bank Account for G...](https://money.allwomenstalk.com/these-hidden-expenses-are-to-blame-if-youre-low-on-cash/)
-- [7 Top Ways to Avoid Getting into Debt ...](https://money.allwomenstalk.com/top-ways-to-avoid-getting-into-debt/)
-- [7 Foolproof Ways for Couples to Combine Finances ....](https://money.allwomenstalk.com/foolproof-ways-for-couples-to-combine-finances/)
+- [7 Major Money Mistakes Many People Are Making 🤐](https://money.allwomenstalk.com/money-mistakes-young-people-dont-realize-theyre-making/)
+- [7 Things to Always Look at for People Who Want Their Credit Cards to Be Safe](https://money.allwomenstalk.com/if-you-shop-with-credit-cards-these-you-need-to-watch-out-for/)
+- [Credit Card Mistakes That Will (Literally) Cost You](https://money.allwomenstalk.com/credit-card-mistakes-that-will-literally-cost-you/)
+- [9 Ways You Can Give Back Even when You're Broke](https://lifestyle.allwomenstalk.com/ways-you-can-give-back-even-when-youre-broke/)
+- [Smart Ways to Invest in Your Future](https://money.allwomenstalk.com/smart-ways-to-invest-in-your-future/)
+- [How to Earn Extra Cash to Pay off Your Holiday Splurges](https://money.allwomenstalk.com/how-to-earn-extra-cash-to-pay-off-your-holiday-splurges/)
+- [9 Weird Ways to Amp up Your Savings Account Today](https://money.allwomenstalk.com/weird-ways-to-amp-up-your-savings-account/)
+- [this face makes more money](https://love.allwomenstalk.com/the-realities-of-you-earning-more-than-your-man/)
+- [7 Hidden Expenses Draining Your Bank Account for Girls Low on Cash](https://money.allwomenstalk.com/these-hidden-expenses-are-to-blame-if-youre-low-on-cash/)
+- [7 Top Ways to Avoid Getting into Debt](https://money.allwomenstalk.com/top-ways-to-avoid-getting-into-debt/)
+- [7 Foolproof Ways for Couples to Combine Finances](https://money.allwomenstalk.com/foolproof-ways-for-couples-to-combine-finances/)
 
 ## Site Information
 

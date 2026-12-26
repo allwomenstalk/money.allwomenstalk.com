@@ -1,12 +1,12 @@
 ---
-title: "7 Obvious Signs You Should Dump Your Realtor ..."
-description: "The Agent Doesn't Listen; The Agent Wastes Your Time; The Agent Doesn't Have Time for You; Your Home Isn't Selling; The Agent is Unethical"
+title: "7 Obvious Signs You Should Dump Your Realtor"
+description: "If you're buying or selling a house, there are signs you should dump your realtor."
 url: "https://money.allwomenstalk.com/obvious-signs-you-should-dump-your-realtor/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2014-07-20"
 ---
 
-# 7 Obvious Signs You Should Dump Your Realtor ...
+# 7 Obvious Signs You Should Dump Your Realtor
 
 If you're buying or selling a house, there are signs you should dump your realtor. Making a switch is not always easy, especially if you’ve developed a relationship with this professional. But sometimes, a change can produce the results that you need. Some realtors might take your move personal, but at the end of the day, it’s all business. Here are seven signs you should dump your realtor.
 
@@ -42,18 +42,18 @@ Buying or selling a home is tricky business, and sometimes, even if you work wit
 
 ## Related Posts
 
-- [how to tell if a guy is serious about you](https://love.allwomenstalk.com/obvious-signs-he-is-serious-about-you/)
-- [my boyfriend agrees with everything i say](https://love.allwomenstalk.com/tips-on-how-to-tell-if-your-boyfriend-is-not-happy/)
-- [why does he look at me](https://love.allwomenstalk.com/signs-that-a-shy-guy-likes-you/)
-- [signs of a hopeless romantic](https://love.allwomenstalk.com/clear-signs-you-are-a-hopeless-romantic/)
-- [signs of a bad friend](https://lifestyle.allwomenstalk.com/signs-youre-being-a-bad-friend/)
+- [what does it mean when a guy always wants to kiss you](https://love.allwomenstalk.com/signs-he-wants-to-kiss-you/)
 - [signs you are in a bad relationship](https://love.allwomenstalk.com/signs-youre-in-a-bad-relationship/)
-- [what does it mean when a guy always wants to kiss ...](https://love.allwomenstalk.com/signs-he-wants-to-kiss-you/)
+- [signs of a bad friend](https://lifestyle.allwomenstalk.com/signs-youre-being-a-bad-friend/)
+- [how to tell if a guy is serious about you](https://love.allwomenstalk.com/obvious-signs-he-is-serious-about-you/)
 - [signs you shouldn't trust someone](https://love.allwomenstalk.com/signs-you-shouldnt-trust-your-boyfriend/)
-- [is he wrong for me](https://love.allwomenstalk.com/signs-he-is-interested-in-you-for-all-the-wrong-reasons/)
 - [how to give him space](https://love.allwomenstalk.com/signs-that-your-boyfriend-needs-his-space/)
-- [7 Signs Your Spouse is Cheating ...](https://allwomenstalk.com/7-signs-your-spouse-is-cheating/)
-- [7 Ways to Know You Don't like Him ...](https://allwomenstalk.com/7-ways-to-know-you-dont-like-the-guy/)
+- [my boyfriend agrees with everything i say](https://love.allwomenstalk.com/tips-on-how-to-tell-if-your-boyfriend-is-not-happy/)
+- [signs of a hopeless romantic](https://love.allwomenstalk.com/clear-signs-you-are-a-hopeless-romantic/)
+- [is he wrong for me](https://love.allwomenstalk.com/signs-he-is-interested-in-you-for-all-the-wrong-reasons/)
+- [why does he look at me](https://love.allwomenstalk.com/signs-that-a-shy-guy-likes-you/)
+- [7 Signs Your Spouse is Cheating](https://allwomenstalk.com/7-signs-your-spouse-is-cheating/)
+- [7 Ways to Know You Don't like Him](https://allwomenstalk.com/7-ways-to-know-you-dont-like-the-guy/)
 
 ## Site Information
 

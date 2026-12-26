@@ -1,12 +1,12 @@
 ---
-title: "Loose Change Lying around? Here's How You Can Spend It ..."
-description: "Take Yourself out to Dinner; Catch a Matinee; Fill up Your Gas Tank; Go to Redbox and Have a Night in with Friends; Go to the Dollar Store and Rack up"
+title: "Loose Change Lying around? Here's How You Can Spend It"
+description: "I'm always throwing loose change in the bottom of my purse and I keep a tin can in my closet for loose change."
 url: "https://money.allwomenstalk.com/loose-change-lying-around-heres-how-you-can-spend-it/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Loose Change Lying around? Here's How You Can Spend It ...
+# Loose Change Lying around? Here's How You Can Spend It
 
 I'm always throwing loose change in the bottom of my purse and I keep a tin can in my closet for loose change. It doesn't take long for loose change to add up. And if you've started a loose change collection, there are plenty of ways to spend this money. Your collection of pennies, quarters, dimes and nickels might be the ticket to a social life if you're tight on cash.
 
@@ -44,18 +44,18 @@ What are other ways to spend loose change?
 
 ## Related Posts
 
-- [girls in 20s](https://money.allwomenstalk.com/how-to-survive-your-20s-without-a-credit-card/)
-- [lost wallet what to do](https://money.allwomenstalk.com/important-things-you-should-do-immediately-after-losing-your-wallet/)
-- [before buying a new car](https://lifestyle.allwomenstalk.com/things-to-think-about-before-buying-a-new-car/)
 - [7 steps to achieve financial freedom](https://money.allwomenstalk.com/the-steps-to-being-financially-free/)
 - [fights about money](https://love.allwomenstalk.com/ways-to-prevent-money-fights-with-your-partner/)
-- [empty paypal account](https://money.allwomenstalk.com/how-to-get-the-most-out-of-your-paypal-account/)
-- [how to make money fast as a woman online](https://money.allwomenstalk.com/how-to-make-money-when-youre-still-a-young-woman/)
+- [lost wallet what to do](https://money.allwomenstalk.com/important-things-you-should-do-immediately-after-losing-your-wallet/)
+- [girls in 20s](https://money.allwomenstalk.com/how-to-survive-your-20s-without-a-credit-card/)
 - [earn extra cash for christmas](https://money.allwomenstalk.com/how-to-make-extra-cash-before-christmas/)
 - [money haze](https://money.allwomenstalk.com/the-best-money-tips-that-will-carry-you-through-life/)
+- [how to make money fast as a woman online](https://money.allwomenstalk.com/how-to-make-money-when-youre-still-a-young-woman/)
+- [empty paypal account](https://money.allwomenstalk.com/how-to-get-the-most-out-of-your-paypal-account/)
+- [before buying a new car](https://lifestyle.allwomenstalk.com/things-to-think-about-before-buying-a-new-car/)
 - [living paycheck to paycheck meme](https://money.allwomenstalk.com/heres-what-its-like-to-live-paycheck-to-paycheck/)
-- [8 Ways We Fritter Away Money without Noticing ...](https://allwomenstalk.com/8-ways-we-fritter-away-money-without-noticing/)
-- [7 Unexpected Ways to Make Cash ...](https://allwomenstalk.com/7-unexpected-ways-to-make-cash/)
+- [8 Ways We Fritter Away Money without Noticing](https://allwomenstalk.com/8-ways-we-fritter-away-money-without-noticing/)
+- [7 Unexpected Ways to Make Cash](https://allwomenstalk.com/7-unexpected-ways-to-make-cash/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Lame Excuses for Not Saving Money ..."
-description: "I Can't Afford to save; I Have to Pay for My Kid’s Private School; I Have to save for College; I’ll save when My Income Increases; I’d Rather Enjoy My Money"
+title: "7 Lame Excuses for Not Saving Money"
+description: "Saving isn't easy, and you might have a million excuses for not saving money."
 url: "https://money.allwomenstalk.com/lame-excuses-for-not-saving-money/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Lame Excuses for Not Saving Money ...
+# 7 Lame Excuses for Not Saving Money
 
 Saving isn't easy, and you might have a million excuses for not saving money. If however, you ever want to buy a house, take a dream vacation or build your emergency account, you need to stop making excuses. Nobody ever said that saving money would be easy, and it might take years to hit your target goal. You'll be in a better position to save if you recognize seven lame excuses for not saving money.
 
@@ -44,16 +44,16 @@ Saving money isn’t optional – it should be a priority. It might take a while
 
 - [songs about being broke](https://money.allwomenstalk.com/reasons-why-being-broke-is-a-blessing-in-disguise/)
 - [cope or drop](https://money.allwomenstalk.com/ways-to-cope-with-a-drop-in-income/)
-- [why have a student bank account](https://teen.allwomenstalk.com/reasons-why-you-need-to-open-a-student-bank-account/)
-- [how to be financially independent in college](https://money.allwomenstalk.com/ways-to-achieve-financial-independence-after-graduating-college/)
-- [does having a job build credit](https://money.allwomenstalk.com/ways-to-build-credit-when-you-work-as-a-freelancer/)
 - [house money pit](https://money.allwomenstalk.com/ways-to-cope-with-a-money-pit/)
-- [best paying jobs for teens](https://money.allwomenstalk.com/ways-to-make-money-if-youre-too-young-for-a-job/)
-- [how does a young person get a credit card?](https://money.allwomenstalk.com/reasons-why-youre-too-young-for-a-credit-card/)
-- [ask to borrow money](https://money.allwomenstalk.com/questions-to-ask-before-lending-your-friends-money/)
+- [does having a job build credit](https://money.allwomenstalk.com/ways-to-build-credit-when-you-work-as-a-freelancer/)
 - [friends money manager](https://money.allwomenstalk.com/ways-to-politely-give-friends-financial-advice/)
-- [7 Budgeting Tips to save You Money ...](https://money.allwomenstalk.com/budgeting-tips-to-save-you-money/)
-- [7 Sure Ways to save Money ...](https://allwomenstalk.com/7-sure-ways-to-save-money/)
+- [how to be financially independent in college](https://money.allwomenstalk.com/ways-to-achieve-financial-independence-after-graduating-college/)
+- [why have a student bank account](https://teen.allwomenstalk.com/reasons-why-you-need-to-open-a-student-bank-account/)
+- [best paying jobs for teens](https://money.allwomenstalk.com/ways-to-make-money-if-youre-too-young-for-a-job/)
+- [ask to borrow money](https://money.allwomenstalk.com/questions-to-ask-before-lending-your-friends-money/)
+- [how does a young person get a credit card?](https://money.allwomenstalk.com/reasons-why-youre-too-young-for-a-credit-card/)
+- [7 Budgeting Tips to save You Money](https://money.allwomenstalk.com/budgeting-tips-to-save-you-money/)
+- [7 Sure Ways to save Money](https://allwomenstalk.com/7-sure-ways-to-save-money/)
 
 ## Site Information
 

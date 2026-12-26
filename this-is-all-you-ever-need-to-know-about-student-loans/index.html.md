@@ -1,12 +1,12 @@
 ---
-title: "This is All You Ever Need to Know about Student Loans ..."
-description: "It All Begins with a Question: do You Really Need Any Student Loans?; Find out Exactly What Types of Loans Are Available to You"
+title: "This is All You Ever Need to Know about Student Loans"
+description: "We need to have a talk about student loans. You know why?"
 url: "https://money.allwomenstalk.com/this-is-all-you-ever-need-to-know-about-student-loans/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# This is All You Ever Need to Know about Student Loans ...
+# This is All You Ever Need to Know about Student Loans
 
 We need to have a talk about student loans. You know why? Because student loan debt is pretty much an epidemic for our generation. Kids are getting themselves tens and hundreds of thousands of dollars 💵 in debt before they're even people yet. They're going into debt as they're trying to become who they want to be when they grow up. In spring of 2016, graduating seniors carried an average of around [$37,000 in student loan debt](https://www.wsj.com/articles/BL-REB-35607). As a result, most of them will pay almost $300 a month 📅 for the next decade. We grew up with this idea that our parents, grandparents, aunts, uncles, fake aunts and uncles, friends, our parents' work colleagues, and all these other people had been putting money 💷 into a mystic, mythic college 🎓 fund since the day we were born. That was very rarely the case. The majority of us rely on federal loans, grants, and the odd scholarship. We pray 🙏 to the great god FAFSA – and we pay for a long, long time. Remember, though, that knowledge 📗 is power ✊ – and fortunately, this knowledge 📚 is free.
 
@@ -78,18 +78,18 @@ h/t: [thepennyhoarder.com](https://www.thepennyhoarder.com/beginners-guide-to-st
 
 ## Related Posts
 
-- [whats bae mean](https://love.allwomenstalk.com/all-you-need-to-know-about-stashing/)
-- [How to Deal with a Partner Who is Useless with Mon...](https://money.allwomenstalk.com/how-to-deal-with-a-partner-who-is-useless-with-money/)
-- [building your savings](https://money.allwomenstalk.com/steps-to-build-your-savings/)
 - [what to ask when opening a checking account](https://money.allwomenstalk.com/top-questions-to-ask-before-you-open-a-joint-bank-account/)
 - [when a man offers to help you financially](https://love.allwomenstalk.com/financial-reasons-he-wont-commit/)
-- [common marketing mistakes](https://money.allwomenstalk.com/common-marketing-mistakes-made-by-new-business-owners/)
-- [increase revenue website](https://money.allwomenstalk.com/ways-to-increase-your-websites-revenue/)
-- [how to protect your identity on social media](https://apps.allwomenstalk.com/easy-ways-to-protect-yourself-from-identity-theft/)
 - [ways to raise money for a good cause](https://money.allwomenstalk.com/ways-to-raise-money-for-a-good-cause/)
-- [learning to manage your money is important because...](https://money.allwomenstalk.com/how-to-use-emotional-intelligence-to-manage-your-finances/)
-- [7 Tips to Pay off Student Loans ...](https://money.allwomenstalk.com/tips-to-pay-off-student-loans/)
-- [7 Tips for Paying off Your Student Loans ...](https://money.allwomenstalk.com/tips-for-paying-off-your-student-loans/)
+- [increase revenue website](https://money.allwomenstalk.com/ways-to-increase-your-websites-revenue/)
+- [common marketing mistakes](https://money.allwomenstalk.com/common-marketing-mistakes-made-by-new-business-owners/)
+- [whats bae mean](https://love.allwomenstalk.com/all-you-need-to-know-about-stashing/)
+- [learning to manage your money is important because people with stronger finances](https://money.allwomenstalk.com/how-to-use-emotional-intelligence-to-manage-your-finances/)
+- [building your savings](https://money.allwomenstalk.com/steps-to-build-your-savings/)
+- [How to Deal with a Partner Who is Useless with Money](https://money.allwomenstalk.com/how-to-deal-with-a-partner-who-is-useless-with-money/)
+- [how to protect your identity on social media](https://apps.allwomenstalk.com/easy-ways-to-protect-yourself-from-identity-theft/)
+- [7 Tips to Pay off Student Loans](https://money.allwomenstalk.com/tips-to-pay-off-student-loans/)
+- [7 Tips for Paying off Your Student Loans](https://money.allwomenstalk.com/tips-for-paying-off-your-student-loans/)
 
 ## Site Information
 

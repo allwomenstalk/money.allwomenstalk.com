@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Know about Your Credit Score ..."
-description: "No Credit Score Can Be a Bad Thing; Closing Accounts Can Lower Your Credit Score; Payment History is a Big Chunk of Your Score"
+title: "7 Things to Know about Your Credit Score"
+description: "There are several things to know about your credit score, and I’m here to point you in the right direction."
 url: "https://money.allwomenstalk.com/things-to-know-about-your-credit-score/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Know about Your Credit Score ...
+# 7 Things to Know about Your Credit Score
 
 There are several things to know about your credit score, and I’m here to point you in the right direction. Your credit score is a three-digit number that essentially determines whether you can qualify for most credit cards and loans. While banks take other factors into consideration, such as your income and employment record, your credit score plays a pivotal role in the decision. The more things you know about your credit score, the better.
 
@@ -44,18 +44,18 @@ Get serious about your score and future financing will be a breeze. What credit 
 
 ## Related Posts
 
-- [7 of the Most Basic Financial Mistakes ...](https://money.allwomenstalk.com/of-the-most-basic-financial-mistakes/)
-- [7 Myths of Credit Scores ...](https://money.allwomenstalk.com/myths-of-credit-scores/)
-- [7 Tips to Help Beloved Seniors with Finances ...](https://money.allwomenstalk.com/tips-to-help-beloved-seniors-with-finances/)
-- [7 Bad Money Habits to Break in 2013 ...](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
-- [8 Financial Resolutions You Should Make in 2013 .....](https://money.allwomenstalk.com/financial-resolutions-you-should-make-in/)
-- [alternative ways to earn money](https://money.allwomenstalk.com/alternative-ways-to-make-money/)
-- [7 Smart Things to do with Your Tax Refund ...](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
+- [7 of the Most Basic Financial Mistakes](https://money.allwomenstalk.com/of-the-most-basic-financial-mistakes/)
+- [7 Myths of Credit Scores](https://money.allwomenstalk.com/myths-of-credit-scores/)
 - [simple saving savvy](https://money.allwomenstalk.com/simple-and-savvy-financial-habits/)
-- [7 Steps to Financial Fitness in 2013 ...](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [alternative ways to earn money](https://money.allwomenstalk.com/alternative-ways-to-make-money/)
+- [7 Tips to Help Beloved Seniors with Finances](https://money.allwomenstalk.com/tips-to-help-beloved-seniors-with-finances/)
 - [how to lend money to others smart](https://money.allwomenstalk.com/tips-for-smart-borrowing/)
-- [9 Ways to Repair Your Credit Score ...](https://money.allwomenstalk.com/ways-to-repair-your-credit-score/)
-- [5 Things You Might Want to Know ...](https://allwomenstalk.com/things-you-might-want-to-know/)
+- [8 Financial Resolutions You Should Make in 2013](https://money.allwomenstalk.com/financial-resolutions-you-should-make-in/)
+- [7 Smart Things to do with Your Tax Refund](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
+- [7 Bad Money Habits to Break in 2013](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
+- [7 Steps to Financial Fitness in 2013](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [9 Ways to Repair Your Credit Score](https://money.allwomenstalk.com/ways-to-repair-your-credit-score/)
+- [5 Things You Might Want to Know](https://allwomenstalk.com/things-you-might-want-to-know/)
 
 ## Site Information
 

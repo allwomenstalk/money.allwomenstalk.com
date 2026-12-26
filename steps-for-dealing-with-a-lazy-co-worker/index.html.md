@@ -1,12 +1,12 @@
 ---
-title: "7 Steps for Dealing with a Lazy Co-Worker ..."
-description: "Figure out How Their Laziness is Impacting Your Work; Don’t Let Them Distract You; Don’t Let It Affect Your Attitude; Don’t Let Their Ways Rub off on You"
+title: "7 Steps for Dealing with a Lazy Co-Worker"
+description: "Having to deal with a co-worker who spends their day playing on Facebook or shopping online can be frustrating and even demotivating, so here are a few…"
 url: "https://money.allwomenstalk.com/steps-for-dealing-with-a-lazy-co-worker/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# 7 Steps for Dealing with a Lazy Co\-Worker ...
+# 7 Steps for Dealing with a Lazy Co\-Worker
 
 Having to deal with a co-worker who spends their day playing on Facebook or shopping online can be frustrating and even demotivating, so here are a few very helpful steps for dealing with a lazy co-worker. Putting up with a lazy work colleague is not that easy, but there are a few things you can do to alleviate the issue without resorting to dirty looks, shouting or locking them out of the office. A lazy co-worker can affect the entire company and even employee morale, so it’s best to deal with this issue by being proactive rather than reactive. Here are 7 steps for dealing with a lazy co-worker that you should consider:
 
@@ -48,18 +48,18 @@ Sources:
 
 ## Related Posts
 
-- [Here's How to Deal with Annoying Co-workers ...](https://money.allwomenstalk.com/heres-how-to-deal-with-annoying-co-workers/)
-- [Here Are the 7 Politest Ways to Break up with Some...](https://love.allwomenstalk.com/here-are-the-politest-ways-to-break-up-with-someone/)
 - [giving affection](https://love.allwomenstalk.com/ways-to-show-love-if-youre-not-comfortable-giving-affection/)
+- [7 Things to do if Your Significant Other Hates Your BFF](https://love.allwomenstalk.com/things-to-do-if-your-significant-other-hates-your-bff/)
+- [7 Ways to Feel Less Awkward in Social Situations](https://inspiration.allwomenstalk.com/ways-to-feel-less-awkward-in-social-situations/)
+- [Do You Have a Narcissistic Parent? Here Are 7 Ways to Deal](https://parenting.allwomenstalk.com/do-you-have-a-narcissistic-parent-here-are-ways-to-deal/)
 - [coworker passive aggressive](https://money.allwomenstalk.com/ways-to-deal-with-passive-aggressive-co-workers/)
-- [Dealing with Passive, Aggressive Family, Friends a...](https://inspiration.allwomenstalk.com/dealing-with-passive-aggressive-family-friends-and-others/)
-- [7 Things to do if Your Significant Other Hates You...](https://love.allwomenstalk.com/things-to-do-if-your-significant-other-hates-your-bff/)
-- [7 Ways to Feel Less Awkward in Social Situations ....](https://inspiration.allwomenstalk.com/ways-to-feel-less-awkward-in-social-situations/)
-- [7 Ways to Handle Competitive Co-Workers ...](https://money.allwomenstalk.com/ways-to-handle-competitive-co-workers/)
-- [7 Ways to Deal with the Chronic Complainer in Your...](https://inspiration.allwomenstalk.com/ways-to-deal-with-the-chronic-complainer-in-your-life/)
-- [Do You Have a Narcissistic Parent? Here Are 7 Ways...](https://parenting.allwomenstalk.com/do-you-have-a-narcissistic-parent-here-are-ways-to-deal/)
-- [8 Easy and Effective Ways to Cope with Annoying Co...](https://lifestyle.allwomenstalk.com/easy-and-effective-ways-to-cope-with-annoying-co-workers/)
-- [7 Ways to Deal with Rude People at Work ...](https://allwomenstalk.com/7-ways-to-deal-with-rude-people-at-work/)
+- [7 Ways to Deal with the Chronic Complainer in Your Life](https://inspiration.allwomenstalk.com/ways-to-deal-with-the-chronic-complainer-in-your-life/)
+- [7 Ways to Handle Competitive Co-Workers](https://money.allwomenstalk.com/ways-to-handle-competitive-co-workers/)
+- [Here Are the 7 Politest Ways to Break up with Someone](https://love.allwomenstalk.com/here-are-the-politest-ways-to-break-up-with-someone/)
+- [Here's How to Deal with Annoying Co-workers](https://money.allwomenstalk.com/heres-how-to-deal-with-annoying-co-workers/)
+- [Dealing with Passive, Aggressive Family, Friends and Others](https://inspiration.allwomenstalk.com/dealing-with-passive-aggressive-family-friends-and-others/)
+- [8 Easy and Effective Ways to Cope with Annoying Co-Workers](https://lifestyle.allwomenstalk.com/easy-and-effective-ways-to-cope-with-annoying-co-workers/)
+- [7 Ways to Deal with Rude People at Work](https://allwomenstalk.com/7-ways-to-deal-with-rude-people-at-work/)
 
 ## Site Information
 

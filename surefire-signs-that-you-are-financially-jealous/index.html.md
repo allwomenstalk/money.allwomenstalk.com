@@ -1,12 +1,12 @@
 ---
-title: "7 Surefire Signs That You Are Financially Jealous ..."
-description: "Your Heart Rate Increases; You Frequently Change the Subject; You Toss in Comments about Your Finances; You Go into Debt Trying to Keep up"
+title: "7 Surefire Signs That You Are Financially Jealous"
+description: "If a friend or coworker received a significant pay increase but you can't bring yourself to congratulate him or her, this is one of many signs that you…"
 url: "https://money.allwomenstalk.com/surefire-signs-that-you-are-financially-jealous/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Surefire Signs That You Are Financially Jealous ...
+# 7 Surefire Signs That You Are Financially Jealous
 
 If a friend or coworker received a significant pay increase but you can't bring yourself to congratulate him or her, this is one of many signs that you are financially jealous. It's a feeling that many wouldn't dare admit. However, if someone in your immediate circle receives a big promotion at work, an inheritance or hits the jackpot, you might find it difficult to celebrate their good fortune. Here are seven signs that you are financially jealous.
 
@@ -42,18 +42,18 @@ Being financially jealous can drive a wedge between you and your friend, but it 
 
 ## Related Posts
 
-- [what is mumbling a sign of](https://inspiration.allwomenstalk.com/tell-tale-signs-your-self-confidence-needs-a-makeover/)
-- [my spending is out of control](https://money.allwomenstalk.com/signs-your-spending-is-out-of-control/)
-- [i don't have enough free time](https://health.allwomenstalk.com/signs-you-dont-have-enough-free-time/)
 - [not morning person quotes](https://lifestyle.allwomenstalk.com/signs-you-are-not-a-morning-person/)
-- [level headed individual](https://health.allwomenstalk.com/signs-you-are-a-mentally-strong-and-levelheaded-person/)
-- [signs you take your job too seriously](https://inspiration.allwomenstalk.com/signs-you-are-taking-life-too-seriously-and-should-let-loose/)
+- [i don't have enough free time](https://health.allwomenstalk.com/signs-you-dont-have-enough-free-time/)
 - [i'm feeling pretty intelligent right now](https://lifestyle.allwomenstalk.com/pretty-clear-signs-that-you-are-emotionally-intelligent/)
 - [signs of being an introvert](https://lifestyle.allwomenstalk.com/absolutely-undeniable-signs-youre-an-introvert/)
 - [hippie personality traits](https://lifestyle.allwomenstalk.com/signs-you-are-a-modern-day-hippie/)
 - [body language signs and meanings](https://lifestyle.allwomenstalk.com/body-language-signs-that-can-change-the-way-you-communicate/)
-- [7 Signs That You Are a Cheapskate ...](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
-- [15 Secret Signs He's the Jealous Type ...](https://allwomenstalk.com/13-secret-signs-hes-jealous/)
+- [level headed individual](https://health.allwomenstalk.com/signs-you-are-a-mentally-strong-and-levelheaded-person/)
+- [my spending is out of control](https://money.allwomenstalk.com/signs-your-spending-is-out-of-control/)
+- [signs you take your job too seriously](https://inspiration.allwomenstalk.com/signs-you-are-taking-life-too-seriously-and-should-let-loose/)
+- [what is mumbling a sign of](https://inspiration.allwomenstalk.com/tell-tale-signs-your-self-confidence-needs-a-makeover/)
+- [7 Signs That You Are a Cheapskate](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
+- [15 Secret Signs He's the Jealous Type](https://allwomenstalk.com/13-secret-signs-hes-jealous/)
 
 ## Site Information
 

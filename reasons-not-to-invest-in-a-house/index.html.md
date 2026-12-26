@@ -1,12 +1,12 @@
 ---
-title: "Is a House a Worthwhile Investment? ..."
-description: "It's NOT Always a Good Investment; You'll Pay a Mountain of Interest; It's Tempting to Buy More than You Can Afford; Permanent Maintenance and Repairs"
+title: "Is a House a Worthwhile Investment?"
+description: "Although some people might encourage home buying, there are good reasons not to invest in a house."
 url: "https://money.allwomenstalk.com/reasons-not-to-invest-in-a-house/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Is a House a Worthwhile Investment? ...
+# Is a House a Worthwhile Investment?
 
 Although some people might encourage home buying, there are good reasons not to invest in a house. Not that home buying isn't a good investment -- sometimes it can be. But if you buy at the wrong time, you could lose money. Ultimately, you have to decide whether a home purchase is right for you. However, it's important to be realistic. Here are seven reasons not to invest in a house.
 
@@ -42,18 +42,18 @@ Everyone's situation is different. For some, buying a home is a terrific investm
 
 ## Related Posts
 
-- [Consider the Pros of Living with Your Partner ...](https://love.allwomenstalk.com/pros-of-living-with-your-partner/)
-- [Is It Cheaper to Rent or Buy in Your City?](https://money.allwomenstalk.com/cities-where-its-cheaper-to-buy-than-rent/)
 - [luxury home on a budget](https://diy.allwomenstalk.com/ways-to-get-a-luxurious-home-on-a-budget/)
-- [mistakes to avoid when buying a house](https://money.allwomenstalk.com/home-buying-mistakes-to-avoid/)
-- [Remember These Points when You Rent Your First Hom...](https://money.allwomenstalk.com/points-to-remember-when-renting-your-first-home/)
+- [Is It Cheaper to Rent or Buy in Your City?](https://money.allwomenstalk.com/cities-where-its-cheaper-to-buy-than-rent/)
 - [living without a car](https://money.allwomenstalk.com/ways-to-decide-if-you-can-live-without-a-car/)
-- [7 Home Buying Myths You Shouldn't Believe ...](https://money.allwomenstalk.com/home-buying-myths-you-shouldnt-believe/)
-- [7 Brilliant Things about Living in a Cohousing Com...](https://lifestyle.allwomenstalk.com/brilliant-things-about-living-in-a-cohousing-community/)
-- [7 Ways to Plan for Closing Costs if You're Buying ...](https://money.allwomenstalk.com/ways-to-plan-for-closing-costs-if-youre-buying-a-house/)
-- [7 Ways to Help You Buy Your First Home ...](https://money.allwomenstalk.com/ways-to-help-you-buy-your-first-home/)
-- [7 Things to Consider when You Rent a Vacation Home...](https://travel.allwomenstalk.com/things-to-consider-when-you-rent-a-vacation-home/)
-- [Why More Women Are Getting into Real Estate Invest...](https://allwomenstalk.com/more-women-are-getting-into-real-estate-investment/)
+- [7 Home Buying Myths You Shouldn't Believe](https://money.allwomenstalk.com/home-buying-myths-you-shouldnt-believe/)
+- [Consider the Pros of Living with Your Partner](https://love.allwomenstalk.com/pros-of-living-with-your-partner/)
+- [7 Brilliant Things about Living in a Cohousing Community](https://lifestyle.allwomenstalk.com/brilliant-things-about-living-in-a-cohousing-community/)
+- [Remember These Points when You Rent Your First Home](https://money.allwomenstalk.com/points-to-remember-when-renting-your-first-home/)
+- [7 Ways to Help You Buy Your First Home](https://money.allwomenstalk.com/ways-to-help-you-buy-your-first-home/)
+- [mistakes to avoid when buying a house](https://money.allwomenstalk.com/home-buying-mistakes-to-avoid/)
+- [7 Ways to Plan for Closing Costs if You're Buying a House](https://money.allwomenstalk.com/ways-to-plan-for-closing-costs-if-youre-buying-a-house/)
+- [7 Things to Consider when You Rent a Vacation Home](https://travel.allwomenstalk.com/things-to-consider-when-you-rent-a-vacation-home/)
+- [Why More Women Are Getting into Real Estate Investment](https://allwomenstalk.com/more-women-are-getting-into-real-estate-investment/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things You do That May Be Annoying Your Co-Workers ..."
-description: "Come to Work Sick; You Suck up to Management; You’re Negative Nancy; You Never Clean Your Desk; You Talk Loud"
+title: "7 Things You do That May Be Annoying Your Co-Workers"
+description: "You might think everyone in the office likes your personality and enjoys being around you."
 url: "https://money.allwomenstalk.com/things-you-do-that-annoy-your-coworkers/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things You do That May Be Annoying Your Co\-Workers ...
+# 7 Things You do That May Be Annoying Your Co\-Workers
 
 You might think everyone in the office likes your personality and enjoys being around you. But if you take a poll, you may discover that some of your coworkers can take you or leave you. There is at least one annoying person in every single office. And unfortunately, if you do any of the following seven things, you might be this person.
 
@@ -44,18 +44,18 @@ Nobody wants to believe that they’re the annoying coworker. But if you can rec
 
 ## Related Posts
 
-- [how to make him lose interest in you](https://love.allwomenstalk.com/things-thatll-make-him-lose-interest-in-you-right-away/)
-- [forced relationship](https://love.allwomenstalk.com/you-dont-belong-together-if-youre-forcing-these-things/)
 - [assertive characters](https://inspiration.allwomenstalk.com/assertive-people-never-say-these-things/)
 - [bad table manners meme](https://lifestyle.allwomenstalk.com/never-make-these-etiquette-mistakes-again/)
 - [mature women love](https://love.allwomenstalk.com/mature-women-never-do-these-things-while-dating/)
-- [what to do at 12 am with friends](https://lifestyle.allwomenstalk.com/things-you-should-never-do-after-midnight/)
 - [old fashioned dating rules](https://love.allwomenstalk.com/old-fashioned-dating-habits-we-actually-shouldnt-bring-back/)
 - [what to say while making out](https://funny.allwomenstalk.com/things-you-should-never-say-while-kissing-a-guy/)
 - [things not to post on social media](https://lifestyle.allwomenstalk.com/things-you-should-never-post-on-social-media/)
+- [forced relationship](https://love.allwomenstalk.com/you-dont-belong-together-if-youre-forcing-these-things/)
+- [what to do at 12 am with friends](https://lifestyle.allwomenstalk.com/things-you-should-never-do-after-midnight/)
+- [how to make him lose interest in you](https://love.allwomenstalk.com/things-thatll-make-him-lose-interest-in-you-right-away/)
 - [short dress thong](https://fashion.allwomenstalk.com/times-when-you-shouldnt-wear-a-thong/)
-- [7 Things You Are Doing That Could Get You Fired .....](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
-- [8 Ways to Waste Time at Work ...](https://allwomenstalk.com/8-ways-to-waste-time-at-work/)
+- [7 Things You Are Doing That Could Get You Fired](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
+- [8 Ways to Waste Time at Work](https://allwomenstalk.com/8-ways-to-waste-time-at-work/)
 
 ## Site Information
 

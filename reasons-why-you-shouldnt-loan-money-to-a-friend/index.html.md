@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why You Shouldn't Loan Money to a Friend ..."
-description: "You Can't Afford It; Relaxed Attitude; Risks the Friendship; They Don't Learn; Informal"
+title: "7 Reasons Why You Shouldn't Loan Money to a Friend"
+description: "There are many sound reasons why you shouldn't loan money to a friend."
 url: "https://money.allwomenstalk.com/reasons-why-you-shouldnt-loan-money-to-a-friend/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-03-20"
 ---
 
-# 7 Reasons Why You Shouldn't Loan Money to a Friend ...
+# 7 Reasons Why You Shouldn't Loan Money to a Friend
 
 There are many sound reasons why you shouldn't loan money to a friend. You may have the best intentions in wanting to help them out, but it can backfire quite seriously. At best, lending money to a friend can cause resentment, at worst it may threaten your own financial security or destroy the friendship. Here are some good reasons why you shouldn't loan money to a friend …
 
@@ -42,18 +42,18 @@ A true friend will understand if you don't want to agree to a loan - or wouldn't
 
 ## Related Posts
 
-- [what to do after college](https://teen.allwomenstalk.com/reasons-its-ok-to-not-know-what-you-want-to-do-after-college/)
-- [marrying your best friend quote](https://love.allwomenstalk.com/reasons-why-the-person-you-marry-should-be-your-best-friend/)
-- [is 30 too old to be single](https://love.allwomenstalk.com/reasons-to-stay-single-and-free-until-30/)
-- [trying to keep up with the joneses](https://inspiration.allwomenstalk.com/reasons-you-should-not-try-to-keep-up-with-the-joneses/)
-- [did the kosa bill pass 2023](https://parenting.allwomenstalk.com/reasons-kid-shouldnt-date-until-theyre-16/)
 - [why you shouldn't go through your partner's phone](https://love.allwomenstalk.com/reasons-why-you-shouldnt-snoop-on-your-partner/)
-- [dreading turning 30](https://lifestyle.allwomenstalk.com/inarguable-reasons-to-stop-dreading-your-30s/)
-- [offer your heart](https://love.allwomenstalk.com/reasons-why-you-should-not-give-your-heart-away/)
+- [did the kosa bill pass 2023](https://parenting.allwomenstalk.com/reasons-kid-shouldnt-date-until-theyre-16/)
+- [marrying your best friend quote](https://love.allwomenstalk.com/reasons-why-the-person-you-marry-should-be-your-best-friend/)
 - [leap essay](https://inspiration.allwomenstalk.com/reasons-to-look-before-you-leap/)
+- [dreading turning 30](https://lifestyle.allwomenstalk.com/inarguable-reasons-to-stop-dreading-your-30s/)
+- [trying to keep up with the joneses](https://inspiration.allwomenstalk.com/reasons-you-should-not-try-to-keep-up-with-the-joneses/)
+- [offer your heart](https://love.allwomenstalk.com/reasons-why-you-should-not-give-your-heart-away/)
+- [what to do after college](https://teen.allwomenstalk.com/reasons-its-ok-to-not-know-what-you-want-to-do-after-college/)
 - [friends to dating](https://love.allwomenstalk.com/reasons-to-be-friends-before-you-start-dating/)
-- [8 Reasons Not to Have a Friend with Benefits ...](https://allwomenstalk.com/8-reasons-not-to-have-a-friend-with-benefits/)
-- [7 Reasons Not to Date Your Best Friend ...](https://allwomenstalk.com/7-reasons-not-to-date-your-best-friend/)
+- [is 30 too old to be single](https://love.allwomenstalk.com/reasons-to-stay-single-and-free-until-30/)
+- [8 Reasons Not to Have a Friend with Benefits](https://allwomenstalk.com/8-reasons-not-to-have-a-friend-with-benefits/)
+- [7 Reasons Not to Date Your Best Friend](https://allwomenstalk.com/7-reasons-not-to-date-your-best-friend/)
 
 ## Site Information
 

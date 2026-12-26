@@ -1,12 +1,12 @@
 ---
-title: "10 Ways to Tell if You're a Shopaholic ..."
-description: "Why Did You Buy That?; Where Did You Get That?; What’s the Point in Saving?; Isn’t It Just the Best Feeling?; What Did You Buy Today?"
+title: "10 Ways to Tell if You're a Shopaholic"
+description: "Being addicted to shopping is one of those things which we all want to deny – after all, it’s never nice to be accused of being an addict."
 url: "https://money.allwomenstalk.com/ways-to-tell-if-youre-a-shopaholic/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2019-03-13"
 ---
 
-# 10 Ways to Tell if You're a Shopaholic ...
+# 10 Ways to Tell if You're a Shopaholic
 
 Being addicted to shopping is one of those things which we all want to deny – after all, it’s never nice to be accused of being an addict. However the **signs you are a shopaholic** are actually quite easy to identify; while by no means scientific, here are a few points which may identify if you are, in fact, a shopaholic.
 
@@ -52,18 +52,18 @@ If you have feelings of guilt after going on a shopping trip, you are likely to 
 
 ## Related Posts
 
-- [4 Signs It's Time for an Aging Parent to Visit an ...](https://allwomenstalk.com/signs-it-is-time-to-visit-an-orthopedic-back-doctor/)
-- [15 Warning Signs You Might Be Addicted to Social M...](https://health.allwomenstalk.com/signs-social-media-addiction/)
-- [20 Surprising Signs of Anxiety to Check Yourself f...](https://health.allwomenstalk.com/surprising-signs-of-anxiety/)
-- [Signs You May Have an Addiction ...](https://health.allwomenstalk.com/signs-you-may-have-an-addiction/)
-- [5 Signs You Have Ghosts ...](https://twilight.allwomenstalk.com/5-signs-you-have-ghosts/)
-- [8 Things Your Headaches Might Be Trying to Tell Yo...](https://allwomenstalk.com/things-your-headache-telling-you/)
-- [7 Signs You May Have ADHD - Common Symptoms of ADH...](https://allwomenstalk.com/adhd-signs-symptoms-adult-women/)
-- [10 Signs You Haven't Achieved Separation from Your...](https://lifestyle.allwomenstalk.com/signs-lack-parental-separation/)
-- [10 Signs That You Need a Vacation ...](https://travel.allwomenstalk.com/10-signs-that-you-need-a-vacation/)
-- [7 Signs You Are Ready for a Baby ...](https://lifestyle.allwomenstalk.com/signs-you-are-ready-for-a-baby-2/)
-- [10 Ways to Reduce Your Spending While Shopping ...](https://money.allwomenstalk.com/ways-to-reduce-your-spending-while-shopping/)
-- [7 Signs That You Are a Cheapskate ...](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
+- [4 Signs It's Time for an Aging Parent to Visit an Orthopedic Back Doctor](https://allwomenstalk.com/signs-it-is-time-to-visit-an-orthopedic-back-doctor/)
+- [Signs You May Have an Addiction](https://health.allwomenstalk.com/signs-you-may-have-an-addiction/)
+- [8 Things Your Headaches Might Be Trying to Tell You](https://allwomenstalk.com/things-your-headache-telling-you/)
+- [7 Signs You May Have ADHD - Common Symptoms of ADHD in Adult Women](https://allwomenstalk.com/adhd-signs-symptoms-adult-women/)
+- [20 Surprising Signs of Anxiety to Check Yourself for](https://health.allwomenstalk.com/surprising-signs-of-anxiety/)
+- [10 Signs You Haven't Achieved Separation from Your Parents Just Yet](https://lifestyle.allwomenstalk.com/signs-lack-parental-separation/)
+- [15 Warning Signs You Might Be Addicted to Social Media](https://health.allwomenstalk.com/signs-social-media-addiction/)
+- [5 Signs You Have Ghosts](https://twilight.allwomenstalk.com/5-signs-you-have-ghosts/)
+- [7 Signs You Are Ready for a Baby](https://lifestyle.allwomenstalk.com/signs-you-are-ready-for-a-baby-2/)
+- [10 Signs That You Need a Vacation](https://travel.allwomenstalk.com/10-signs-that-you-need-a-vacation/)
+- [10 Ways to Reduce Your Spending While Shopping](https://money.allwomenstalk.com/ways-to-reduce-your-spending-while-shopping/)
+- [7 Signs That You Are a Cheapskate](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Being a Resident Assistant Might Be the Best College Student Job ..."
-description: "Leadership Skills; Looks Great on Your Resume; Introduces You to Community Service; You Develop Numerous Friendships; People Look up to You"
+title: "7 Reasons Being a Resident Assistant Might Be the Best College Student Job"
+description: "While you’re in college you want to gain a status on campus and one way to do that is by looking for the best college student job."
 url: "https://money.allwomenstalk.com/reasons-being-a-resident-assistant-might-be-the-best-college-student-job/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2014-03-18"
 ---
 
-# 7 Reasons Being a Resident Assistant Might Be the Best College Student Job ...
+# 7 Reasons Being a Resident Assistant Might Be the Best College Student Job
 
 While you’re in college you want to gain a status on campus and one way to do that is by looking for the best college student job. The two that will really get you involved, with both students and the hire-ups who work for your college, are the Resident Assistant and Desk Assistant positions. The titles may vary by college, but they all pretty much have the same requirements. Engaging with students regularly is required for both jobs, but the Desk Assistant position requires that you only do it for hours at a time. Being a Resident Assistant means that you are engaging with students almost 24/7; you are actually assigned residents to be responsible for and you live among them. So while both are great for giving you a status on campus, the Resident Assistant position might be the best college student job. Here are some more reasons why:
 
@@ -42,18 +42,18 @@ Finding a job on campus can be tedious, so you might as well make your efforts w
 
 ## Related Posts
 
-- [get involved on campus](https://lifestyle.allwomenstalk.com/reasons-to-get-involved-on-campus/)
-- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
-- [i feel guilty spending money on myself](https://money.allwomenstalk.com/good-reasons-you-should-spend-money-on-yourself/)
-- [living in the bay](https://travel.allwomenstalk.com/reasons-why-you-should-move-to-the-bay-area/)
-- [why should i go to a liberal arts college](https://teen.allwomenstalk.com/reasons-to-go-to-a-liberal-arts-college/)
-- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
-- [grateful for everything](https://inspiration.allwomenstalk.com/reasons-to-be-grateful-for-everything-in-your-life/)
-- [take tours](https://travel.allwomenstalk.com/reasons-to-take-a-guided-tour/)
 - [badminton clubs](https://fitness.allwomenstalk.com/reasons-you-should-join-a-badminton-club/)
+- [why should i go to a liberal arts college](https://teen.allwomenstalk.com/reasons-to-go-to-a-liberal-arts-college/)
+- [i feel guilty spending money on myself](https://money.allwomenstalk.com/good-reasons-you-should-spend-money-on-yourself/)
+- [famous women's colleges](https://teen.allwomenstalk.com/reasons-to-go-to-a-womens-college/)
+- [get involved on campus](https://lifestyle.allwomenstalk.com/reasons-to-get-involved-on-campus/)
+- [living in the bay](https://travel.allwomenstalk.com/reasons-why-you-should-move-to-the-bay-area/)
+- [take tours](https://travel.allwomenstalk.com/reasons-to-take-a-guided-tour/)
 - [why 30s are the best years](https://lifestyle.allwomenstalk.com/great-reasons-to-look-forward-to-your-30s/)
-- [7 Reasons to Choose Community College ...](https://lifestyle.allwomenstalk.com/7-reasons-to-choose-community-college/)
-- [7 Reasons I Love College as an Adult ...](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
+- [grateful for everything](https://inspiration.allwomenstalk.com/reasons-to-be-grateful-for-everything-in-your-life/)
+- [first class flights with beds price](https://travel.allwomenstalk.com/reasons-first-class-flights-cost-so-much/)
+- [7 Reasons to Choose Community College](https://lifestyle.allwomenstalk.com/7-reasons-to-choose-community-college/)
+- [7 Reasons I Love College as an Adult](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do at Christmas for Free ..."
-description: "Make Hot Cocoa; Go Caroling; Decorate Your Home; Watch a Christmas Movie at Home; Bake Some Christmas Cheer"
+title: "7 Things to do at Christmas for Free"
+description: "Finding things to do at Christmas that are free doesn't have to be as difficult as you might think!"
 url: "https://money.allwomenstalk.com/things-to-do-at-christmas-for-free/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-18"
 ---
 
-# 7 Things to do at Christmas for Free ...
+# 7 Things to do at Christmas for Free
 
 Finding things to do at Christmas that are free doesn't have to be as difficult as you might think! While Christmas is usually a time for spending more money, you can use some of these ideas to kick back, chill out, and save a little cash. I certainly love to shop and go out for dinner and shows as much as the next person, but sometimes it’s important to follow a budget plan. Use these things to do at Christmas as inspiration for a few activities you can do for no charge to your wallet!
 
@@ -43,17 +43,17 @@ Christmas is a time for cheer; so don’t hesitate to spread your share. It’s 
 ## Related Posts
 
 - [interesting art forms](https://lifestyle.allwomenstalk.com/great-art-forms-you-should-try/)
-- [doing things alone](https://lifestyle.allwomenstalk.com/enjoyable-ways-to-do-things-alone/)
-- [things that are spontaneous](https://lifestyle.allwomenstalk.com/fun-spontaneous-things-to-do-as-an-adult/)
-- [ideas first date](https://love.allwomenstalk.com/fun-first-date-ideas/)
-- [aun nud](https://beauty.allwomenstalk.com/things-to-do-in-the-nude/)
 - [90 parties](https://lifestyle.allwomenstalk.com/fun-90s-themed-party-ideas/)
-- [what can you get for $5](https://money.allwomenstalk.com/things-to-do-for-5/)
-- [what happens when you mix coke and toothpaste](https://parenting.allwomenstalk.com/fun-science-experiments-for-kids-you-can-do-at-home/)
-- [what's your favorite tradition](https://lifestyle.allwomenstalk.com/of-my-favorite-holiday-traditions/)
+- [aun nud](https://beauty.allwomenstalk.com/things-to-do-in-the-nude/)
 - [things to put on your bucket list](https://lifestyle.allwomenstalk.com/things-to-put-on-your-bucket-list/)
-- [7 Ways to save on Christmas Gifts ...](https://allwomenstalk.com/7-ways-to-save-on-christmas-gifts/)
-- [7 Things to do in December ...](https://allwomenstalk.com/7-things-to-do-in-december/)
+- [what happens when you mix coke and toothpaste](https://parenting.allwomenstalk.com/fun-science-experiments-for-kids-you-can-do-at-home/)
+- [doing things alone](https://lifestyle.allwomenstalk.com/enjoyable-ways-to-do-things-alone/)
+- [what's your favorite tradition](https://lifestyle.allwomenstalk.com/of-my-favorite-holiday-traditions/)
+- [what can you get for $5](https://money.allwomenstalk.com/things-to-do-for-5/)
+- [ideas first date](https://love.allwomenstalk.com/fun-first-date-ideas/)
+- [things that are spontaneous](https://lifestyle.allwomenstalk.com/fun-spontaneous-things-to-do-as-an-adult/)
+- [7 Ways to save on Christmas Gifts](https://allwomenstalk.com/7-ways-to-save-on-christmas-gifts/)
+- [7 Things to do in December](https://allwomenstalk.com/7-things-to-do-in-december/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Ways Students Waste Money in College ..."
-description: "Shopping when You're Hungry; Branded Food Products; Unused Memberships; Eating out; Drinking out"
+title: "10 Ways Students Waste Money in College"
+description: "There are plenty of ways that students waste their money."
 url: "https://money.allwomenstalk.com/ways-students-waste-money-in-college/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2012-10-11"
 ---
 
-# 10 Ways Students Waste Money in College ...
+# 10 Ways Students Waste Money in College
 
 There are plenty of ways that students waste their money. It’s surprising given the small amounts of disposable income you have when you’re in college, that there are so many students who waste money so needlessly and effortlessly. It’s easy to say you are concentrating on studying and your social life, but you might also be working part time to get through college, so why make things harder for yourself? Sound financial management doesn’t begin when you leave college and get a job. It starts before you enter college and should stay with you for the rest of your life. Here’s 10 ways students waste money in college:
 
@@ -54,18 +54,18 @@ Sorry ladies if that’s preaching a little. I just think, contrary to the gener
 
 ## Related Posts
 
-- [7 Ways to Get a Free Education ...](https://lifestyle.allwomenstalk.com/ways-to-get-a-free-education/)
-- [9 Ways to Have a Better School Year ...](https://lifestyle.allwomenstalk.com/ways-to-have-a-better-school-year/)
+- [8 Tips for Staying Fit at School](https://weightloss.allwomenstalk.com/tips-for-staying-fit-at-school/)
+- [7 Ways to Get a Free Education](https://lifestyle.allwomenstalk.com/ways-to-get-a-free-education/)
+- [9 Ways to Have a Better School Year](https://lifestyle.allwomenstalk.com/ways-to-have-a-better-school-year/)
+- [7 Classes to Take before You Graduate](https://lifestyle.allwomenstalk.com/classes-to-take-before-you-graduate/)
+- [10 Things to Check before Choosing an Online College](https://lifestyle.allwomenstalk.com/things-to-check-before-choosing-an-online-college/)
+- [7 Great College Classes to Try out](https://lifestyle.allwomenstalk.com/great-college-classes-to-try-out/)
+- [7 Retailers That Offer Student Discounts](https://fashion.allwomenstalk.com/retailers-that-offer-student-discounts/)
 - [why am i so bad at university](https://lifestyle.allwomenstalk.com/reasons-why-life-after-university-isnt-so-bad/)
-- [10 Things to Check before Choosing an Online Colle...](https://lifestyle.allwomenstalk.com/things-to-check-before-choosing-an-online-college/)
-- [7 Great College Classes to Try out ...](https://lifestyle.allwomenstalk.com/great-college-classes-to-try-out/)
-- [7 Classes to Take before You Graduate ...](https://lifestyle.allwomenstalk.com/classes-to-take-before-you-graduate/)
+- [7 Things to Remember over Break](https://lifestyle.allwomenstalk.com/things-to-remember-over-break/)
 - [how to start looking for colleges](https://lifestyle.allwomenstalk.com/ways-to-get-a-head-start-on-your-college-search/)
-- [7 Things to Remember over Break ...](https://lifestyle.allwomenstalk.com/things-to-remember-over-break/)
-- [8 Tips for Staying Fit at School ...](https://weightloss.allwomenstalk.com/tips-for-staying-fit-at-school/)
-- [7 Retailers That Offer Student Discounts ...](https://fashion.allwomenstalk.com/retailers-that-offer-student-discounts/)
-- [7 Ways to Cut the Cost of College ...](https://money.allwomenstalk.com/ways-to-cut-the-cost-of-college/)
-- [8 Great Ways to save Money as a College Student .....](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
+- [7 Ways to Cut the Cost of College](https://money.allwomenstalk.com/ways-to-cut-the-cost-of-college/)
+- [8 Great Ways to save Money as a College Student](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
 
 ## Site Information
 

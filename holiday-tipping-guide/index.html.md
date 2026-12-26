@@ -3,7 +3,7 @@ title: "Holiday Tipping Guide: Who to Tip, How Much and When to Give a Gift"
 description: "Find year-end tipping suggestions for the people who help you, with USPS gift rules and ways to say thanks on any budget."
 url: "https://money.allwomenstalk.com/holiday-tipping-guide/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2026-12-14"
 ---
 
 # Holiday Tipping Guide: Who to Tip, How Much and When to Give a Gift
@@ -68,7 +68,7 @@ Teacher
 A card or a modest gift under school rules
 Check the district policy and any class gift contributions.
 
-For a separate everyday percentage tip, use the [tip calculator](https://tools.allwomenstalk.com/tools/tip-calculator). A year-end gift can be a fixed amount.
+For a separate everyday percentage tip, use the [tip calculator](https://tools.allwomenstalk.com/tools/tip-calculator/). A year-end gift can be a fixed amount.
 
 ## When cash is off the table
 

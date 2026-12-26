@@ -1,12 +1,12 @@
 ---
-title: "7 People Who Were Named as New Billionaires in 2013 ..."
-description: "Domenico Dolce and Stefano Gabbana; Edwin Leong; Tory Burch; Nicola and Paolo Bulgari; Zhou Xiaoguang and Yu Yunxin"
+title: "7 People Who Were Named as New Billionaires in 2013"
+description: "Every year in January, leading financial magazine Forbes publishes a list of new billionaires."
 url: "https://money.allwomenstalk.com/people-who-were-named-as-new-billionaires-in/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 People Who Were Named as New Billionaires in 2013 ...
+# 7 People Who Were Named as New Billionaires in 2013
 
 Every year in January, leading financial magazine Forbes publishes a list of new billionaires. This year’s list of newest billionaires includes people from India, Israel, Cambodia, France and Mexico. It includes cosmetic empires, bottle manufacturers, construction kings, shoe retailers and oil magnates, and of the 37 named by Forbes, 5 are women. Here are 7 new billionaires also on the list you might be interested in.
 
@@ -58,18 +58,18 @@ What do you think? Do any of these surprise you? Do you have ambitions to be a b
 
 ## Related Posts
 
-- [14 year old actresses female](https://celebs.allwomenstalk.com/celebrities-who-starred-in-commercials-before-they-were-famous/)
-- [celebrity couples who met on set](https://celebs.allwomenstalk.com/super-adorable-celebrity-couples-that-met-on-set/)
-- [celebrities crop top](https://celebs.allwomenstalk.com/fabulous-celebrities-wearing-crop-tops-and-rocking-it/)
-- [tabloid celebrities](https://celebs.allwomenstalk.com/of-our-favorite-celebs-that-are-always-in-the-tabloids/)
-- [blonde male actors](https://movies.allwomenstalk.com/top-actors-with-oh-so-kissable-lips/)
-- [top celebrity endorsements](https://celebs.allwomenstalk.com/of-the-biggest-celebrity-endorsement-deals-of-all-time/)
-- [celebrities who lost it all to drugs](https://celebs.allwomenstalk.com/celebrities-that-turned-their-life-around-after-using-drugs/)
 - [emily osment plastic surgery](https://celebs.allwomenstalk.com/celebrities-who-look-like-other-celebrities-see-it-to-believe-it/)
-- [famous people tweets](https://celebs.allwomenstalk.com/celebrities-who-are-known-to-tweet-back-their-followers/)
 - [alexsandra wright son](https://celebs.allwomenstalk.com/surprising-celebrity-men-whove-fathered-a-love-child/)
-- [7 Inspiring Celebrities of 2011 ...](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
-- [7 Awesomely Impressive Celebrity Entrepreneurs ...](https://celebs.allwomenstalk.com/awesomely-impressive-celebrity-entrepreneurs/)
+- [celebrities who lost it all to drugs](https://celebs.allwomenstalk.com/celebrities-that-turned-their-life-around-after-using-drugs/)
+- [14 year old actresses female](https://celebs.allwomenstalk.com/celebrities-who-starred-in-commercials-before-they-were-famous/)
+- [top celebrity endorsements](https://celebs.allwomenstalk.com/of-the-biggest-celebrity-endorsement-deals-of-all-time/)
+- [tabloid celebrities](https://celebs.allwomenstalk.com/of-our-favorite-celebs-that-are-always-in-the-tabloids/)
+- [famous people tweets](https://celebs.allwomenstalk.com/celebrities-who-are-known-to-tweet-back-their-followers/)
+- [celebrities crop top](https://celebs.allwomenstalk.com/fabulous-celebrities-wearing-crop-tops-and-rocking-it/)
+- [blonde male actors](https://movies.allwomenstalk.com/top-actors-with-oh-so-kissable-lips/)
+- [celebrity couples who met on set](https://celebs.allwomenstalk.com/super-adorable-celebrity-couples-that-met-on-set/)
+- [7 Inspiring Celebrities of 2011](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
+- [7 Awesomely Impressive Celebrity Entrepreneurs](https://celebs.allwomenstalk.com/awesomely-impressive-celebrity-entrepreneurs/)
 
 ## Site Information
 

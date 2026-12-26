@@ -1,12 +1,12 @@
 ---
-title: "The Skills and Characteristics of a Freelance Writer ..."
-description: "A Freelance Writer Must Be Introvert; Must Be Willing to Spend Weeks without Human Contact; Must Be Highly Self Motivated"
+title: "The Skills and Characteristics of a Freelance Writer"
+description: "Here are a few skills and characteristics a freelance writer needs ."
 url: "https://money.allwomenstalk.com/the-skills-and-characteristics-of-a-freelance-writer/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2019-02-11"
 ---
 
-# The Skills and Characteristics of a Freelance Writer ...
+# The Skills and Characteristics of a Freelance Writer
 
 Here are a few **skills and characteristics a freelance writer needs**. Some of them may shock you, but the truth is that every career attracts certain types of people. A career in writing attracts a certain personality type, whom must then cultivate a certain set of skills if he/she wishes to remain in the world of freelance writing. The most important thing you should know is that if you are not being paid then you are being taken advantage of. Do not forget that your time is precious and valuable, so do not give it away freely or without a fight.
 
@@ -56,18 +56,18 @@ People are going to criticize your work, rightly or wrongly. The Beatles were to
 
 ## Related Posts
 
-- [Browsing Dating Sites at Work ...](https://allwomenstalk.com/browsing-dating-sites-at-work/)
 - [2v0-622 exam dumps](https://money.allwomenstalk.com/all-you-need-to-know-about-your-vmware-certification-exam/)
-- [UGH Applying for Work Online](https://allwomenstalk.com/ugh-applying-for-work-online/)
+- [doterra become a wellness advocate](https://money.allwomenstalk.com/how-you-can-make-extra-money-by-becoming-a-doterra-wellness-advocate/)
 - [best jobs for mental health](https://money.allwomenstalk.com/mental-health-careers-that-might-work-for-you/)
 - [working from home blues](https://lifestyle.allwomenstalk.com/how-to-beat-the-work-from-home-blues/)
-- [5 do's and Dont's of Working from Home ...](https://allwomenstalk.com/5-dos-and-donts-of-working-from-home/)
+- [Browsing Dating Sites at Work](https://allwomenstalk.com/browsing-dating-sites-at-work/)
+- [Steps into Your Dream Job](https://allwomenstalk.com/steps-into-your-dream-job/)
+- [5 do's and Dont's of Working from Home](https://allwomenstalk.com/5-dos-and-donts-of-working-from-home/)
+- [UGH Applying for Work Online](https://allwomenstalk.com/ugh-applying-for-work-online/)
 - [You've Lost Your Job, Now What?](https://allwomenstalk.com/iyouve-lost-your-job-now-what/)
-- [Steps into Your Dream Job ...](https://allwomenstalk.com/steps-into-your-dream-job/)
-- [doterra become a wellness advocate](https://money.allwomenstalk.com/how-you-can-make-extra-money-by-becoming-a-doterra-wellness-advocate/)
-- [5 Tips on Dressing for a Successful Job Interview ...](https://allwomenstalk.com/5-tips-on-dressing-for-a-successful-job-interview/)
-- [Thematic Reflexivity - Everything an Aspiring Writ...](https://allwomenstalk.com/thematic-reflexivity/)
-- [Motivating Ways to Encourage a Young Writer to Suc...](https://books.allwomenstalk.com/ways-to-encourage-a-young-writer/)
+- [5 Tips on Dressing for a Successful Job Interview](https://allwomenstalk.com/5-tips-on-dressing-for-a-successful-job-interview/)
+- [Thematic Reflexivity - Everything an Aspiring Writer Needs to Know](https://allwomenstalk.com/thematic-reflexivity/)
+- [Motivating Ways to Encourage a Young Writer to Succeed](https://books.allwomenstalk.com/ways-to-encourage-a-young-writer/)
 
 ## Site Information
 

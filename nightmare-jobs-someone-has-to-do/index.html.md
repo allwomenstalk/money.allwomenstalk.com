@@ -1,12 +1,12 @@
 ---
-title: "5 Nightmare Jobs Someone Has to do ..."
-description: "Animal Sperm Collector; Sewer Unblocker; Knife Thrower’s Assistant; Fluffer on the Set of an Adult Movie; PR for Bashar Al-Assad"
+title: "5 Nightmare Jobs Someone Has to do"
+description: "Have you ever thought about the nightmare jobs someone has to do ?"
 url: "https://money.allwomenstalk.com/nightmare-jobs-someone-has-to-do/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Nightmare Jobs Someone Has to do ...
+# 5 Nightmare Jobs Someone Has to do
 
 Have you ever thought about the **nightmare jobs someone has to do**? It’s everyone’s wish to land their dream job, that great gig with the sensational salary, excellent pension and fabulous fringe benefits. But for every dream job, there’s the nightmare one – the one where horror, despair and boredom mingle in equal measure to suck the soul from the worker unlucky enough to have been employed to do it.
 
@@ -36,18 +36,18 @@ So there you have it – 5 nightmare jobs that will make you grateful for the fi
 
 ## Related Posts
 
-- [list of careers in fashion](https://fashion.allwomenstalk.com/fashion-careers-other-than-modeling/)
 - [it's boiling outside](https://fashion.allwomenstalk.com/how-to-look-professional-when-its-boiling-outside/)
+- [list of careers in fashion](https://fashion.allwomenstalk.com/fashion-careers-other-than-modeling/)
+- [career rut](https://money.allwomenstalk.com/brilliant-ways-to-break-out-of-a-career-rut/)
+- [How to Turn Your Hobby into an Extraordinary Business](https://money.allwomenstalk.com/how-to-turn-your-hobby-into-an-extraordinary-business/)
 - [elle woods graduation cap](https://money.allwomenstalk.com/what-your-college-degree-means-to-an-employer/)
+- [how to become an expert in any field](https://money.allwomenstalk.com/become-an-expert-in-your-job-field-in-steps/)
 - [how to nail a skype interview](https://money.allwomenstalk.com/how-to-nail-a-skype-interview/)
+- [ehow make money](https://money.allwomenstalk.com/how-to-make-money-online-using-ehow/)
 - [communication skills resume phrases](https://money.allwomenstalk.com/high-impact-phrases-to-make-your-resume-stand-out/)
 - [skills needed to be a freelance writer](https://money.allwomenstalk.com/the-skills-and-characteristics-of-a-freelance-writer/)
-- [How to Turn Your Hobby into an Extraordinary Busin...](https://money.allwomenstalk.com/how-to-turn-your-hobby-into-an-extraordinary-business/)
-- [ehow make money](https://money.allwomenstalk.com/how-to-make-money-online-using-ehow/)
-- [how to become an expert in any field](https://money.allwomenstalk.com/become-an-expert-in-your-job-field-in-steps/)
-- [career rut](https://money.allwomenstalk.com/brilliant-ways-to-break-out-of-a-career-rut/)
-- [7 Satisfying but Highly Dangerous Travel Jobs ...](https://travel.allwomenstalk.com/satisfying-but-highly-dangerous-travel-jobs/)
-- [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
+- [7 Satisfying but Highly Dangerous Travel Jobs](https://travel.allwomenstalk.com/satisfying-but-highly-dangerous-travel-jobs/)
+- [8 Reasons to Quit Your Job](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Fascinating Facts from the History of Money ..."
-description: "China Made Paper Money; Tally Sticks; Paul Revere’s Role in Early American Currency; Gold Rush in Carolina; Where Did the Dollar Sign Come from?"
+title: "7 Fascinating Facts from the History of Money"
+description: "We use it every day but do you ever give thought to the history of money? What were the first types of money?"
 url: "https://money.allwomenstalk.com/fascinating-facts-from-the-history-of-money/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-12-31"
 ---
 
-# 7 Fascinating Facts from the History of Money ...
+# 7 Fascinating Facts from the History of Money
 
 We use it every day but do you ever give thought to the history of money? What were the first types of money? When did we start using money to buy the things we need? When did we begin to see it as a division of status in society? Shall we learn something about the history of money?
 
@@ -42,18 +42,18 @@ There’s a whole lot more in the history of money – a whole lot, lot, more �
 
 ## Related Posts
 
-- [types of creation myth](https://books.allwomenstalk.com/creation-myths-from-around-the-world/)
-- [mulan real story ending](https://movies.allwomenstalk.com/fun-facts-about-mulan-that-i-find-interesting/)
-- [paris le stylo smoky shadow timeless blue spark](https://inspiration.allwomenstalk.com/types-of-art-you-probably-dont-know/)
-- [where did wawa get its name from](https://lifestyle.allwomenstalk.com/fun-facts-about-wawa-that-may-be-new-to-you/)
-- [paris le stylo eye sunshine](https://lifestyle.allwomenstalk.com/facts-about-the-sun-that-are-amazing-interesting/)
-- [gypsy lifestyle](https://lifestyle.allwomenstalk.com/gypsy-myths-lifestyles-understood/)
-- [does shailene woodley wear a wig in divergent](https://celebs.allwomenstalk.com/interesting-facts-about-shailene-woodley-youre-going-to-want-to-read/)
 - [misconceptions about history](https://lifestyle.allwomenstalk.com/mind-blowing-historical-misconceptions-you-should-be-clear-on/)
+- [does shailene woodley wear a wig in divergent](https://celebs.allwomenstalk.com/interesting-facts-about-shailene-woodley-youre-going-to-want-to-read/)
+- [paris le stylo eye sunshine](https://lifestyle.allwomenstalk.com/facts-about-the-sun-that-are-amazing-interesting/)
+- [where did wawa get its name from](https://lifestyle.allwomenstalk.com/fun-facts-about-wawa-that-may-be-new-to-you/)
+- [gypsy lifestyle](https://lifestyle.allwomenstalk.com/gypsy-myths-lifestyles-understood/)
 - [masquerade outfits plus size](https://fashion.allwomenstalk.com/things-you-should-know-about-the-history-of-masquerade-masks/)
 - [facts on caffeine](https://food.allwomenstalk.com/surprising-facts-about-caffeine/)
-- [7 Top Money Saving Ideas from the Web ...](https://money.allwomenstalk.com/top-money-saving-ideas-from-the-web/)
-- [7 Best Money Savers ...](https://allwomenstalk.com/7-best-money-savers/)
+- [paris le stylo smoky shadow timeless blue spark](https://inspiration.allwomenstalk.com/types-of-art-you-probably-dont-know/)
+- [types of creation myth](https://books.allwomenstalk.com/creation-myths-from-around-the-world/)
+- [mulan real story ending](https://movies.allwomenstalk.com/fun-facts-about-mulan-that-i-find-interesting/)
+- [7 Top Money Saving Ideas from the Web](https://money.allwomenstalk.com/top-money-saving-ideas-from-the-web/)
+- [7 Best Money Savers](https://allwomenstalk.com/7-best-money-savers/)
 
 ## Site Information
 

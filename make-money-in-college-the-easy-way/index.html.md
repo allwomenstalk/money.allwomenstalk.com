@@ -1,12 +1,12 @@
 ---
-title: "7 Super Savvy Ways to Make Money in College ..."
-description: "Sell the Notes You Take in Class; Get behind the Bar Instead of on the Stool; Sell Your Best Photos Online; Use Your Spare Time to Tutor Other Students"
+title: "7 Super Savvy Ways to Make Money in College"
+description: "Going to college is definitely expensive. And that’s just the books and the tuition."
 url: "https://money.allwomenstalk.com/make-money-in-college-the-easy-way/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-11-27"
 ---
 
-# 7 Super Savvy Ways to Make Money in College ...
+# 7 Super Savvy Ways to Make Money in College
 
 Going to college is definitely expensive. And that’s just the books and the tuition. If you plan on living on campus, you’ll also need to buy bedding and wall art. Not to mention the food you’ll need to live and the price of going out with friends. If you’re like me, your expenses are more than your parents will pay for. That means getting a job of your own. However, you don’t have to commit to 40 hours a week somewhere. In most college towns, there are loads of ways for students to make money without getting in the way of classes.
 
@@ -42,18 +42,18 @@ How are you going to make some extra money for college? What will you spend it o
 
 ## Related Posts
 
-- [What You Need to Consider 🤔 Your First Semester i...](https://teen.allwomenstalk.com/most-important-things-to-keep-in-mind-your-first-semester-in-college/)
-- [7 Issues 🤔 You Should Always Discuss with Your Pa...](https://teen.allwomenstalk.com/issues-to-discuss-with-your-parents-before-leaving-for-college/)
-- [The Essential 7️⃣ Strategies for Those Who Want to...](https://teen.allwomenstalk.com/use-these-strategies-to-be-a-more-successful-student/)
+- [What You Need to Consider 🤔 Your First Semester in College](https://teen.allwomenstalk.com/most-important-things-to-keep-in-mind-your-first-semester-in-college/)
+- [7 Issues 🤔 You Should Always Discuss with Your Parents before Going to College](https://teen.allwomenstalk.com/issues-to-discuss-with-your-parents-before-leaving-for-college/)
+- [Win an Interview with Us with Your Best #BacktoSchool Tip!](https://lifestyle.allwomenstalk.com/win-an-interview-with-your-best-backtoschool-tip/)
+- [Life Changing Finance Tips All Freshmen Must Know](https://money.allwomenstalk.com/the-best-finance-tips-for-freshmen/)
+- [The Essential 7️⃣ Strategies for Those Who Want to Be Successful Students](https://teen.allwomenstalk.com/use-these-strategies-to-be-a-more-successful-student/)
+- [Here Are the Best Jobs for College Students to Look into](https://money.allwomenstalk.com/here-are-the-best-jobs-for-college-students/)
 - [high school regrets](https://teen.allwomenstalk.com/how-to-survive-high-school-without-regrets/)
-- [Win an Interview with Us with Your Best #BacktoSch...](https://lifestyle.allwomenstalk.com/win-an-interview-with-your-best-backtoschool-tip/)
-- [Life Changing Finance Tips All Freshmen Must Know ...](https://money.allwomenstalk.com/the-best-finance-tips-for-freshmen/)
-- [Here Are the Best Jobs for College Students to Loo...](https://money.allwomenstalk.com/here-are-the-best-jobs-for-college-students/)
-- [7 Things Every Busy Student Understands ...](https://teen.allwomenstalk.com/things-every-busy-student-understands/)
-- [The 30 Healthiest US Colleges ... According to Tak...](https://lifestyle.allwomenstalk.com/the-healthiest-us-colleges-according-to-takeout-stats/)
-- [Here's the Only Guide You Need to Picking Your Col...](https://teen.allwomenstalk.com/heres-the-only-guide-you-need-to-picking-your-college-major/)
-- [7 Unusual but Fun Ways to Earn Extra Money ...](https://allwomenstalk.com/7-unusual-but-fun-ways-to-earn-extra-money/)
-- [15 Creative Ways for College Students to Make Mone...](https://money.allwomenstalk.com/creative-ways-for-college-students-to-make-money-online/)
+- [The 30 Healthiest US Colleges ... According to Takeout Stats!](https://lifestyle.allwomenstalk.com/the-healthiest-us-colleges-according-to-takeout-stats/)
+- [7 Things Every Busy Student Understands](https://teen.allwomenstalk.com/things-every-busy-student-understands/)
+- [Here's the Only Guide You Need to Picking Your College Major](https://teen.allwomenstalk.com/heres-the-only-guide-you-need-to-picking-your-college-major/)
+- [7 Unusual but Fun Ways to Earn Extra Money](https://allwomenstalk.com/7-unusual-but-fun-ways-to-earn-extra-money/)
+- [15 Creative Ways for College Students to Make Money Online](https://money.allwomenstalk.com/creative-ways-for-college-students-to-make-money-online/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Alternatives to Paying Full Price for Textbooks ..."
-description: "Share; Rent; Check It out of the Library; Shop Online; Buy from a Friend"
+title: "7 Alternatives to Paying Full Price for Textbooks"
+description: "When you see how much some students pay for textbooks, you might be searching for some other alternatives to paying full price for textbooks."
 url: "https://money.allwomenstalk.com/alternatives-to-paying-full-price-for-textbooks/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Alternatives to Paying Full Price for Textbooks ...
+# 7 Alternatives to Paying Full Price for Textbooks
 
 When you see how much some students pay for textbooks, you might be searching for some other alternatives to paying full price for textbooks. Books in college can be overwhelmingly expensive and not many people take them into account when creating a college budget. I know friends who have spent upwards of $500 on one semester’s worth of books. It is crazy how fast the cost can add up. But with these alternatives to paying full price for textbooks, you can really save a bunch of money and still learn just as much.
 
@@ -43,17 +43,17 @@ Textbooks are a huge headache for any college student. Half the time, teachers d
 ## Related Posts
 
 - [smart grocery shopping](https://food.allwomenstalk.com/tips-for-smart-grocery-shopping/)
-- [what's a sample sale](https://fashion.allwomenstalk.com/helpful-tips-for-shopping-sample-sales/)
-- [does dollar general sell honey](https://money.allwomenstalk.com/top-things-to-buy-at-dollar-general-to-save-time-and-money/)
 - [how to renew your wardrobe](https://fashion.allwomenstalk.com/low-cost-ways-to-renew-your-wardrobe/)
 - [luxury lifestyle on a budget](https://money.allwomenstalk.com/luxuries-you-cant-afford-on-a-budget/)
 - [good manners ice cream](https://lifestyle.allwomenstalk.com/ways-manners-help-you-to-get-what-you-want-when-you-are-shopping/)
-- [where can we get organic food](https://food.allwomenstalk.com/tips-for-eating-organic-on-a-budget/)
 - [paypal save money](https://money.allwomenstalk.com/ways-paypal-can-help-you-save-more-money-this-year/)
 - [types of discounts for auto insurance](https://money.allwomenstalk.com/car-insurance-discounts-that-you-might-not-know-about/)
 - [eco friendly ways to save money](https://money.allwomenstalk.com/eco-friendly-ways-to-save-money/)
-- [7 Ways to Cut the Cost of College ...](https://money.allwomenstalk.com/ways-to-cut-the-cost-of-college/)
-- [7 Ways to Find Bargains ...](https://allwomenstalk.com/7-ways-to-find-bargains/)
+- [what's a sample sale](https://fashion.allwomenstalk.com/helpful-tips-for-shopping-sample-sales/)
+- [where can we get organic food](https://food.allwomenstalk.com/tips-for-eating-organic-on-a-budget/)
+- [does dollar general sell honey](https://money.allwomenstalk.com/top-things-to-buy-at-dollar-general-to-save-time-and-money/)
+- [7 Ways to Cut the Cost of College](https://money.allwomenstalk.com/ways-to-cut-the-cost-of-college/)
+- [7 Ways to Find Bargains](https://allwomenstalk.com/7-ways-to-find-bargains/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Tell if You Are a Shopaholic ..."
-description: "You Hide the Things That You Buy; Serious Buyer’s Remorse; Multiple Credit Cards; Emotional Shopping; You Can’t save Money"
+title: "8 Ways to Tell if You Are a Shopaholic"
+description: "Us girls love to shop; maybe because it’s part of our genetic code ( ^_^ ), but there are some ways to tell if you are a shopaholic and have a bit of a…"
 url: "https://money.allwomenstalk.com/ways-to-tell-if-you-are-a-shopaholic/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2013-05-04"
 ---
 
-# 8 Ways to Tell if You Are a Shopaholic ...
+# 8 Ways to Tell if You Are a Shopaholic
 
 Us girls love to shop; maybe because it’s part of our genetic code ( ^_^ ), but there are some ways to tell if you are a shopaholic and have a bit of a problem that needs to be addressed. Shopping can be an addiction, you know! Whilst it doesn’t exactly mean you need rehab, surely your wallet and credit cards will benefit from some changes. Check out these ways to tell if you are a shopaholic and see if your retail therapy is being overdone.
 
@@ -46,18 +46,18 @@ If you have been sweating while reading this, it’s probably because you have t
 
 ## Related Posts
 
-- [7 Signs You're Getting Burnt out from Work ...](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
-- [7 Unsettling Signs That Ghosts Are Very Real ...](https://paranormal.allwomenstalk.com/unsettling-signs-that-ghosts-are-very-real/)
-- [commitment phobe signs](https://love.allwomenstalk.com/signs-that-you-are-commitment-phobic-and-how-you-can-get-over-it/)
+- [20 Signs You Are Addicted to Travel](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
+- [7 Signs You're Getting Burnt out from Work](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
+- [21 Warning Signs Your Thyroid is out of Whack](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
+- [7 Signs You Need to Change Your Workout](https://fitness.allwomenstalk.com/signs-you-need-to-change-your-workout/)
+- [9 Telltale Signs of Stress](https://health.allwomenstalk.com/telltale-signs-of-stress/)
 - [emitaz age](https://health.allwomenstalk.com/signs-you-may-have-polycystic-ovarian-syndrome/)
-- [20 Signs You Are Addicted to Travel ...](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
-- [21 Warning Signs Your Thyroid is out of Whack ...](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
-- [7 Signs of a Food Intolerance You May Not Even Rec...](https://vityle.com/signs-of-a-food-intolerance-you-may-not-even-recognize-at-first/)
-- [7 Spooky Signs Your House Might Be Haunted ...](https://paranormal.allwomenstalk.com/spooky-signs-your-house-might-be-haunted/)
-- [7 Signs You Need to Change Your Workout ...](https://fitness.allwomenstalk.com/signs-you-need-to-change-your-workout/)
-- [9 Telltale Signs of Stress ...](https://health.allwomenstalk.com/telltale-signs-of-stress/)
-- [7 Signs That You Are a Cheapskate ...](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
-- [The Late Show with David Letterman's Top Ten Signs...](https://allwomenstalk.com/the-late-show-with-david-lettermans-top-ten-signs-youre-a-shopaholic/)
+- [7 Unsettling Signs That Ghosts Are Very Real](https://paranormal.allwomenstalk.com/unsettling-signs-that-ghosts-are-very-real/)
+- [7 Signs of a Food Intolerance You May Not Even Recognize at First](https://vityle.com/signs-of-a-food-intolerance-you-may-not-even-recognize-at-first/)
+- [7 Spooky Signs Your House Might Be Haunted](https://paranormal.allwomenstalk.com/spooky-signs-your-house-might-be-haunted/)
+- [commitment phobe signs](https://love.allwomenstalk.com/signs-that-you-are-commitment-phobic-and-how-you-can-get-over-it/)
+- [7 Signs That You Are a Cheapskate](https://lifestyle.allwomenstalk.com/7-signs-that-you-are-a-cheapskate/)
+- [The Late Show with David Letterman's Top Ten Signs You're a Shopaholic](https://allwomenstalk.com/the-late-show-with-david-lettermans-top-ten-signs-youre-a-shopaholic/)
 
 ## Site Information
 

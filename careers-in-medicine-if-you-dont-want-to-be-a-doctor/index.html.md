@@ -1,12 +1,12 @@
 ---
-title: "7 Careers in Medicine if You Don't Want to Be a Doctor ..."
-description: "Sports Science; Paramedic; Theater Nurse; Psychology; Optometrist"
+title: "7 Careers in Medicine if You Don't Want to Be a Doctor"
+description: "Are you interested in a career in medicine, but don't want to be a doctor?"
 url: "https://money.allwomenstalk.com/careers-in-medicine-if-you-dont-want-to-be-a-doctor/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2026-06-30"
 ---
 
-# 7 Careers in Medicine if You Don't Want to Be a Doctor ...
+# 7 Careers in Medicine if You Don't Want to Be a Doctor
 
 Are you interested in a career in medicine, but don't want to be a doctor? Medicine requires many years of study and huge student loans, and there is huge competition for places in college. Medical careers are also stressful and you usually have to work long hours. However, there are many other careers related to medicine, which have shorter periods of study. So if you are interested in medicine, but don't want to be a doctor, here are some of the careers you could consider …
 
@@ -44,18 +44,18 @@ There are many different careers related to medicine, and these are just a few o
 
 ## Related Posts
 
-- [covering tattoos with other tattoos](https://beauty.allwomenstalk.com/methods-for-covering-up-your-tattoos-at-work/)
-- [so you got stumped in a job interview. here s how ...](https://money.allwomenstalk.com/things-you-should-do-if-you-are-stumped-during-a-job-interview/)
+- [so you got stumped in a job interview. here s how to handle it.](https://money.allwomenstalk.com/things-you-should-do-if-you-are-stumped-during-a-job-interview/)
 - [dilbert salary](https://funny.allwomenstalk.com/wry-observations-of-life-at-work-by-dilbert/)
-- [how to make cubicle more private](https://money.allwomenstalk.com/dread-going-to-work-heres-how-to-have-the-best-cubicle-in-the-world/)
-- [devenie young](https://fashion.allwomenstalk.com/do-you-dream-of-becoming-a-designer-heres-how-to-do-it-while-youre-young/)
 - [describe me in one word](https://money.allwomenstalk.com/words-to-describe-yourself-with-to-ace-an-interview/)
+- [devenie young](https://fashion.allwomenstalk.com/do-you-dream-of-becoming-a-designer-heres-how-to-do-it-while-youre-young/)
+- [how to make cubicle more private](https://money.allwomenstalk.com/dread-going-to-work-heres-how-to-have-the-best-cubicle-in-the-world/)
 - [laid back suit](https://fashion.allwomenstalk.com/how-to-do-laidback-style-at-the-office/)
-- [business biographies](https://books.allwomenstalk.com/must-read-business-leader-biographies-thatll-give-you-tips-to-succeed/)
-- [guarantee interview q&as](https://money.allwomenstalk.com/interview-tips-thatll-guarantee-youll-get-a-position/)
 - [truity enneagram test](https://teen.allwomenstalk.com/problems-picking-a-major-personality-tests-thatll-tell-you-which-career-is-your-calling/)
-- [7 Good Reasons to Change Careers ...](https://money.allwomenstalk.com/good-reasons-to-change-careers/)
-- [7 Things to do when You Can’t Get a Job …](https://allwomenstalk.com/things-to-do-when-you-cant-get-a-job/)
+- [business biographies](https://books.allwomenstalk.com/must-read-business-leader-biographies-thatll-give-you-tips-to-succeed/)
+- [covering tattoos with other tattoos](https://beauty.allwomenstalk.com/methods-for-covering-up-your-tattoos-at-work/)
+- [guarantee interview q&as](https://money.allwomenstalk.com/interview-tips-thatll-guarantee-youll-get-a-position/)
+- [7 Good Reasons to Change Careers](https://money.allwomenstalk.com/good-reasons-to-change-careers/)
+- [7 Things to do when You Can’t Get a Job](https://allwomenstalk.com/things-to-do-when-you-cant-get-a-job/)
 
 ## Site Information
 

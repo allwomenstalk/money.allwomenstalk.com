@@ -1,12 +1,12 @@
 ---
-title: "7 Easy Tips to Help You Get a New Job without References ..."
-description: "Use a Teacher or College Professor as a Reference; Use Volunteer Work; Speak with Your Pastor; Provide a Character Reference"
+title: "7 Easy Tips to Help You Get a New Job without References"
+description: "You may feel that it's impossible to get a new job without references, but if you’ve been out of work for several years, or if you're applying for your…"
 url: "https://money.allwomenstalk.com/easy-tips-to-help-you-get-a-new-job-without-references/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Easy Tips to Help You Get a New Job without References ...
+# 7 Easy Tips to Help You Get a New Job without References
 
 You may feel that it's impossible to get a new job without references, but if you’ve been out of work for several years, or if you're applying for your first job, finding good references can be challenging. If you apply for a job without references, the employer may question your value as an employee. There are, however, ways to get around this. Here are seven easy tips to help you get a new job without references.
 
@@ -42,18 +42,18 @@ A lack of job references does not necessarily ruin your chances of getting hired
 
 ## Related Posts
 
-- [how long has the career of a vomit collector been ...](https://money.allwomenstalk.com/awful-jobs-youll-be-glad-you-dont-have/)
-- [when is the syep lottery](https://teen.allwomenstalk.com/types-of-jobs-you-may-receive-from-syep/)
-- [job dignity](https://money.allwomenstalk.com/ways-to-resign-from-your-job-with-dignity/)
-- [surefire event staffing](https://money.allwomenstalk.com/surefire-ways-to-get-that-promotion-this-year/)
-- [how to work faster and smarter](https://lifestyle.allwomenstalk.com/ways-to-work-smarter-and-faster-on-your-computer/)
-- [make catch boss](https://money.allwomenstalk.com/ways-to-catch-your-bosss-attention/)
 - [competition at work](https://lifestyle.allwomenstalk.com/ways-to-deal-with-competition-at-work/)
+- [how to work faster and smarter](https://lifestyle.allwomenstalk.com/ways-to-work-smarter-and-faster-on-your-computer/)
+- [surefire event staffing](https://money.allwomenstalk.com/surefire-ways-to-get-that-promotion-this-year/)
+- [job dignity](https://money.allwomenstalk.com/ways-to-resign-from-your-job-with-dignity/)
 - [advantages of working in different industries](https://lifestyle.allwomenstalk.com/advantages-of-working-for-an-employer/)
+- [when is the syep lottery](https://teen.allwomenstalk.com/types-of-jobs-you-may-receive-from-syep/)
 - [value in work](https://money.allwomenstalk.com/essential-work-values-employers-look-for/)
+- [make catch boss](https://money.allwomenstalk.com/ways-to-catch-your-bosss-attention/)
+- [how long has the career of a vomit collector been in existence?](https://money.allwomenstalk.com/awful-jobs-youll-be-glad-you-dont-have/)
 - [skills of a writer](https://books.allwomenstalk.com/skills-of-successful-writers-to-master-today/)
-- [7 Tips on Applying for a Job ...](https://parenting.allwomenstalk.com/7-tips-on-applying-for-a-job/)
-- [10 Tips on Finding a Job ...](https://allwomenstalk.com/10-tips-on-finding-a-job/)
+- [7 Tips on Applying for a Job](https://parenting.allwomenstalk.com/7-tips-on-applying-for-a-job/)
+- [10 Tips on Finding a Job](https://allwomenstalk.com/10-tips-on-finding-a-job/)
 
 ## Site Information
 

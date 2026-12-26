@@ -1,12 +1,12 @@
 ---
-title: "6 Financial Planning Tips for Families ..."
-description: "Be Honest; Have Similar Financial Goals; Consult Each Other before Spending Big; Budget; Life Insurance"
+title: "6 Financial Planning Tips for Families"
+description: "Discussing money as a couple is one of the hardest things you can ever do."
 url: "https://money.allwomenstalk.com/financial-planning-tips-for-families/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-09-17"
 ---
 
-# 6 Financial Planning Tips for Families ...
+# 6 Financial Planning Tips for Families
 
 Discussing [money](https://money.allwomenstalk.com/are-you-smart-with-money-heres-how-to-tell/) as a couple is one of the hardest things you can ever do. You're not sure how your spouse will react if you tell them the truth about how much you earn. You don't know if they'll be too demanding. You don't know if they'll lie to you about their earnings. There's a lot of uncertainties.
 
@@ -50,18 +50,18 @@ Life doesn’t always go as planned. You may overspend because you found a deal 
 
 ## Related Posts
 
-- [WWYD: Stinginess Ends in Foolishness ...](https://allwomenstalk.com/wwyd-stinginess-ends-in-foolishness/)
 - [best investing options for beginners](https://allwomenstalk.com/best-investing-options-for-beginners/)
+- [WWYD: Stinginess Ends in Foolishness](https://allwomenstalk.com/wwyd-stinginess-ends-in-foolishness/)
+- [Empty Your Bank Account with Just Your Thumbs!](https://allwomenstalk.com/empty-your-bank-account-with-just-your-thumbs/)
+- [Motivation in Your Business: the Key to a Richer Household](https://allwomenstalk.com/motivation-in-your-business-the-key-to-a-richer-household/)
+- [4 Tips to Not Get Burned in Divorce and Credit](https://allwomenstalk.com/divorce-and-credit/)
 - [Financial Advice for Single Parents](https://allwomenstalk.com/financial-advice-for-single-parents-2/)
 - [simmons first visa platinum](https://allwomenstalk.com/top-7-low-interest-credit-cards/)
-- [8 Places Not to Use Your Debit Card in ...](https://allwomenstalk.com/8-places-not-to-use-your-debit-card/)
-- [4 Tips to Not Get Burned in Divorce and Credit ...](https://allwomenstalk.com/divorce-and-credit/)
-- [8 More Ways to Make More Money ...](https://allwomenstalk.com/8-more-ways-to-make-more-money/)
-- [Empty Your Bank Account with Just Your Thumbs!](https://allwomenstalk.com/empty-your-bank-account-with-just-your-thumbs/)
-- [Motivation in Your Business: the Key to a Richer H...](https://allwomenstalk.com/motivation-in-your-business-the-key-to-a-richer-household/)
-- [7 Ways to Choose a Bank ...](https://allwomenstalk.com/7-ways-to-choose-a-bank/)
-- [10 Tips for Smart Budget Planning ...](https://allwomenstalk.com/10-tips-for-smart-budget-planning/)
-- [10 Tips for a Happy Blended Family ...](https://allwomenstalk.com/10-tips-for-a-happy-blended-family/)
+- [8 More Ways to Make More Money](https://allwomenstalk.com/8-more-ways-to-make-more-money/)
+- [7 Ways to Choose a Bank](https://allwomenstalk.com/7-ways-to-choose-a-bank/)
+- [8 Places Not to Use Your Debit Card in](https://allwomenstalk.com/8-places-not-to-use-your-debit-card/)
+- [10 Tips for Smart Budget Planning](https://allwomenstalk.com/10-tips-for-smart-budget-planning/)
+- [10 Tips for a Happy Blended Family](https://allwomenstalk.com/10-tips-for-a-happy-blended-family/)
 
 ## Site Information
 

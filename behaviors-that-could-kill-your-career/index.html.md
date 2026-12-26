@@ -1,12 +1,12 @@
 ---
-title: "You Could Be Killing Your Career with These Bad Behaviors ..."
-description: "Being Complacent; Being a Problem Identifier; Over-Committing; Resisting Change; Worrying about Your Next Career Move"
+title: "You Could Be Killing Your Career with These Bad Behaviors"
+description: "Since most careers don’t follow a linear and smooth trajectory and there are a lot of things that can get in the way of your success, here are a few…"
 url: "https://money.allwomenstalk.com/behaviors-that-could-kill-your-career/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# You Could Be Killing Your Career with These Bad Behaviors ...
+# You Could Be Killing Your Career with These Bad Behaviors
 
 Since most careers don’t follow a linear and smooth trajectory and there are a lot of things that can get in the way of your success, here are a few behaviors that could kill your career that you should consider. Jack Welch, Executive Chairman of the Jack Welch Management Institute at Strayer University, thinks that you should take a good look in the mirror and figure out what you are doing wrong if you seem to be on a downward spiral at work. Are you guilty of exhibiting unproductive behaviors that can sabotage your career and your productivity in the long term? If your answer is yes, then make sure to change them so you’ll manage to reach all your professional goals and fulfill all your dreams. Here are 7 behaviors that could kill your career:
 
@@ -46,18 +46,18 @@ There are quite a few career-pitfalls that you should avoid because they can mea
 
 ## Related Posts
 
-- [Fix These Flaws if You Want to Be Successful at Wo...](https://money.allwomenstalk.com/flaws-you-should-fix-if-you-want-to-be-successful-at-work/)
-- [7 Tips to Help Launch Your Career ...](https://money.allwomenstalk.com/tips-to-help-launch-your-career/)
-- [7 Important Things You Need to do before a Job Int...](https://money.allwomenstalk.com/important-things-you-need-to-do-before-a-job-interview/)
-- [9 Fun Time Management Tips for Productive Work Sch...](https://lifestyle.allwomenstalk.com/fun-time-management-tips-for-productive-work-schedules/)
-- [7 Ways to Turn Unemployment into a Positive Situat...](https://money.allwomenstalk.com/ways-to-turn-unemployment-into-a-positive-situation/)
-- [7 Tips for Getting along with Your Boss ...](https://money.allwomenstalk.com/tips-for-getting-along-with-your-boss/)
-- [Don't Make a Mistake during Salary Negotiations .....](https://money.allwomenstalk.com/salary-negotiation-mistakes-you-should-avoid/)
-- [7 Tips for Choosing a New Career ...](https://money.allwomenstalk.com/tips-for-choosing-a-new-career/)
-- [7 Crucial Steps in Changing Your Career ...](https://money.allwomenstalk.com/crucial-steps-in-changing-your-career/)
-- [7 Factors and Prejudices That Might Affect Your Jo...](https://money.allwomenstalk.com/factors-and-prejudices-that-might-affect-your-job-prospects/)
-- [9 Things That Can Harm Your Career ...](https://allwomenstalk.com/9-things-that-can-harm-your-career/)
-- [8 Signs You're Pursuing the Wrong Career ...](https://allwomenstalk.com/8-signs-youre-pursuing-the-wrong-career/)
+- [7 Factors and Prejudices That Might Affect Your Job Prospects](https://money.allwomenstalk.com/factors-and-prejudices-that-might-affect-your-job-prospects/)
+- [7 Crucial Steps in Changing Your Career](https://money.allwomenstalk.com/crucial-steps-in-changing-your-career/)
+- [7 Ways to Turn Unemployment into a Positive Situation](https://money.allwomenstalk.com/ways-to-turn-unemployment-into-a-positive-situation/)
+- [7 Important Things You Need to do before a Job Interview](https://money.allwomenstalk.com/important-things-you-need-to-do-before-a-job-interview/)
+- [9 Fun Time Management Tips for Productive Work Schedules](https://lifestyle.allwomenstalk.com/fun-time-management-tips-for-productive-work-schedules/)
+- [7 Tips to Help Launch Your Career](https://money.allwomenstalk.com/tips-to-help-launch-your-career/)
+- [Fix These Flaws if You Want to Be Successful at Work](https://money.allwomenstalk.com/flaws-you-should-fix-if-you-want-to-be-successful-at-work/)
+- [7 Tips for Getting along with Your Boss](https://money.allwomenstalk.com/tips-for-getting-along-with-your-boss/)
+- [Don't Make a Mistake during Salary Negotiations](https://money.allwomenstalk.com/salary-negotiation-mistakes-you-should-avoid/)
+- [7 Tips for Choosing a New Career](https://money.allwomenstalk.com/tips-for-choosing-a-new-career/)
+- [9 Things That Can Harm Your Career](https://allwomenstalk.com/9-things-that-can-harm-your-career/)
+- [8 Signs You're Pursuing the Wrong Career](https://allwomenstalk.com/8-signs-youre-pursuing-the-wrong-career/)
 
 ## Site Information
 

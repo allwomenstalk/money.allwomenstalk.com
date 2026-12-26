@@ -1,12 +1,12 @@
 ---
-title: "7 Signs You May Be Developing a Shopping Addiction ..."
-description: "Lying about Purchases; Hiding the Extent of Your Shopping; Credit Card Balance; Neglecting Bills; Too Many Cards"
+title: "7 Signs You May Be Developing a Shopping Addiction"
+description: "Are you beginning to suspect that you're developing a shopping addiction?"
 url: "https://money.allwomenstalk.com/signs-you-may-be-developing-a-shopping-addiction/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Signs You May Be Developing a Shopping Addiction ...
+# 7 Signs You May Be Developing a Shopping Addiction
 
 Are you beginning to suspect that you're developing a shopping addiction? If your spending is too much for your income, and you're shopping even though your closets are full to bursting, you may have a problem. Shopping addiction can affect your relationship and threaten your financial security, so it's vital to deal with the problem. Here are some signs you may be developing a shopping addiction …
 
@@ -42,18 +42,18 @@ Shopping addiction is a very serious business, and could wreck your financial st
 
 ## Related Posts
 
-- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/signs-of-immune-disorders/)
 - [signs you're not ready for another baby](https://parenting.allwomenstalk.com/signs-youre-ready-for-another-baby/)
-- [7 Signs That Your Credit is Controlling You ...](https://money.allwomenstalk.com/signs-that-your-credit-is-controlling-you/)
-- [7 Signs That You Need to See a Dermatologist ...](https://skincare.allwomenstalk.com/signs-that-you-need-to-see-a-dermatologist/)
-- [7 Signs That You've Outgrown a Prepaid Credit Card...](https://money.allwomenstalk.com/signs-that-youve-outgrown-a-prepaid-credit-card/)
-- [17 Signs You're a Technology Addict ...](https://apps.allwomenstalk.com/signs-youre-a-technology-addict/)
+- [7 Signs That Your Credit is Controlling You](https://money.allwomenstalk.com/signs-that-your-credit-is-controlling-you/)
+- [7 Signs That You've Outgrown a Prepaid Credit Card](https://money.allwomenstalk.com/signs-that-youve-outgrown-a-prepaid-credit-card/)
+- [7 Signs It's Time to Scale Back Your Schedule](https://inspiration.allwomenstalk.com/signs-its-time-to-scale-back-your-schedule/)
 - [signs you drink too much water](https://health.allwomenstalk.com/signs-youre-drinking-too-much-water/)
-- [7 Signs It's Time to Scale Back Your Schedule ...](https://inspiration.allwomenstalk.com/signs-its-time-to-scale-back-your-schedule/)
-- [7 Signs You Have a Sugar Addiction ...](https://health.allwomenstalk.com/signs-you-have-a-sugar-addiction/)
-- [20 Signs You're Succeeding in Life Even if You Don...](https://lifestyle.allwomenstalk.com/signs-youre-succeeding-in-life-even-if-you-dont-feel-you-are/)
-- [The Late Show with David Letterman's Top Ten Signs...](https://allwomenstalk.com/the-late-show-with-david-lettermans-top-ten-signs-youre-a-shopaholic/)
-- [8 Ways to Tell You're a Shopaholic ...](https://allwomenstalk.com/8-ways-to-tell-youre-a-shopaholic/)
+- [7 Signs You Have a Sugar Addiction](https://health.allwomenstalk.com/signs-you-have-a-sugar-addiction/)
+- [20 Signs You're Succeeding in Life Even if You Don't Feel You Are](https://lifestyle.allwomenstalk.com/signs-youre-succeeding-in-life-even-if-you-dont-feel-you-are/)
+- [7 Signs That You Need to See a Dermatologist](https://skincare.allwomenstalk.com/signs-that-you-need-to-see-a-dermatologist/)
+- [17 Signs You're a Technology Addict](https://apps.allwomenstalk.com/signs-youre-a-technology-addict/)
+- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/signs-of-immune-disorders/)
+- [The Late Show with David Letterman's Top Ten Signs You're a Shopaholic](https://allwomenstalk.com/the-late-show-with-david-lettermans-top-ten-signs-youre-a-shopaholic/)
+- [8 Ways to Tell You're a Shopaholic](https://allwomenstalk.com/8-ways-to-tell-youre-a-shopaholic/)
 
 ## Site Information
 

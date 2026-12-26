@@ -1,12 +1,12 @@
 ---
-title: "5 Ways Gender Inequality and Bias Exist in Your Workplace ..."
-description: "Promotion and Advancement; Pay; Benefits and Privileges; Voice; Hiring Process"
+title: "5 Ways Gender Inequality and Bias Exist in Your Workplace"
+description: "When people say ‘oh things are a hundred times better for women now that they were fifty years ago’, on the whole, they are correct."
 url: "https://money.allwomenstalk.com/ways-gender-inequality-and-bias-exist-in-your-workplace/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# 5 Ways Gender Inequality and Bias Exist in Your Workplace ...
+# 5 Ways Gender Inequality and Bias Exist in Your Workplace
 
 When people say ‘oh things are a hundred times better for women now that they were fifty years ago’, on the whole, they are correct. The fight for equality is one that is slowly being won in most countries around the world but don’t be mistaken by that, there is still a long way to go! You only have to look at some of the discrimination that is still going on in the modern day workplace to know that our mission has yet to be accomplished. Here are five **ways that gender inequality and bias exist in your workplace**.
 
@@ -32,18 +32,18 @@ There are millions of sexist assumptions that employers tend to make when hiring
 
 ## Related Posts
 
-- [How to Write Your First Resume ...](https://money.allwomenstalk.com/how-to-write-your-first-resume/)
-- [Guide to Getting the Best Cover Letter Ever ...](https://money.allwomenstalk.com/guide-to-get-the-best-cover-letter-ever/)
-- [How Travel Boosts Your Resume ...](https://travel.allwomenstalk.com/using-travel-to-boost-your-resume/)
-- [How to Answer the 'What is Your Weakness' Question...](https://money.allwomenstalk.com/how-to-answer-the-what-is-your-weakness-question-in-an-interview/)
-- [How to Highlight Your Soft Skills in a Job Applica...](https://money.allwomenstalk.com/how-to-highlight-your-soft-skills-in-a-job-application/)
-- [so you got stumped in a job interview. here s how ...](https://money.allwomenstalk.com/what-you-should-do-if-youre-stumped-during-an-interview/)
 - [resume transferable skills](https://money.allwomenstalk.com/transferable-skills-that-enhance-your-resume/)
-- [How to Get on the Career Ladder without Experience...](https://money.allwomenstalk.com/how-to-get-on-the-career-ladder-without-experience/)
+- [so you got stumped in a job interview. here s how to handle it.](https://money.allwomenstalk.com/what-you-should-do-if-youre-stumped-during-an-interview/)
+- [How to Answer the 'What is Your Weakness' Question in an Interview](https://money.allwomenstalk.com/how-to-answer-the-what-is-your-weakness-question-in-an-interview/)
+- [How to Get on the Career Ladder without Experience](https://money.allwomenstalk.com/how-to-get-on-the-career-ladder-without-experience/)
+- [Things No One Tells You about Your First Job](https://money.allwomenstalk.com/things-no-one-tells-you-about-your-first-job/)
+- [How to Highlight Your Soft Skills in a Job Application](https://money.allwomenstalk.com/how-to-highlight-your-soft-skills-in-a-job-application/)
+- [Guide to Getting the Best Cover Letter Ever](https://money.allwomenstalk.com/guide-to-get-the-best-cover-letter-ever/)
+- [How to Write Your First Resume](https://money.allwomenstalk.com/how-to-write-your-first-resume/)
+- [How Travel Boosts Your Resume](https://travel.allwomenstalk.com/using-travel-to-boost-your-resume/)
 - [living and working in australia](https://travel.allwomenstalk.com/living-and-working-in-australia-things-to-know/)
-- [Things No One Tells You about Your First Job ...](https://money.allwomenstalk.com/things-no-one-tells-you-about-your-first-job/)
-- [7 Reasons Why People Get Fired from Their Job ...](https://allwomenstalk.com/7-reasons-why-people-get-fired-from-their-job/)
-- [7 Things You Are Doing That Could Get You Fired .....](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
+- [7 Reasons Why People Get Fired from Their Job](https://allwomenstalk.com/7-reasons-why-people-get-fired-from-their-job/)
+- [7 Things You Are Doing That Could Get You Fired](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
 
 ## Site Information
 

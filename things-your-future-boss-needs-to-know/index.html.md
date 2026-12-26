@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Future Boss Needs to Know ..."
-description: "Career Plans; Your Work Habits; Salary Expectations; Planned Vacations; Pregnancy"
+title: "7 Things Your Future Boss Needs to Know"
+description: "Anytime you apply for a new job, try to shake off your nervous jitters for a moment and consider some things your future boss needs to know."
 url: "https://money.allwomenstalk.com/things-your-future-boss-needs-to-know/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Your Future Boss Needs to Know ...
+# 7 Things Your Future Boss Needs to Know
 
 Anytime you apply for a new job, try to shake off your nervous jitters for a moment and consider some things your future boss needs to know. These things won't only help you nail the interview, but also keep the job! You might be aware of a few of these things your boss needs to know since many are common sense, but others might not be so obvious. Be sure you’re aware of these things your future boss needs to know next time you go in to land a new job, and hopefully you’ll ensure a longer (and happier) stay!
 
@@ -42,18 +42,18 @@ Many of the things your future boss needs to know are things you’ll likely get
 
 ## Related Posts
 
-- [7 Things to Consider when Asking for a Raise ...](https://money.allwomenstalk.com/things-to-consider-when-asking-for-a-raise/)
-- [9 Job Hunting Essentials You Can't Afford to Be wi...](https://money.allwomenstalk.com/job-hunting-essentials-you-cant-afford-to-be-without/)
-- [7 Helpful Ways to Start Your Career without Wastin...](https://money.allwomenstalk.com/helpful-ways-to-start-your-career-without-wasting-time/)
+- [7 Things to Consider when Asking for a Raise](https://money.allwomenstalk.com/things-to-consider-when-asking-for-a-raise/)
+- [7 Things to Budget for when You Get Your First Job](https://money.allwomenstalk.com/things-to-budget-for-when-you-get-your-first-job/)
+- [7 Places to Look for an Internship](https://lifestyle.allwomenstalk.com/places-to-look-for-an-internship/)
+- [7 Sure Ways to Get the Job You Want](https://money.allwomenstalk.com/sure-ways-to-get-the-job-you-want/)
+- [9 Job Hunting Essentials You Can't Afford to Be without](https://money.allwomenstalk.com/job-hunting-essentials-you-cant-afford-to-be-without/)
+- [7 Ways to Network More Effectively and Improve Your Prospects](https://money.allwomenstalk.com/ways-to-network-more-effectively-and-improve-your-prospects/)
+- [7 Ways to Reignite Your Passion at Work Today](https://lifestyle.allwomenstalk.com/ways-to-reignite-your-passion-at-work-today/)
+- [11 Tips for a Professional LinkedIn Profile](https://money.allwomenstalk.com/tips-for-a-professional-linkedin-profile/)
+- [7 Helpful Ways to Start Your Career without Wasting Time](https://money.allwomenstalk.com/helpful-ways-to-start-your-career-without-wasting-time/)
 - [breadwinners happy](https://money.allwomenstalk.com/surefire-ways-to-be-a-happy-breadwinner/)
-- [7 Ways to Network More Effectively and Improve You...](https://money.allwomenstalk.com/ways-to-network-more-effectively-and-improve-your-prospects/)
-- [11 Tips for a Professional LinkedIn Profile ...](https://money.allwomenstalk.com/tips-for-a-professional-linkedin-profile/)
-- [7 Things to Budget for when You Get Your First Job...](https://money.allwomenstalk.com/things-to-budget-for-when-you-get-your-first-job/)
-- [7 Places to Look for an Internship ...](https://lifestyle.allwomenstalk.com/places-to-look-for-an-internship/)
-- [7 Sure Ways to Get the Job You Want ...](https://money.allwomenstalk.com/sure-ways-to-get-the-job-you-want/)
-- [7 Ways to Reignite Your Passion at Work Today ...](https://lifestyle.allwomenstalk.com/ways-to-reignite-your-passion-at-work-today/)
-- [7 Things You Are Doing That Could Get You Fired .....](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
-- [5 Useful Things You Need to Know ...](https://allwomenstalk.com/5-useful-things-you-need-to-know/)
+- [7 Things You Are Doing That Could Get You Fired](https://allwomenstalk.com/7-things-you-are-doing-that-could-get-you-fired/)
+- [5 Useful Things You Need to Know](https://allwomenstalk.com/5-useful-things-you-need-to-know/)
 
 ## Site Information
 

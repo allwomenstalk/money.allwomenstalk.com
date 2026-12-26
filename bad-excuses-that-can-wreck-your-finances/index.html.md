@@ -1,12 +1,12 @@
 ---
-title: "The Worst Excuses You Can Make about Your Finances ..."
-description: "Everyone Spends Money; I’ll Never Get Ahead, Why Bother?; Debt is a Way of Life; I Have Plenty of Time to Worry about Finances; I Deserve a Treat"
+title: "The Worst Excuses You Can Make about Your Finances"
+description: "There are many excuses that can wreck your finances. And if you don't learn how to recognize these excuses, you might sabotage your financial future."
 url: "https://money.allwomenstalk.com/bad-excuses-that-can-wreck-your-finances/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# The Worst Excuses You Can Make about Your Finances ...
+# The Worst Excuses You Can Make about Your Finances
 
 There are many excuses that can wreck your finances. And if you don't learn how to recognize these excuses, you might sabotage your financial future. As a personal finance writer, I've heard many excuses from people over the years. Some excuses have been valid, but others are nothing more than a scapegoat – a lazy person's approach to personal finance. At the end of the day, everyone has to decide the best moves for his or her money. But if you're tired of being in the hole, here are seven bad excuses that can wreck your finances.
 
@@ -44,18 +44,18 @@ What are some common money excuses?
 
 ## Related Posts
 
-- [what they don't teach you about money](https://money.allwomenstalk.com/things-your-parents-didnt-teach-you-about-money/)
-- [cope or drop](https://money.allwomenstalk.com/ways-to-cope-with-a-drop-in-income/)
-- [financial buddy reviews](https://money.allwomenstalk.com/things-to-look-for-in-a-financial-buddy/)
-- [songs about being broke](https://money.allwomenstalk.com/reasons-why-being-broke-is-a-blessing-in-disguise/)
-- [used car buying mistakes](https://lifestyle.allwomenstalk.com/car-buying-mistakes-and-how-to-avoid-them/)
-- [best credit card for lifestyle](https://money.allwomenstalk.com/best-credit-cards-for-different-lifestyles/)
 - [homebudget with sync](https://apps.allwomenstalk.com/fantastic-apps-for-personal-finance-and-budgeting/)
-- [good excuses to borrow money](https://money.allwomenstalk.com/lame-excuses-for-not-saving-money/)
+- [what they don't teach you about money](https://money.allwomenstalk.com/things-your-parents-didnt-teach-you-about-money/)
 - [how to separate business and personal finances](https://money.allwomenstalk.com/ways-to-run-your-personal-finances-like-a-business/)
+- [best credit card for lifestyle](https://money.allwomenstalk.com/best-credit-cards-for-different-lifestyles/)
+- [financial buddy reviews](https://money.allwomenstalk.com/things-to-look-for-in-a-financial-buddy/)
+- [used car buying mistakes](https://lifestyle.allwomenstalk.com/car-buying-mistakes-and-how-to-avoid-them/)
+- [good excuses to borrow money](https://money.allwomenstalk.com/lame-excuses-for-not-saving-money/)
+- [songs about being broke](https://money.allwomenstalk.com/reasons-why-being-broke-is-a-blessing-in-disguise/)
+- [cope or drop](https://money.allwomenstalk.com/ways-to-cope-with-a-drop-in-income/)
 - [house money pit](https://money.allwomenstalk.com/ways-to-cope-with-a-money-pit/)
-- [6 Reasons Why Your Money Just Disappears ...](https://allwomenstalk.com/6-reasons-why-your-money-just-disappears/)
-- [10 Reasons Why I Don't Have Money ...](https://money.allwomenstalk.com/reasons-why-i-dont-have-money/)
+- [6 Reasons Why Your Money Just Disappears](https://allwomenstalk.com/6-reasons-why-your-money-just-disappears/)
+- [10 Reasons Why I Don't Have Money](https://money.allwomenstalk.com/reasons-why-i-dont-have-money/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Small Things to Give up in Order to Beat the Crisis ..."
-description: "Junk Food; Gasoline; Credit Cards; In-Season Vacations; Sleeping in Front of the TV"
+title: "8 Small Things to Give up in Order to Beat the Crisis"
+description: "Trying to Beat the Crisis without significantly changing your habits and lifestyle can be really difficult."
 url: "https://money.allwomenstalk.com/small-things-to-give-up-in-order-to-beat-the-crisis/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 8 Small Things to Give up in Order to Beat the Crisis ...
+# 8 Small Things to Give up in Order to Beat the Crisis
 
 Trying to Beat the Crisis without significantly changing your habits and lifestyle can be really difficult. Luckily, there are dozens of small things you can do to save, things that can actually improve your life while helping you beat the crisis! Isn’t that a win-win situation? Well, you will have to give up some things and you might miss them for a while but give it a month or two and you’ll realize trying to beat the crisis does have its benefits! Don’t believe me? Well, here’s what you should give up in order to have more cash at the end of each month and you’ll see that these habits are soooo worth ditching:
 
@@ -48,18 +48,18 @@ Top Photo Credit: [Images_of_Money](https://www.flickr.com/photos/59937401@N07/5
 
 ## Related Posts
 
-- [8 Things I've Learned from Grey's Anatomy ...](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
-- [10 Times You Don't Need to Apologize ...](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
-- [8 Things I've Learned from Gossip Girl ...](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
-- [7 Things I've Learned from the Jersey Shore ...](https://movies.allwomenstalk.com/things-ive-learned-from-the-jersey-shore/)
-- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [8 Things I've Learned from Grey's Anatomy](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
+- [8 Things I've Learned from Gossip Girl](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
+- [7 Things I've Learned from the Jersey Shore](https://movies.allwomenstalk.com/things-ive-learned-from-the-jersey-shore/)
 - [makeup questions and answers](https://makeup.allwomenstalk.com/7-questions-about-foundations/)
-- [lessons that should be taught in school](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
 - [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
 - [apostrophe after z for possessive](https://lifestyle.allwomenstalk.com/dos-and-donts-of-life/)
-- [9 Tips for Surviving the Economic Crisis ...](https://money.allwomenstalk.com/tips-for-surviving-the-economic-crisis/)
-- [8 Tips for Taking Control of Your Life ...](https://lifestyle.allwomenstalk.com/tips-for-taking-control-of-your-life/)
+- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
+- [lessons that should be taught in school](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
+- [10 Times You Don't Need to Apologize](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
+- [9 Tips for Surviving the Economic Crisis](https://money.allwomenstalk.com/tips-for-surviving-the-economic-crisis/)
+- [8 Tips for Taking Control of Your Life](https://lifestyle.allwomenstalk.com/tips-for-taking-control-of-your-life/)
 
 ## Site Information
 

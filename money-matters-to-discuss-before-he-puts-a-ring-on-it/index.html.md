@@ -1,12 +1,12 @@
 ---
-title: "7 Money Matters to Discuss before He Puts a Ring on It ..."
-description: "Income; Credit Card Debt; Student Loan Debt; Savings Accounts; Who Will Work?"
+title: "7 Money Matters to Discuss before He Puts a Ring on It"
+description: "If you find the person you know you want to spend the rest of your life with, you might be excited to take a walk down the aisle."
 url: "https://money.allwomenstalk.com/money-matters-to-discuss-before-he-puts-a-ring-on-it/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Money Matters to Discuss before He Puts a Ring on It ...
+# 7 Money Matters to Discuss before He Puts a Ring on It
 
 If you find the person you know you want to spend the rest of your life with, you might be excited to take a walk down the aisle. But this isn't a decision to take lightly, and there are several things to discuss with your future spouse. Therefore, here are seven money manners to discuss before he puts a ring on it.
 
@@ -42,18 +42,18 @@ Money is one of the top things couples fight about, and fighting about money is 
 
 ## Related Posts
 
-- [explain how your wants can sabotage your budget.](https://money.allwomenstalk.com/ways-youre-sabotaging-your-budget-without-realizing-it/)
-- [Setting Your First Ever Budget: How to do It in 7 ...](https://money.allwomenstalk.com/setting-your-first-ever-budget-how-to-do-it-in-easy-steps/)
-- [7 Things to Always Look at for People Who Want The...](https://money.allwomenstalk.com/if-you-shop-with-credit-cards-these-you-need-to-watch-out-for/)
-- [Credit Card Mistakes That Will (Literally) Cost Yo...](https://money.allwomenstalk.com/credit-card-mistakes-that-will-literally-cost-you/)
-- [7 Major Money Mistakes Many People Are Making 🤐 ....](https://money.allwomenstalk.com/money-mistakes-young-people-dont-realize-theyre-making/)
-- [What to do when Financial Aid Doesn't Come through...](https://money.allwomenstalk.com/what-to-do-when-financial-aid-doesnt-come-through/)
-- [To Share or Not to Share Income and Bills ...](https://money.allwomenstalk.com/to-share-or-not-to-share-income-and-bills/)
-- [You Won't Believe How These Millionaires Earned Th...](https://celebs.allwomenstalk.com/you-wont-believe-how-these-millionaires-earned-their-money/)
-- [7 Signs You'll End up with a Big Bank Account when...](https://money.allwomenstalk.com/signs-youll-end-up-with-a-big-bank-account-when-grown-up/)
+- [You Won't Believe How These Millionaires Earned Their Money](https://celebs.allwomenstalk.com/you-wont-believe-how-these-millionaires-earned-their-money/)
+- [7 Signs You'll End up with a Big Bank Account when Grown-up](https://money.allwomenstalk.com/signs-youll-end-up-with-a-big-bank-account-when-grown-up/)
 - [2007 c$1m coin](https://money.allwomenstalk.com/these-old-coins-are-worth-more-than-what-kim-k-makes-a-year/)
-- [7 Tips I Would Give to Someone Just Getting Marrie...](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
-- [7 Things to do with Your Fiancé ...](https://allwomenstalk.com/7-things-to-do-with-your-fiance/)
+- [What to do when Financial Aid Doesn't Come through](https://money.allwomenstalk.com/what-to-do-when-financial-aid-doesnt-come-through/)
+- [Setting Your First Ever Budget: How to do It in 7 Easy Steps](https://money.allwomenstalk.com/setting-your-first-ever-budget-how-to-do-it-in-easy-steps/)
+- [To Share or Not to Share Income and Bills](https://money.allwomenstalk.com/to-share-or-not-to-share-income-and-bills/)
+- [explain how your wants can sabotage your budget.](https://money.allwomenstalk.com/ways-youre-sabotaging-your-budget-without-realizing-it/)
+- [7 Major Money Mistakes Many People Are Making 🤐](https://money.allwomenstalk.com/money-mistakes-young-people-dont-realize-theyre-making/)
+- [7 Things to Always Look at for People Who Want Their Credit Cards to Be Safe](https://money.allwomenstalk.com/if-you-shop-with-credit-cards-these-you-need-to-watch-out-for/)
+- [Credit Card Mistakes That Will (Literally) Cost You](https://money.allwomenstalk.com/credit-card-mistakes-that-will-literally-cost-you/)
+- [7 Tips I Would Give to Someone Just Getting Married](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
+- [7 Things to do with Your Fiancé](https://allwomenstalk.com/7-things-to-do-with-your-fiance/)
 
 ## Site Information
 

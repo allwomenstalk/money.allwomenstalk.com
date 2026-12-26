@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Could do with Extra Money ..."
-description: "Travel; Buy a Car; Family Vacation; Move out; Invest"
+title: "7 Things You Could do with Extra Money"
+description: "Imagine you saved an extra few hundred dollars every paycheck, what would you do with that extra money?"
 url: "https://money.allwomenstalk.com/things-you-could-do-with-extra-money/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things You Could do with Extra Money ...
+# 7 Things You Could do with Extra Money
 
 Imagine you saved an extra few hundred dollars every paycheck, what would you do with that extra money? Even more specifically, imagine you saved an extra $500 a month! That money would go a long way at the end of the year. To put things in perspective for you and to encourage you to save, here’s a few things you could do with extra money.
 
@@ -42,18 +42,18 @@ Saving money is a difficult process but the outcome is always worth it! Stretch 
 
 ## Related Posts
 
-- [what countries accept us dollars](https://travel.allwomenstalk.com/foreign-countries-where-you-can-use-us-dollars/)
-- [7 Everyday Expenses That Might Destroy Your Budget...](https://money.allwomenstalk.com/everyday-expenses-that-might-destroy-your-budget/)
-- [7 Questions to Ask when Buying Life Insurance ...](https://money.allwomenstalk.com/questions-to-ask-when-buying-life-insurance/)
-- [7 Realistic Options when Your Debt is Higher than ...](https://money.allwomenstalk.com/realistic-options-when-your-debt-is-higher-than-your-salary/)
-- [7 Options if You Believe Your Friends Are Using Yo...](https://money.allwomenstalk.com/options-if-you-believe-your-friends-are-using-you-for-money/)
+- [7 Realistic Options when Your Debt is Higher than Your Salary](https://money.allwomenstalk.com/realistic-options-when-your-debt-is-higher-than-your-salary/)
+- [7 Options if You Believe Your Friends Are Using You for Money](https://money.allwomenstalk.com/options-if-you-believe-your-friends-are-using-you-for-money/)
 - [how to come back from financial ruin](https://money.allwomenstalk.com/ways-to-come-back-after-a-financial-setback/)
-- [7 Reasons Why You'll Never Reach Your Savings Goal...](https://money.allwomenstalk.com/reasons-why-youll-never-reach-your-savings-goals/)
-- [7 Helpful Tricks to Stop an Overspending Spouse .....](https://money.allwomenstalk.com/helpful-tricks-to-stop-an-overspending-spouse/)
+- [7 Reasons Why You'll Never Reach Your Savings Goals](https://money.allwomenstalk.com/reasons-why-youll-never-reach-your-savings-goals/)
+- [7 Questions to Ask when Buying Life Insurance](https://money.allwomenstalk.com/questions-to-ask-when-buying-life-insurance/)
+- [what countries accept us dollars](https://travel.allwomenstalk.com/foreign-countries-where-you-can-use-us-dollars/)
+- [7 Financial Lessons We Can Learn from Broke People](https://money.allwomenstalk.com/financial-lessons-we-can-learn-from-broke-people/)
 - [balance transfer faq](https://money.allwomenstalk.com/things-you-need-to-know-about-balance-transfer-credit-cards/)
-- [7 Financial Lessons We Can Learn from Broke People...](https://money.allwomenstalk.com/financial-lessons-we-can-learn-from-broke-people/)
-- [7 Ways to Earn Extra Money for a Big Goal ...](https://lifestyle.allwomenstalk.com/ways-to-earn-extra-money-for-a-big-goal/)
-- [9 Super Sources of Extra Cash ...](https://lifestyle.allwomenstalk.com/super-sources-of-extra-cash/)
+- [7 Everyday Expenses That Might Destroy Your Budget](https://money.allwomenstalk.com/everyday-expenses-that-might-destroy-your-budget/)
+- [7 Helpful Tricks to Stop an Overspending Spouse](https://money.allwomenstalk.com/helpful-tricks-to-stop-an-overspending-spouse/)
+- [7 Ways to Earn Extra Money for a Big Goal](https://lifestyle.allwomenstalk.com/ways-to-earn-extra-money-for-a-big-goal/)
+- [9 Super Sources of Extra Cash](https://lifestyle.allwomenstalk.com/super-sources-of-extra-cash/)
 
 ## Site Information
 

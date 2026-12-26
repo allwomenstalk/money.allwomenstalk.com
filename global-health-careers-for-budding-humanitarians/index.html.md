@@ -1,12 +1,12 @@
 ---
-title: "7 Global Health Careers for Budding Humanitarians ..."
-description: "Epidemiologist; Obstetrician and Gynecologist (OBGYN); Logistician; Public Health Specialist; Program Directors"
+title: "7 Global Health Careers for Budding Humanitarians"
+description: "Growing up, global health careers weren't at the top of my aspirations list. In fact, despite being scared of flying, I wanted to become a pilot."
 url: "https://money.allwomenstalk.com/global-health-careers-for-budding-humanitarians/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# 7 Global Health Careers for Budding Humanitarians ...
+# 7 Global Health Careers for Budding Humanitarians
 
 Growing up, global health careers weren't at the top of my aspirations list. In fact, despite being scared of flying, I wanted to become a pilot. Now that I have seen the light that is logic, I have explored other options available to me. When my kids are older, global health careers are at the top of my list. Despite volunteering abroad being relatively easy, getting into global health is not. If you are feeling a pull towards the humanitarian world, here are some ideas to get you started.
 
@@ -42,18 +42,18 @@ Getting into global health isn't easy. You need a lot of experience, which often
 
 ## Related Posts
 
-- [7 Free Templates for Killer Resumes ...](https://money.allwomenstalk.com/free-templates-for-killer-resumes/)
-- [7 Things You Need in Your Office to Be Most Produc...](https://lifestyle.allwomenstalk.com/things-you-need-in-your-office-to-be-most-productive-and-happy/)
-- [7 Things You've Probably Done at Work but Are Asha...](https://money.allwomenstalk.com/things-youve-probably-done-at-work-but-are-ashamed-to-admit-it/)
-- [7 Ways to Survive the First Week in a New Job ...](https://money.allwomenstalk.com/ways-to-survive-the-first-week-in-a-new-job/)
-- [7 Jobs You Should Consider after Graduation ...](https://funny.allwomenstalk.com/jobs-you-should-consider-after-graduation/)
-- [7 Things You Need to Know before Becoming a Freela...](https://money.allwomenstalk.com/things-you-need-to-know-before-becoming-a-freelance-writer/)
-- [7 Practical Ways to Motivate Employees ...](https://money.allwomenstalk.com/practical-ways-to-motivate-employees/)
-- [7 Fast Growing Career Paths You Should Consider .....](https://money.allwomenstalk.com/fast-growing-career-paths-you-should-consider/)
-- [7 Ways to Stay Motivated While Starting a Business...](https://inspiration.allwomenstalk.com/ways-to-stay-motivated-while-starting-a-business/)
-- [7 Tips on How to Be More Professional in the Offic...](https://lifestyle.allwomenstalk.com/tips-on-how-to-be-more-professional-in-the-office/)
-- [7 Diseases to Be Aware of Â€¦ ...](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
-- [7 Great Animal Charities ...](https://allwomenstalk.com/7-great-animal-charities/)
+- [7 Things You Need in Your Office to Be Most Productive and Happy](https://lifestyle.allwomenstalk.com/things-you-need-in-your-office-to-be-most-productive-and-happy/)
+- [7 Tips on How to Be More Professional in the Office](https://lifestyle.allwomenstalk.com/tips-on-how-to-be-more-professional-in-the-office/)
+- [7 Ways to Stay Motivated While Starting a Business](https://inspiration.allwomenstalk.com/ways-to-stay-motivated-while-starting-a-business/)
+- [7 Free Templates for Killer Resumes](https://money.allwomenstalk.com/free-templates-for-killer-resumes/)
+- [7 Jobs You Should Consider after Graduation](https://funny.allwomenstalk.com/jobs-you-should-consider-after-graduation/)
+- [7 Ways to Survive the First Week in a New Job](https://money.allwomenstalk.com/ways-to-survive-the-first-week-in-a-new-job/)
+- [7 Things You've Probably Done at Work but Are Ashamed to Admit It](https://money.allwomenstalk.com/things-youve-probably-done-at-work-but-are-ashamed-to-admit-it/)
+- [7 Things You Need to Know before Becoming a Freelance Writer](https://money.allwomenstalk.com/things-you-need-to-know-before-becoming-a-freelance-writer/)
+- [7 Practical Ways to Motivate Employees](https://money.allwomenstalk.com/practical-ways-to-motivate-employees/)
+- [7 Fast Growing Career Paths You Should Consider](https://money.allwomenstalk.com/fast-growing-career-paths-you-should-consider/)
+- [7 Diseases to Be Aware of Â€¦](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
+- [7 Great Animal Charities](https://allwomenstalk.com/7-great-animal-charities/)
 
 ## Site Information
 

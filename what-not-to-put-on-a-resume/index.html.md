@@ -1,12 +1,12 @@
 ---
-title: "What NOT to Put on a Resume ..."
-description: "Your resume is there to sell your skills and ability to do a job. The reaction you want from a potential employer is certainly not one of laughter but that’s…"
+title: "What NOT to Put on a Resume"
+description: "Your resume is there to sell your skills and ability to do a job."
 url: "https://money.allwomenstalk.com/what-not-to-put-on-a-resume/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2026-06-25"
 ---
 
-# What NOT to Put on a Resume ...
+# What NOT to Put on a Resume
 
 Your resume is there to sell your skills and ability to do a job. The reaction you want from a potential employer is certainly not one of laughter but that’s exactly what some people cause when their resume contains a blooper they will never live down.
 
@@ -32,18 +32,18 @@ But surely nothing adds up about the candidate who claimed to have “28 dog yea
 
 ## Related Posts
 
-- [what gifts should you never give](https://lifestyle.allwomenstalk.com/presents-you-should-never-give/)
-- [50 Words That Can Ruin Your Resume ...](https://money.allwomenstalk.com/words-that-can-ruin-your-resume/)
-- [10 Things He Really Doesn't Want to Hear from You ...](https://love.allwomenstalk.com/things-he-really-doesnt-want-to-hear-from-you/)
-- [Things You Should Never Put on Your Resume ...](https://money.allwomenstalk.com/things-you-should-never-put-on-your-resume/)
-- [10 Things to Give up for Lent ...](https://inspiration.allwomenstalk.com/things-to-give-up-for-lent/)
-- [Don't Let Your Holiday Season Turn into a Class Re...](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
-- [Body Language to Avoid to Create a Good Impression...](https://love.allwomenstalk.com/body-language-to-avoid-to-create-a-good-impression-on-a-first-date/)
-- [things that take no talent](https://inspiration.allwomenstalk.com/things-in-that-require-no-talent/)
-- [12 Things You Should Never Say to Your Partner ...](https://love.allwomenstalk.com/things-you-should-never-say-to-your-partner/)
 - [things to put on face](https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face-2/)
-- [7 Reasons NOT to Get a Pet ...](https://allwomenstalk.com/7-reasons-not-to-get-a-pet/)
-- [7 Things Not to Say at Our Next Job Interview ...](https://allwomenstalk.com/7-things-not-to-say-at-our-next-job-interview/)
+- [12 Things You Should Never Say to Your Partner](https://love.allwomenstalk.com/things-you-should-never-say-to-your-partner/)
+- [Things You Should Never Put on Your Resume](https://money.allwomenstalk.com/things-you-should-never-put-on-your-resume/)
+- [50 Words That Can Ruin Your Resume](https://money.allwomenstalk.com/words-that-can-ruin-your-resume/)
+- [what gifts should you never give](https://lifestyle.allwomenstalk.com/presents-you-should-never-give/)
+- [Don't Let Your Holiday Season Turn into a Class Reunion](https://inspiration.allwomenstalk.com/dont-let-your-holiday-season-turn-into-a-class-reunion/)
+- [10 Things He Really Doesn't Want to Hear from You](https://love.allwomenstalk.com/things-he-really-doesnt-want-to-hear-from-you/)
+- [things that take no talent](https://inspiration.allwomenstalk.com/things-in-that-require-no-talent/)
+- [Body Language to Avoid to Create a Good Impression on a First Date](https://love.allwomenstalk.com/body-language-to-avoid-to-create-a-good-impression-on-a-first-date/)
+- [10 Things to Give up for Lent](https://inspiration.allwomenstalk.com/things-to-give-up-for-lent/)
+- [7 Reasons NOT to Get a Pet](https://allwomenstalk.com/7-reasons-not-to-get-a-pet/)
+- [7 Things Not to Say at Our Next Job Interview](https://allwomenstalk.com/7-things-not-to-say-at-our-next-job-interview/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Things That Matter More than Money ..."
-description: "Family; Friends; Health; Children; Freedom"
+title: "9 Things That Matter More than Money"
+description: "The things that matter more than money cannot be measured by status."
 url: "https://money.allwomenstalk.com/things-that-matter-more-than-money/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2014-02-27"
 ---
 
-# 9 Things That Matter More than Money ...
+# 9 Things That Matter More than Money
 
 The things that matter more than money cannot be measured by status. Wealth and fame are two things that many people desire, but “get rich quick” schemes are few and far between. If you find yourself wishing to have more money, then instead of feeling depressed about the status of your wallet you can refer to this list to see how blessed you actually are. If you can even call one thing on this list “yours”, then you are richer than you thought! Read on to learn the things that matter more than money!
 
@@ -51,17 +51,17 @@ Having an extra dollar or two in your pocket never hurt anyone’s feelings, but
 ## Related Posts
 
 - [navigating your 20s](https://lifestyle.allwomenstalk.com/things-to-know-about-your-20s/)
-- [what you think is what you say what you say is wha...](https://inspiration.allwomenstalk.com/tips-for-how-to-stop-saying-everything-you-think/)
-- [qualities to become a model](https://teen.allwomenstalk.com/characteristics-to-look-for-in-a-role-model/)
-- [the final stage of grief is typically remorse](https://lifestyle.allwomenstalk.com/typical-stages-of-grieving-for-you-to-know-about/)
-- [what kind of lesson can we learn from mother earth](https://inspiration.allwomenstalk.com/things-mother-nature-can-teach-us/)
-- [happy things to think about](https://inspiration.allwomenstalk.com/things-you-think-will-make-you-happy-but-wont/)
-- [how do you know if you have a true friend](https://teen.allwomenstalk.com/situations-that-reveal-who-your-true-friends-are/)
 - [kohlbergs stages of moral development](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-kohlbergs-stages-of-moral-development/)
+- [what you think is what you say what you say is what you do](https://inspiration.allwomenstalk.com/tips-for-how-to-stop-saying-everything-you-think/)
+- [what kind of lesson can we learn from mother earth](https://inspiration.allwomenstalk.com/things-mother-nature-can-teach-us/)
+- [qualities to become a model](https://teen.allwomenstalk.com/characteristics-to-look-for-in-a-role-model/)
+- [happy things to think about](https://inspiration.allwomenstalk.com/things-you-think-will-make-you-happy-but-wont/)
 - [things that you can't control](https://lifestyle.allwomenstalk.com/things-that-control-our-lives-on-a-daily-basis/)
+- [how do you know if you have a true friend](https://teen.allwomenstalk.com/situations-that-reveal-who-your-true-friends-are/)
+- [the final stage of grief is typically remorse](https://lifestyle.allwomenstalk.com/typical-stages-of-grieving-for-you-to-know-about/)
 - [what to do when embarrassed at school](https://teen.allwomenstalk.com/things-we-all-do-in-class-that-you-shouldnt-feel-embarrassed-about/)
-- [What Really Matters ...](https://allwomenstalk.com/what-really-matters/)
-- [9 Things We Cannot Live without ...](https://allwomenstalk.com/9-things-we-cannot-live-without/)
+- [What Really Matters](https://allwomenstalk.com/what-really-matters/)
+- [9 Things We Cannot Live without](https://allwomenstalk.com/9-things-we-cannot-live-without/)
 
 ## Site Information
 

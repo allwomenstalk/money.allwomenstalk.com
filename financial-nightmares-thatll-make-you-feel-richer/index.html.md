@@ -1,12 +1,12 @@
 ---
-title: "8 Financial Nightmares That'll Make You Feel Richer ..."
-description: "Roger Griffiths…; Michael Carroll…; Terrance Watanabe…; Robert Maxwell…; Michael Jackson…"
+title: "8 Financial Nightmares That'll Make You Feel Richer"
+description: "Are you a financial nightmare?"
 url: "https://money.allwomenstalk.com/financial-nightmares-thatll-make-you-feel-richer/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 8 Financial Nightmares That'll Make You Feel Richer ...
+# 8 Financial Nightmares That'll Make You Feel Richer
 
 Are you a financial nightmare? There’s recently been a huge call for education to focus more on finance, after banks and employers claimed that a large number of people cannot work out APR, or pick the best insurance deal. If you had to use an overdraft or a credit card, would you know which was better? If the answer is no, you’re not alone. Our education system seems to be drastically failing when it comes to everyday book-keeping…and this lot are proof of the dangers of bad spending and living a financial nightmare!
 
@@ -46,18 +46,18 @@ So next time you are having a financial nightmare, take a minute to put the situ
 
 ## Related Posts
 
-- [how to secure your bank account](https://money.allwomenstalk.com/ways-to-safeguard-your-bank-accounts/)
-- [best direct sales companies for stay at home moms](https://money.allwomenstalk.com/great-direct-sales-companies-to-help-mom-bring-in-extra-money/)
-- [starting a savings account](https://money.allwomenstalk.com/tips-for-starting-a-savings-account/)
-- [making money when retired](https://money.allwomenstalk.com/ways-for-retirees-to-make-money/)
-- [which of the following items may be a good conside...](https://money.allwomenstalk.com/thing-to-consider-when-choosing-a-bank/)
-- [financial planning for engaged couples](https://money.allwomenstalk.com/finance-tips-for-newly-engaged-couples/)
-- [8 common financial mistakes people make when start...](https://money.allwomenstalk.com/common-financial-mistakes/)
-- [how to avoid getting into debt](https://money.allwomenstalk.com/top-ways-to-avoid-getting-into-debt/)
-- [money problem with solution](https://money.allwomenstalk.com/problems-money-cannot-solve/)
 - [who looks at your credit report and why](https://money.allwomenstalk.com/things-your-credit-report-reveals-about-you/)
-- [8 Financial Products That Are a Waste of Money ...](https://money.allwomenstalk.com/financial-products-that-are-a-waste-of-money/)
-- [8 Unbelievably Useful and Trustworthy Financial Pr...](https://money.allwomenstalk.com/unbelievably-useful-and-trustworthy-financial-products-you-might-like-to-try/)
+- [how to avoid getting into debt](https://money.allwomenstalk.com/top-ways-to-avoid-getting-into-debt/)
+- [starting a savings account](https://money.allwomenstalk.com/tips-for-starting-a-savings-account/)
+- [how to secure your bank account](https://money.allwomenstalk.com/ways-to-safeguard-your-bank-accounts/)
+- [financial planning for engaged couples](https://money.allwomenstalk.com/finance-tips-for-newly-engaged-couples/)
+- [making money when retired](https://money.allwomenstalk.com/ways-for-retirees-to-make-money/)
+- [8 common financial mistakes people make when starting a company](https://money.allwomenstalk.com/common-financial-mistakes/)
+- [best direct sales companies for stay at home moms](https://money.allwomenstalk.com/great-direct-sales-companies-to-help-mom-bring-in-extra-money/)
+- [which of the following items may be a good consideration in selecting a bank? i. the bank sends a representative to the local mall to promote new applications. ii. number of atms or bank branches near where you live, shop, work, or travel. iii. knowledge of personal usage habits and needs. a. i and ii b. ii and iii c. i and iii d. i, ii and iii](https://money.allwomenstalk.com/thing-to-consider-when-choosing-a-bank/)
+- [money problem with solution](https://money.allwomenstalk.com/problems-money-cannot-solve/)
+- [8 Financial Products That Are a Waste of Money](https://money.allwomenstalk.com/financial-products-that-are-a-waste-of-money/)
+- [8 Unbelievably Useful and Trustworthy Financial Products You Might like to Try](https://money.allwomenstalk.com/unbelievably-useful-and-trustworthy-financial-products-you-might-like-to-try/)
 
 ## Site Information
 

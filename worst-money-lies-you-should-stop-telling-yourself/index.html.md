@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Money Lies You Should Stop Telling Yourself ..."
-description: "I’m Too Young to Think about Retirement; I Don’t Need Life Insurance; Debt is the American Way; I Don’t Make Enough to save; Tax Money is Free Money"
+title: "7 Worst Money Lies You Should Stop Telling Yourself"
+description: "Money lies are prevalent in our society - it’s kind of how people trick themselves into believing that they’re doing okay financially."
 url: "https://money.allwomenstalk.com/worst-money-lies-you-should-stop-telling-yourself/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Worst Money Lies You Should Stop Telling Yourself ...
+# 7 Worst Money Lies You Should Stop Telling Yourself
 
 Money lies are prevalent in our society - it’s kind of how people trick themselves into believing that they’re doing okay financially. Some people are fully aware of the lies that they tell themselves, but refuse to make changes, as living in the dark helps them sleep at night. Even if you don’t like to discuss or think about your personal finances, good money management skills can take you farther in life. For this matter, here are seven money lies to stop telling yourself.
 
@@ -42,18 +42,18 @@ Rather than tell yourself money lies and accept a less than ideal financial situ
 
 ## Related Posts
 
+- [7 Good Reasons to Always Pay Bills Online](https://money.allwomenstalk.com/good-reasons-to-always-pay-bills-online/)
+- [7 Crucial Reasons to Fire Your Bank as Soon as Possible](https://money.allwomenstalk.com/crucial-reasons-to-fire-your-bank-as-soon-as-possible/)
+- [7 Money Scams You Need to Know about](https://money.allwomenstalk.com/money-scams-you-need-to-know-about/)
+- [7 Reasons Why You Shouldn't Help Your Kid Repay His Debt](https://money.allwomenstalk.com/reasons-why-you-shouldnt-help-your-kid-repay-his-debt/)
 - [ways your identity can be stolen](https://money.allwomenstalk.com/ways-your-stolen-identity-may-be-used/)
-- [7 Reasons Why You Shouldn't Help Your Kid Repay Hi...](https://money.allwomenstalk.com/reasons-why-you-shouldnt-help-your-kid-repay-his-debt/)
-- [7 Everyday Habits That May Leave You Broke ...](https://money.allwomenstalk.com/everyday-habits-that-may-leave-you-broke/)
-- [7 Money Scams You Need to Know about ...](https://money.allwomenstalk.com/money-scams-you-need-to-know-about/)
-- [7 Crucial Reasons to Fire Your Bank as Soon as Pos...](https://money.allwomenstalk.com/crucial-reasons-to-fire-your-bank-as-soon-as-possible/)
-- [7 Important Annual Financial Checks You Should Mak...](https://money.allwomenstalk.com/important-annual-financial-checks-you-should-make/)
-- [7 Tips to Beef up Your Small Emergency Fund ...](https://money.allwomenstalk.com/tips-to-beef-up-your-small-emergency-fund/)
-- [7 Good Reasons to Always Pay Bills Online ...](https://money.allwomenstalk.com/good-reasons-to-always-pay-bills-online/)
-- [7 Simple Ways to Start Planning for Retirement Whi...](https://money.allwomenstalk.com/simple-ways-to-start-planning-for-retirement-while-youre-still-young/)
-- [7 Tips to Create a Post-Grad Budget ...](https://money.allwomenstalk.com/tips-to-create-a-post-grad-budget/)
-- [7 Ways to Stop Fighting about Money ...](https://allwomenstalk.com/ways-to-stop-fighting-about-money/)
-- [8 Bad Money Habits You Can Break ...](https://money.allwomenstalk.com/bad-money-habits-you-can-break/)
+- [7 Simple Ways to Start Planning for Retirement While You're Still Young](https://money.allwomenstalk.com/simple-ways-to-start-planning-for-retirement-while-youre-still-young/)
+- [7 Everyday Habits That May Leave You Broke](https://money.allwomenstalk.com/everyday-habits-that-may-leave-you-broke/)
+- [7 Tips to Beef up Your Small Emergency Fund](https://money.allwomenstalk.com/tips-to-beef-up-your-small-emergency-fund/)
+- [7 Important Annual Financial Checks You Should Make](https://money.allwomenstalk.com/important-annual-financial-checks-you-should-make/)
+- [7 Tips to Create a Post-Grad Budget](https://money.allwomenstalk.com/tips-to-create-a-post-grad-budget/)
+- [7 Ways to Stop Fighting about Money](https://allwomenstalk.com/ways-to-stop-fighting-about-money/)
+- [8 Bad Money Habits You Can Break](https://money.allwomenstalk.com/bad-money-habits-you-can-break/)
 
 ## Site Information
 

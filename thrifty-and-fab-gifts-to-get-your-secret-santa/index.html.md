@@ -1,12 +1,12 @@
 ---
-title: "11 Thrifty and Fab Gifts to Get Your Secret Santa ..."
-description: "Cold Weather Accessories; Cute Candy Jars; Holiday Movies; Cozy Blankets; Christmas Tree Ornaments"
+title: "11 Thrifty and Fab Gifts to Get Your Secret Santa"
+description: "It’s that time of year again, where you pick a name from a hat, and then spend hours combing the aisles looking for gifts to get your Secret Santa!"
 url: "https://money.allwomenstalk.com/thrifty-and-fab-gifts-to-get-your-secret-santa/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 11 Thrifty and Fab Gifts to Get Your Secret Santa ...
+# 11 Thrifty and Fab Gifts to Get Your Secret Santa
 
 It’s that time of year again, where you pick a name from a hat, and then spend hours combing the aisles looking for gifts to get your Secret Santa! I know many work places, such as my own, celebrate the coming holidays in this way, with their employees secretly giving multiple small gifts to one another throughout the season. The gift price limit is usually quite low, as you have to do multiple gifts; mine is just $5.00! So here’s a list of inexpensive, fun gifts to get your Secret Santa this year.
 
@@ -82,18 +82,18 @@ This article was written in collaboration with editor Lisa Washington
 
 ## Related Posts
 
-- [women's gift set ideas](https://lifestyle.allwomenstalk.com/things-to-put-in-a-christmas-gift-basket/)
-- [stuff to get girlfriend for christmas](https://love.allwomenstalk.com/amazing-christmas-gifts-you-can-give-your-girlfriend/)
-- [practical gift ideas for christmas](https://lifestyle.allwomenstalk.com/wonderful-ideas-for-a-fun-and-practical-christmas-present/)
-- [funny ways to wrap present](https://lifestyle.allwomenstalk.com/fun-ways-to-wrap-your-gifts-this-year/)
-- [hottest cool gadgets](https://lifestyle.allwomenstalk.com/hottest-gadgets-to-buy-your-boyfriend-for-christmas/)
-- [gifts for spam lovers](https://diy.allwomenstalk.com/diy-christmas-presents-for-the-people-in-your-life/)
 - [passport cover ideas](https://travel.allwomenstalk.com/passport-covers-perfect-as-christmas-gifts-for-travelers/)
-- [gift ideas music lover](https://lifestyle.allwomenstalk.com/thoughtful-gift-ideas-for-any-music-lover/)
+- [hottest cool gadgets](https://lifestyle.allwomenstalk.com/hottest-gadgets-to-buy-your-boyfriend-for-christmas/)
+- [women's gift set ideas](https://lifestyle.allwomenstalk.com/things-to-put-in-a-christmas-gift-basket/)
+- [gifts for spam lovers](https://diy.allwomenstalk.com/diy-christmas-presents-for-the-people-in-your-life/)
+- [practical gift ideas for christmas](https://lifestyle.allwomenstalk.com/wonderful-ideas-for-a-fun-and-practical-christmas-present/)
 - [fitness gifts for couples](https://fitness.allwomenstalk.com/amazing-fitness-gifts-that-you-will-love/)
+- [stuff to get girlfriend for christmas](https://love.allwomenstalk.com/amazing-christmas-gifts-you-can-give-your-girlfriend/)
 - [christmas gifts for someone getting married](https://wedding.allwomenstalk.com/unique-christmas-wedding-gift-ideas-that-are-sure-to-be-loved/)
-- [13 Incredibly Budget Friendly Christmas Present Id...](https://lifestyle.allwomenstalk.com/incredibly-budget-friendly-christmas-present-ideas/)
-- [11 Fashionable Christmas Gifts Your Guy Will Love ...](https://fashion.allwomenstalk.com/fashionable-christmas-gifts-your-guy-will-love/)
+- [gift ideas music lover](https://lifestyle.allwomenstalk.com/thoughtful-gift-ideas-for-any-music-lover/)
+- [funny ways to wrap present](https://lifestyle.allwomenstalk.com/fun-ways-to-wrap-your-gifts-this-year/)
+- [13 Incredibly Budget Friendly Christmas Present Ideas](https://lifestyle.allwomenstalk.com/incredibly-budget-friendly-christmas-present-ideas/)
+- [11 Fashionable Christmas Gifts Your Guy Will Love](https://fashion.allwomenstalk.com/fashionable-christmas-gifts-your-guy-will-love/)
 
 ## Site Information
 

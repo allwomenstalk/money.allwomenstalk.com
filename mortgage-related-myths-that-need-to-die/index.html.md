@@ -1,12 +1,12 @@
 ---
-title: "7 Mortgage Related Myths That Need to Die ..."
-description: "You Need a 20% down Payment; You Need Excellent Credit; Your Spouse’s Good Credit Makes up for Your Bad Credit; Thirty-year Mortgage is the Way to Go"
+title: "7 Mortgage Related Myths That Need to Die"
+description: "If you're thinking about buying a home, you've probably heard several mortgage related myths."
 url: "https://money.allwomenstalk.com/mortgage-related-myths-that-need-to-die/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Mortgage Related Myths That Need to Die ...
+# 7 Mortgage Related Myths That Need to Die
 
 If you're thinking about buying a home, you've probably heard several mortgage related myths. The truth is, these misconceptions are commonplace - primarily among people who haven't done their research. By educating yourself, you can distinguish truth from fiction. Here are seven mortgage related myths that need to die.
 
@@ -42,18 +42,18 @@ So, are you ready to apply for a mortgage loan? Start shopping around today and 
 
 ## Related Posts
 
-- [7 Financial Lessons We Can Learn from Broke People...](https://money.allwomenstalk.com/financial-lessons-we-can-learn-from-broke-people/)
-- [7 Things You Could do with Extra Money ...](https://money.allwomenstalk.com/things-you-could-do-with-extra-money/)
-- [7 Questions to Ask when Buying Life Insurance ...](https://money.allwomenstalk.com/questions-to-ask-when-buying-life-insurance/)
-- [7 Everyday Expenses That Might Destroy Your Budget...](https://money.allwomenstalk.com/everyday-expenses-that-might-destroy-your-budget/)
-- [what countries accept us dollars](https://travel.allwomenstalk.com/foreign-countries-where-you-can-use-us-dollars/)
-- [7 Realistic Options when Your Debt is Higher than ...](https://money.allwomenstalk.com/realistic-options-when-your-debt-is-higher-than-your-salary/)
-- [7 Reasons Why You'll Never Reach Your Savings Goal...](https://money.allwomenstalk.com/reasons-why-youll-never-reach-your-savings-goals/)
+- [7 Things You Could do with Extra Money](https://money.allwomenstalk.com/things-you-could-do-with-extra-money/)
+- [7 Realistic Options when Your Debt is Higher than Your Salary](https://money.allwomenstalk.com/realistic-options-when-your-debt-is-higher-than-your-salary/)
+- [7 Options if You Believe Your Friends Are Using You for Money](https://money.allwomenstalk.com/options-if-you-believe-your-friends-are-using-you-for-money/)
 - [how to come back from financial ruin](https://money.allwomenstalk.com/ways-to-come-back-after-a-financial-setback/)
+- [7 Reasons Why You'll Never Reach Your Savings Goals](https://money.allwomenstalk.com/reasons-why-youll-never-reach-your-savings-goals/)
+- [7 Questions to Ask when Buying Life Insurance](https://money.allwomenstalk.com/questions-to-ask-when-buying-life-insurance/)
+- [what countries accept us dollars](https://travel.allwomenstalk.com/foreign-countries-where-you-can-use-us-dollars/)
+- [7 Financial Lessons We Can Learn from Broke People](https://money.allwomenstalk.com/financial-lessons-we-can-learn-from-broke-people/)
 - [balance transfer faq](https://money.allwomenstalk.com/things-you-need-to-know-about-balance-transfer-credit-cards/)
-- [7 Options if You Believe Your Friends Are Using Yo...](https://money.allwomenstalk.com/options-if-you-believe-your-friends-are-using-you-for-money/)
-- [7 Common Myths about People with Money ...](https://money.allwomenstalk.com/common-myths-about-people-with-money/)
-- [7 Myths of Credit Scores ...](https://money.allwomenstalk.com/myths-of-credit-scores/)
+- [7 Everyday Expenses That Might Destroy Your Budget](https://money.allwomenstalk.com/everyday-expenses-that-might-destroy-your-budget/)
+- [7 Common Myths about People with Money](https://money.allwomenstalk.com/common-myths-about-people-with-money/)
+- [7 Myths of Credit Scores](https://money.allwomenstalk.com/myths-of-credit-scores/)
 
 ## Site Information
 

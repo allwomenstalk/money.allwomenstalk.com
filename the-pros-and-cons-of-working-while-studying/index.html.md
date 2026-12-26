@@ -1,12 +1,12 @@
 ---
-title: "The Pros and Cons of Working While Studying ..."
-description: "Consider carefully the pros and cons of working while studying . Some courses are simply too intensive to allow you to work a job. You must be very careful…"
+title: "The Pros and Cons of Working While Studying"
+description: "Consider carefully the pros and cons of working while studying . Some courses are simply too intensive to allow you to work a job."
 url: "https://money.allwomenstalk.com/the-pros-and-cons-of-working-while-studying/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-11-21"
 ---
 
-# The Pros and Cons of Working While Studying ...
+# The Pros and Cons of Working While Studying
 
 Consider carefully the **pros and cons of working while studying**. Some courses are simply too intensive to allow you to work a job. You must be very careful and consider your circumstances and your personal attitudes very closely. You must also remember that college/university is a once in a lifetime period, whereas you will be working a job for the rest of your life.
 
@@ -38,18 +38,18 @@ Let’s say you take a job for 16 hours per week at a fast food chain. Eventuall
 
 ## Related Posts
 
-- [eco friendly activities for college students](https://lifestyle.allwomenstalk.com/easy-ways-for-students-to-be-environmentally-friendly-on-campus/)
-- [how to deal with getting a bad grade](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-first-bad-grade-in-college/)
-- [why did roberto nevilis create homework](https://lifestyle.allwomenstalk.com/the-history-of-homework/)
-- [college of temptation](https://lifestyle.allwomenstalk.com/how-to-resist-temptation-in-college/)
-- [how to be that girl in college](https://lifestyle.allwomenstalk.com/how-to-be-the-girl-who-gets-it-all-done-in-college/)
-- [do you need a bachelor's degree to be a chiropract...](https://money.allwomenstalk.com/i-just-graduated-and-i-hate-my-major/)
 - [pros and cons studying abroad](https://lifestyle.allwomenstalk.com/pros-and-cons-of-getting-your-degree-abroad/)
-- [10 study habits of successful students](https://lifestyle.allwomenstalk.com/good-study-habits-for-success-in-your-exams/)
-- [ouachita baptist university football schedule 2023](https://lifestyle.allwomenstalk.com/the-pros-and-cons-of-living-on-campus-vs-off-campus/)
+- [how to be that girl in college](https://lifestyle.allwomenstalk.com/how-to-be-the-girl-who-gets-it-all-done-in-college/)
+- [why did roberto nevilis create homework](https://lifestyle.allwomenstalk.com/the-history-of-homework/)
+- [how to deal with getting a bad grade](https://lifestyle.allwomenstalk.com/how-to-deal-with-your-first-bad-grade-in-college/)
+- [eco friendly activities for college students](https://lifestyle.allwomenstalk.com/easy-ways-for-students-to-be-environmentally-friendly-on-campus/)
 - [how to make friends in university second year](https://lifestyle.allwomenstalk.com/ways-to-make-new-college-friends-after-freshman-year/)
-- [The Benefits of Completing a University Degree ...](https://allwomenstalk.com/benefits-of-completing-university-degree/)
-- [7 Easy Ways to Make Money in College without Worki...](https://money.allwomenstalk.com/easy-ways-to-make-money-in-college-without-working-your-life-away/)
+- [10 study habits of successful students](https://lifestyle.allwomenstalk.com/good-study-habits-for-success-in-your-exams/)
+- [do you need a bachelor's degree to be a chiropractor](https://money.allwomenstalk.com/i-just-graduated-and-i-hate-my-major/)
+- [college of temptation](https://lifestyle.allwomenstalk.com/how-to-resist-temptation-in-college/)
+- [ouachita baptist university football schedule 2023](https://lifestyle.allwomenstalk.com/the-pros-and-cons-of-living-on-campus-vs-off-campus/)
+- [The Benefits of Completing a University Degree](https://allwomenstalk.com/benefits-of-completing-university-degree/)
+- [7 Easy Ways to Make Money in College without Working Your Life Away](https://money.allwomenstalk.com/easy-ways-to-make-money-in-college-without-working-your-life-away/)
 
 ## Site Information
 

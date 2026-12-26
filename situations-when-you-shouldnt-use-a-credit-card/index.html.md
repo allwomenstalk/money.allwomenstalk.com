@@ -1,12 +1,12 @@
 ---
-title: "This Kind of Payment Horribly Sabotages Your Credit Card ..."
-description: "Buying a Money Order; An Expensive Vacation; An Impressive Wedding; Mortgage Payment; Income Taxes"
+title: "This Kind of Payment Horribly Sabotages Your Credit Card"
+description: "Even if you like the convenience of pulling out your plastic, there are times when you shouldn't use a credit card."
 url: "https://money.allwomenstalk.com/situations-when-you-shouldnt-use-a-credit-card/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-07-05"
 ---
 
-# This Kind of Payment Horribly Sabotages Your Credit Card ...
+# This Kind of Payment Horribly Sabotages Your Credit Card
 
 Even if you like the convenience of pulling out your plastic, there are times when you shouldn't use a credit card. A credit card is an excellent tool for establishing your credit history, or rebuilding bad credit. But despite the popularity of plastic, there are times when it doesn't make sense to use this method of payment. Here are seven situations when you shouldn't use a credit card.
 
@@ -46,16 +46,16 @@ What other things should you never put on a credit card?
 
 - [money mindset tips](https://money.allwomenstalk.com/simple-ways-to-change-your-mindset-about-money/)
 - [safe online banking tips](https://money.allwomenstalk.com/tips-for-safe-online-banking/)
-- [7 Ways Others Influence Your Thoughts about Money ...](https://money.allwomenstalk.com/ways-others-influence-your-thoughts-about-money/)
-- [7 Worst Possible Things to do with Your Savings .....](https://money.allwomenstalk.com/worst-possible-things-to-do-with-your-savings/)
-- [7 Ways to Avoid Getting into Debt Because of an Em...](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt-because-of-an-emergency/)
-- [7 Bad Money Habits That Can Tear Couples Apart ...](https://money.allwomenstalk.com/bad-money-habits-that-can-tear-couples-apart/)
-- [7 Reasons Why You Shouldn't Use Your Credit Card i...](https://money.allwomenstalk.com/reasons-why-you-shouldnt-use-your-credit-card-in-an-emergency/)
+- [7 Ways to Avoid Getting into Debt Because of an Emergency](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt-because-of-an-emergency/)
+- [7 Bad Money Habits That Can Tear Couples Apart](https://money.allwomenstalk.com/bad-money-habits-that-can-tear-couples-apart/)
 - [what to know before taking out student loans](https://money.allwomenstalk.com/things-to-consider-before-taking-out-a-student-loan/)
-- [7 Reasons Not to Borrow Too Much when Buying a Hou...](https://money.allwomenstalk.com/reasons-not-to-borrow-too-much-when-buying-a-house/)
-- [7 Ways to Avoid Being the Victim of Credit Card Fr...](https://money.allwomenstalk.com/ways-to-avoid-being-the-victim-of-credit-card-fraud/)
-- [6 Reasons Why Your Money Just Disappears ...](https://allwomenstalk.com/6-reasons-why-your-money-just-disappears/)
-- [7 Reasons to Avoid Credit Problems ...](https://allwomenstalk.com/7-reasons-to-avoid-credit-problems/)
+- [7 Reasons Not to Borrow Too Much when Buying a House](https://money.allwomenstalk.com/reasons-not-to-borrow-too-much-when-buying-a-house/)
+- [7 Ways Others Influence Your Thoughts about Money](https://money.allwomenstalk.com/ways-others-influence-your-thoughts-about-money/)
+- [7 Ways to Avoid Being the Victim of Credit Card Fraud](https://money.allwomenstalk.com/ways-to-avoid-being-the-victim-of-credit-card-fraud/)
+- [7 Reasons Why You Shouldn't Use Your Credit Card in an Emergency](https://money.allwomenstalk.com/reasons-why-you-shouldnt-use-your-credit-card-in-an-emergency/)
+- [7 Worst Possible Things to do with Your Savings](https://money.allwomenstalk.com/worst-possible-things-to-do-with-your-savings/)
+- [6 Reasons Why Your Money Just Disappears](https://allwomenstalk.com/6-reasons-why-your-money-just-disappears/)
+- [7 Reasons to Avoid Credit Problems](https://allwomenstalk.com/7-reasons-to-avoid-credit-problems/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Are You a Broke College Kid? Here's How to Live on Practically Nothing ..."
-description: "Check Your City's Entertainment Guide; Skip the Expensive Cell Phone Plan; Use Public Transportation; Don't Get a Credit Card"
+title: "Are You a Broke College Kid? Here's How to Live on Practically Nothing"
+description: "From a social standpoint, your college years might be the most exciting years of your life."
 url: "https://money.allwomenstalk.com/are-you-a-broke-college-kid-heres-how-to-live-on-practically-nothing/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Are You a Broke College Kid? Here's How to Live on Practically Nothing ...
+# Are You a Broke College Kid? Here's How to Live on Practically Nothing
 
 From a social standpoint, your college years might be the most exciting years of your life. But from a financial point of view, you'll probably have more financial problems than you thought possible. Most college kids don't work full-time, and some rely fully on parental support. So it comes as no surprise that many college kids live on practically nothing. Even if your resources are limited, there are ways to survive and even enjoy a little fun.
 
@@ -42,18 +42,18 @@ Living on practically nothing can be difficult, but it's doable. Instead of bein
 
 ## Related Posts
 
-- [7 Savvy Hacks for Girls Who Want to Start Saving $...](https://money.allwomenstalk.com/how-can-you-save-50-every-month/)
-- [Dating Doesn't Have to Cost You - Tips on Going ou...](https://money.allwomenstalk.com/dating-doesnt-have-to-cost-you-tips-on-going-out-without-wasting-money/)
-- [how to throw a great summer bbq on a budget](https://money.allwomenstalk.com/heres-how-to-hold-a-killer-bbq-on-a-budget/)
-- [How to Look Expensive when You Have Hardly Any Dou...](https://fashion.allwomenstalk.com/how-to-look-expensive-when-you-have-hardly-any-dough/)
-- [Shopping Habits: What Kind of Spender Are You?](https://money.allwomenstalk.com/shopping-habits-what-kind-of-spender-are-you/)
-- [Here's How to Have Fun Going out without Wasting A...](https://money.allwomenstalk.com/heres-how-to-have-fun-going-out-without-wasting-all-your-money/)
-- [7 Ways to See Great Theater without Paying a Fortu...](https://money.allwomenstalk.com/ways-to-see-great-theater-without-paying-a-fortune/)
-- [Frugal Fun: Picnics for Pennies ...](https://food.allwomenstalk.com/frugal-fun-picnics-for-pennies/)
+- [Dating Doesn't Have to Cost You - Tips on Going out without Wasting Money](https://money.allwomenstalk.com/dating-doesnt-have-to-cost-you-tips-on-going-out-without-wasting-money/)
+- [7 Ways to See Great Theater without Paying a Fortune](https://money.allwomenstalk.com/ways-to-see-great-theater-without-paying-a-fortune/)
 - [heavenly holidays](https://travel.allwomenstalk.com/preserve-your-pennies-tips-for-heavenly-holidays-on-a-budget/)
-- [Money-saving Hacks That'll Work at Any Age ...](https://money.allwomenstalk.com/money-saving-hacks-thatll-work-at-any-age/)
-- [8 Great Ways to save Money as a College Student .....](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
-- [10 Ways to save Money for College ...](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
+- [Money-saving Hacks That'll Work at Any Age](https://money.allwomenstalk.com/money-saving-hacks-thatll-work-at-any-age/)
+- [Here's How to Have Fun Going out without Wasting All Your Money](https://money.allwomenstalk.com/heres-how-to-have-fun-going-out-without-wasting-all-your-money/)
+- [How to Look Expensive when You Have Hardly Any Dough](https://fashion.allwomenstalk.com/how-to-look-expensive-when-you-have-hardly-any-dough/)
+- [Shopping Habits: What Kind of Spender Are You?](https://money.allwomenstalk.com/shopping-habits-what-kind-of-spender-are-you/)
+- [how to throw a great summer bbq on a budget](https://money.allwomenstalk.com/heres-how-to-hold-a-killer-bbq-on-a-budget/)
+- [7 Savvy Hacks for Girls Who Want to Start Saving $50 a Month](https://money.allwomenstalk.com/how-can-you-save-50-every-month/)
+- [Frugal Fun: Picnics for Pennies](https://food.allwomenstalk.com/frugal-fun-picnics-for-pennies/)
+- [8 Great Ways to save Money as a College Student](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
+- [10 Ways to save Money for College](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
 
 ## Site Information
 

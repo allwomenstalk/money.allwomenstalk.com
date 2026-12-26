@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Talk with Your Boss about Your Future ..."
-description: "Pick a Good Time; Have Your Ducks in a Row; Come in Prepared; Be Flexible; Don’t Be Spontaneous"
+title: "7 Ways to Talk with Your Boss about Your Future"
+description: "Coming up with ways to talk with your boss about your future is a tricky conversation."
 url: "https://money.allwomenstalk.com/ways-to-talk-with-your-boss-about-your-future/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Talk with Your Boss about Your Future ...
+# 7 Ways to Talk with Your Boss about Your Future
 
 Coming up with ways to talk with your boss about your future is a tricky conversation. Rest assured, it’s one she expects to have, and does with employees regularly. After all, didn’t you join the company with the hopes and aspirations of upward mobility? There are certain ways to talk with your boss about your future which can be more successful than others. Use these suggestions to guide you along your path!
 
@@ -42,18 +42,18 @@ Asking your boss for what you want shows initiative, drive, and optimism. Bosses
 
 ## Related Posts
 
-- [workersonboard weekly jobs](https://money.allwomenstalk.com/great-websites-to-find-work-at-home-jobs/)
-- [things you need in your office](https://lifestyle.allwomenstalk.com/important-things-you-need-to-have-at-your-office-desk/)
-- [how to make your business look more professional](https://lifestyle.allwomenstalk.com/tips-to-make-your-business-look-more-professional/)
-- [how to get exposure](https://money.allwomenstalk.com/useful-tips-for-increasing-your-professional-visibility-and-exposure/)
-- [best saleswoman](https://money.allwomenstalk.com/ways-to-become-a-successful-saleswoman/)
-- [alternative to briefcase](https://bags.allwomenstalk.com/briefcase-alternatives-you-can-use-for-work/)
 - [types of work people do](https://lifestyle.allwomenstalk.com/types-of-people-you-find-in-the-work-office/)
+- [how to get exposure](https://money.allwomenstalk.com/useful-tips-for-increasing-your-professional-visibility-and-exposure/)
+- [how to make your business look more professional](https://lifestyle.allwomenstalk.com/tips-to-make-your-business-look-more-professional/)
+- [things you need in your office](https://lifestyle.allwomenstalk.com/important-things-you-need-to-have-at-your-office-desk/)
 - [signs you are being headhunted](https://lifestyle.allwomenstalk.com/ways-you-know-youve-made-it-in-your-career/)
 - [great first job](https://teen.allwomenstalk.com/best-first-jobs/)
+- [best saleswoman](https://money.allwomenstalk.com/ways-to-become-a-successful-saleswoman/)
+- [workersonboard weekly jobs](https://money.allwomenstalk.com/great-websites-to-find-work-at-home-jobs/)
 - [young professional lifestyle](https://lifestyle.allwomenstalk.com/things-all-young-professionals-need/)
-- [7 Effective Ways to Get a Raise at Work ...](https://allwomenstalk.com/7-effective-ways-to-get-a-raise-at-work/)
-- [7 Ways to Boost Your Career ...](https://allwomenstalk.com/7-ways-to-boost-your-career/)
+- [alternative to briefcase](https://bags.allwomenstalk.com/briefcase-alternatives-you-can-use-for-work/)
+- [7 Effective Ways to Get a Raise at Work](https://allwomenstalk.com/7-effective-ways-to-get-a-raise-at-work/)
+- [7 Ways to Boost Your Career](https://allwomenstalk.com/7-ways-to-boost-your-career/)
 
 ## Site Information
 

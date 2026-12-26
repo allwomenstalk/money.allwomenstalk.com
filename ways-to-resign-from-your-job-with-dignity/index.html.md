@@ -1,12 +1,12 @@
 ---
-title: "7 Classy Ways to Resign from Your Job and Keep Your Dignity ..."
-description: "Talk It through; Letter; Keep It Brief; Meeting; Better Opportunities"
+title: "7 Classy Ways to Resign from Your Job and Keep Your Dignity"
+description: "So, you've decided enough is enough and you would like to fly the nest of your current employment and there are some ways to resign from your job with…"
 url: "https://money.allwomenstalk.com/ways-to-resign-from-your-job-with-dignity/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 7 Classy Ways to Resign from Your Job and Keep Your Dignity ...
+# 7 Classy Ways to Resign from Your Job and Keep Your Dignity
 
 So, you've decided enough is enough and you would like to fly the nest of your current employment and there are some ways to resign from your job with dignity, which will mean you will be remembered as someone who they wish would have stayed that little bit longer. Whatever your reason is for leaving, professionalism is key and there are some ways to resign from your job with dignity, that will make you retain that professionalism and enable you to leave the building with your head held high, knowing it's all for the best and the future is bright!
 
@@ -56,18 +56,18 @@ These are just a few ways to ensure you resign from your job with a sense of dig
 
 ## Related Posts
 
-- [passion and career](https://inspiration.allwomenstalk.com/ways-to-grow-your-passion-and-career/)
-- [how to gain respect at workplace](https://money.allwomenstalk.com/ways-to-gain-respect-at-work/)
 - [advantages of working in different industries](https://lifestyle.allwomenstalk.com/advantages-of-working-for-an-employer/)
-- [skills of a writer](https://books.allwomenstalk.com/skills-of-successful-writers-to-master-today/)
-- [how long has the career of a vomit collector been ...](https://money.allwomenstalk.com/awful-jobs-youll-be-glad-you-dont-have/)
 - [when is the syep lottery](https://teen.allwomenstalk.com/types-of-jobs-you-may-receive-from-syep/)
-- [make catch boss](https://money.allwomenstalk.com/ways-to-catch-your-bosss-attention/)
-- [6 months unemployed](https://money.allwomenstalk.com/reasons-why-youre-still-unemployed-after-several-months/)
 - [value in work](https://money.allwomenstalk.com/essential-work-values-employers-look-for/)
+- [make catch boss](https://money.allwomenstalk.com/ways-to-catch-your-bosss-attention/)
+- [how long has the career of a vomit collector been in existence?](https://money.allwomenstalk.com/awful-jobs-youll-be-glad-you-dont-have/)
+- [skills of a writer](https://books.allwomenstalk.com/skills-of-successful-writers-to-master-today/)
+- [6 months unemployed](https://money.allwomenstalk.com/reasons-why-youre-still-unemployed-after-several-months/)
 - [jewellery interview questions and answers](https://money.allwomenstalk.com/tips-on-how-to-answer-tough-interview-questions/)
-- [7 Ways to Say No to Your Boss ...](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
-- [7 Effective Ways to Get a Raise at Work ...](https://allwomenstalk.com/7-effective-ways-to-get-a-raise-at-work/)
+- [how to gain respect at workplace](https://money.allwomenstalk.com/ways-to-gain-respect-at-work/)
+- [passion and career](https://inspiration.allwomenstalk.com/ways-to-grow-your-passion-and-career/)
+- [7 Ways to Say No to Your Boss](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
+- [7 Effective Ways to Get a Raise at Work](https://allwomenstalk.com/7-effective-ways-to-get-a-raise-at-work/)
 
 ## Site Information
 

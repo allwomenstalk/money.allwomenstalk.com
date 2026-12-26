@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Avoid Charging Gifts for Friends or Relatives ..."
-description: "Start a “giving” Account; Set Limits; Time Your Purchases; Regift; Use Reward Points"
+title: "7 Ways to Avoid Charging Gifts for Friends or Relatives"
+description: "If you want to minimize debt, there are ways to avoid charging gifts for friends or families."
 url: "https://money.allwomenstalk.com/ways-to-avoid-charging-gifts-for-friends-or-relatives/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Avoid Charging Gifts for Friends or Relatives ...
+# 7 Ways to Avoid Charging Gifts for Friends or Relatives
 
 If you want to minimize debt, there are ways to avoid charging gifts for friends or families. Between anniversaries and graduations, you might find yourself purchasing gifts throughout the year. This isn't a problem if you have a lot of money. But if you’re cash-strapped, buying gifts can take a chunk of your income. And in these situations, you might rely on a credit card. However, charging gifts isn’t the answer - if anything, you'll complicate your finances. For that matter, here are seven ways to avoid charging gifts.
 
@@ -42,18 +42,18 @@ Buying gifts for others can put a strain on your finances, but there are ways to
 
 ## Related Posts
 
-- [7 Ways to Build up an Emergency Fund ...](https://money.allwomenstalk.com/ways-to-build-up-an-emergency-fund/)
-- [7 Things That Trigger Overspending and Sabotage Yo...](https://money.allwomenstalk.com/things-that-trigger-overspending-and-sabotage-your-budget/)
-- [7 Reasons Why a Quick Title Loan Isn't a Bad Idea ...](https://money.allwomenstalk.com/reasons-why-a-quick-title-loan-isnt-a-bad-idea/)
-- [7 Financial Myths about Marriage That May Cost You...](https://money.allwomenstalk.com/financial-myths-about-marriage-that-may-cost-you-dearly/)
-- [7 Things Today's Teens Don't Know about Money ...](https://teen.allwomenstalk.com/things-todays-teens-dont-know-about-money/)
-- [7 of the Best Prepaid Cards if You Want to Avoid D...](https://money.allwomenstalk.com/of-the-best-prepaid-cards-if-you-want-to-avoid-debt/)
-- [piggy ideas to build](https://money.allwomenstalk.com/simple-ways-to-build-your-prom-piggy-bank-by-this-spring/)
-- [All You Need to Know about the Best Reward Credit ...](https://money.allwomenstalk.com/of-the-best-reward-credit-cards/)
+- [7 Ways to Build up an Emergency Fund](https://money.allwomenstalk.com/ways-to-build-up-an-emergency-fund/)
+- [7 Financial Myths about Marriage That May Cost You Dearly](https://money.allwomenstalk.com/financial-myths-about-marriage-that-may-cost-you-dearly/)
+- [7 Things Today's Teens Don't Know about Money](https://teen.allwomenstalk.com/things-todays-teens-dont-know-about-money/)
 - [how responsible are you with your money](https://teen.allwomenstalk.com/ways-to-show-adults-youre-responsible-with-money/)
-- [Are You Using These Credit Card Perks? ...](https://money.allwomenstalk.com/credit-card-perks-youre-forgetting-to-use/)
-- [7 Tips for Buying Wedding Gifts ...](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
-- [7 Tips on Saving for the Holidays ...](https://money.allwomenstalk.com/tips-on-saving-for-the-holidays/)
+- [piggy ideas to build](https://money.allwomenstalk.com/simple-ways-to-build-your-prom-piggy-bank-by-this-spring/)
+- [7 Things That Trigger Overspending and Sabotage Your Budget](https://money.allwomenstalk.com/things-that-trigger-overspending-and-sabotage-your-budget/)
+- [7 Reasons Why a Quick Title Loan Isn't a Bad Idea](https://money.allwomenstalk.com/reasons-why-a-quick-title-loan-isnt-a-bad-idea/)
+- [All You Need to Know about the Best Reward Credit Cards](https://money.allwomenstalk.com/of-the-best-reward-credit-cards/)
+- [7 of the Best Prepaid Cards if You Want to Avoid Debt](https://money.allwomenstalk.com/of-the-best-prepaid-cards-if-you-want-to-avoid-debt/)
+- [Are You Using These Credit Card Perks?](https://money.allwomenstalk.com/credit-card-perks-youre-forgetting-to-use/)
+- [7 Tips for Buying Wedding Gifts](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
+- [7 Tips on Saving for the Holidays](https://money.allwomenstalk.com/tips-on-saving-for-the-holidays/)
 
 ## Site Information
 

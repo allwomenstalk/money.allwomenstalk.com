@@ -1,12 +1,12 @@
 ---
-title: "This is How You Can Afford College All on Your Own ..."
-description: "Choose a Degree That Only Requires a Two-year Education; Work and Pay Your Way through College; Look into Work/study Programs"
+title: "This is How You Can Afford College All on Your Own"
+description: "In a perfect world, our parents would pay for our college education."
 url: "https://money.allwomenstalk.com/this-is-how-you-can-afford-college-all-on-your-own/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# This is How You Can Afford College All on Your Own ...
+# This is How You Can Afford College All on Your Own
 
 In a perfect world, our parents would pay for our college education. But often times, our folks don't have the cash flow to write a check for thousands of dollars each semester. Therefore, you're on your own if you want to go to college. There's the option of a student loan, but this means you'll graduate with thousands of dollars of debt. Fortunately, there are other options available if you want to afford college all on your own.
 
@@ -42,18 +42,18 @@ Getting a college education can provide the skills you need to secure a better j
 
 ## Related Posts
 
-- [Heading to College ? Here's How to Make the Most o...](https://teen.allwomenstalk.com/heres-how-to-make-the-most-of-your-last-summer-before-college/)
-- [School's Almost out! Don't Make These Post-Grad Mo...](https://money.allwomenstalk.com/schools-almost-out-dont-make-these-post-grad-money-mistakes/)
+- [while analyzing sonia's features, you noticed that she has a double chin. how can you use makeup to reduce the appearance of her double chin?](https://teen.allwomenstalk.com/never-fail-a-class-again-tips-for-getting-your-teacher-to-like-you/)
+- [Avoid the Freshman 15 - Here's How to Stay Healthy as a College Kid](https://health.allwomenstalk.com/avoid-the-freshman-heres-how-to-stay-healthy-as-a-college-kid/)
+- [Money Lessons You Learn when in College](https://money.allwomenstalk.com/money-lessons-you-learn-when-in-college/)
+- [How to Have Fun in College without Spending a Dime](https://money.allwomenstalk.com/how-to-have-fun-in-college-without-spending-a-dime/)
 - [sufficient skills](https://teen.allwomenstalk.com/self-sufficient-skills-thatll-help-you-when-you-reach-college/)
-- [7 Lifesaving Tips for Filling out Those Endless Co...](https://teen.allwomenstalk.com/lifesaving-tips-for-filling-out-those-endless-college-applications/)
-- [while analyzing sonia's features, you noticed that...](https://teen.allwomenstalk.com/never-fail-a-class-again-tips-for-getting-your-teacher-to-like-you/)
+- [School's Almost out! Don't Make These Post-Grad Money Mistakes](https://money.allwomenstalk.com/schools-almost-out-dont-make-these-post-grad-money-mistakes/)
 - [shhh secrets reviews](https://teen.allwomenstalk.com/shhh-no-one-ever-tells-you-these-secrets-about-college/)
-- [How to Have Fun in College without Spending a Dime...](https://money.allwomenstalk.com/how-to-have-fun-in-college-without-spending-a-dime/)
-- [Avoid the Freshman 15 - Here's How to Stay Healthy...](https://health.allwomenstalk.com/avoid-the-freshman-heres-how-to-stay-healthy-as-a-college-kid/)
-- [Money Lessons You Learn when in College ...](https://money.allwomenstalk.com/money-lessons-you-learn-when-in-college/)
-- [Be Your Own Boss: How College Kids Can Make Money ...](https://money.allwomenstalk.com/be-your-own-boss-how-college-kids-can-make-money-without-an-actual-job/)
-- [8 Great Ways to save Money as a College Student .....](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
-- [10 Ways to save Money for College ...](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
+- [Heading to College ? Here's How to Make the Most of the Summer before](https://teen.allwomenstalk.com/heres-how-to-make-the-most-of-your-last-summer-before-college/)
+- [7 Lifesaving Tips for Filling out Those Endless College Applications](https://teen.allwomenstalk.com/lifesaving-tips-for-filling-out-those-endless-college-applications/)
+- [Be Your Own Boss: How College Kids Can Make Money without an Actual Job](https://money.allwomenstalk.com/be-your-own-boss-how-college-kids-can-make-money-without-an-actual-job/)
+- [8 Great Ways to save Money as a College Student](https://allwomenstalk.com/ways-to-save-money-as-a-student/)
+- [10 Ways to save Money for College](https://allwomenstalk.com/10-ways-to-save-money-for-college/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "6 Inspirational Boss Lady Entrepreneurs ..."
-description: "Sara Blakely; Mara Brock Akil; Lilly Singh; Simone Bruni; Patrice Banks"
+title: "6 Inspirational Boss Lady Entrepreneurs"
+description: "Looking for some inspirational lady bosses ? This ain’t the 1950s!"
 url: "https://money.allwomenstalk.com/inspirational-lady-bosses/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 6 Inspirational Boss Lady Entrepreneurs ...
+# 6 Inspirational Boss Lady Entrepreneurs
 
 Looking for some **inspirational lady bosses**? This ain’t the 1950s! In a study, commissioned by American Express, on the state of women-owned businesses in the United States, the facts are in. Women business owners account for 39% of all firms in the U.S.! Although actual company sizes may vary, this means there is nearly one boss lady for every boss man. The report says there is an estimated, “11.6 million women-owned businesses in the United States, employing some 9 million people, and generating over $1.7 trillion in revenues.” Ouch! You can assume the 9 million doesn’t include businesses where the owner is the sole employee.
 
@@ -64,18 +64,18 @@ about.americanexpress.com_
 
 ## Related Posts
 
-- [beautiful edgy girl names](https://lifestyle.allwomenstalk.com/badass-girl-names/)
-- [baby girl names korean](https://lifestyle.allwomenstalk.com/korean-girl-names/)
-- [lol girl champion](https://allwomenstalk.com/best-female-champions-league-of-legends/)
+- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
+- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
 - [mia name meaning](https://lifestyle.allwomenstalk.com/african-girl-names/)
 - [cute unique anime girl names](https://lifestyle.allwomenstalk.com/anime-girl-names/)
-- [bridget jones quotes](https://funny.allwomenstalk.com/why-every-woman-really-is-bridget-jones/)
-- [fastest growing jobs by 2020](https://money.allwomenstalk.com/these-are-the-fastest-growing-jobs-for-women-by-2021/)
-- [brielle name](https://parenting.allwomenstalk.com/unique-and-meaningful-baby-girl-names/)
-- [trading floor 1980s](https://money.allwomenstalk.com/where-are-the-women-on-the-trading-floor/)
+- [baby girl names korean](https://lifestyle.allwomenstalk.com/korean-girl-names/)
+- [beautiful edgy girl names](https://lifestyle.allwomenstalk.com/badass-girl-names/)
 - [women's investment club](https://money.allwomenstalk.com/how-women-led-investment-clubs-are-making-a-difference-in-the-investing-world/)
-- [7 Awesomely Impressive Celebrity Entrepreneurs ...](https://celebs.allwomenstalk.com/awesomely-impressive-celebrity-entrepreneurs/)
-- [9 Brilliant Female Entrepreneurs ...](https://lifestyle.allwomenstalk.com/brilliant-female-entrepreneurs/)
+- [trading floor 1980s](https://money.allwomenstalk.com/where-are-the-women-on-the-trading-floor/)
+- [fastest growing jobs by 2020](https://money.allwomenstalk.com/these-are-the-fastest-growing-jobs-for-women-by-2021/)
+- [lol girl champion](https://allwomenstalk.com/best-female-champions-league-of-legends/)
+- [7 Awesomely Impressive Celebrity Entrepreneurs](https://celebs.allwomenstalk.com/awesomely-impressive-celebrity-entrepreneurs/)
+- [9 Brilliant Female Entrepreneurs](https://lifestyle.allwomenstalk.com/brilliant-female-entrepreneurs/)
 
 ## Site Information
 

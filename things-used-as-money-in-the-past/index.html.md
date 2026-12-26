@@ -1,12 +1,12 @@
 ---
-title: "8 Things Used as Money in the past ..."
-description: "Buckskins; Mirrors; Shells; Tobacco; Salt"
+title: "8 Things Used as Money in the past"
+description: "The many different things used as money in the past may not seem so important now, but you have to admit that it’s cool knowing that people used to…"
 url: "https://money.allwomenstalk.com/things-used-as-money-in-the-past/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Things Used as Money in the past ...
+# 8 Things Used as Money in the past
 
 The many different things used as money in the past may not seem so important now, but you have to admit that it’s cool knowing that people used to accept what we might consider strange items as currency! Knowing about our history can really give us insight into the way people used to live, and how quickly things have changed. I’ve made this neat list of things used as money in the past for you to see how things we take for granted today, were once highly valued and necessary to everyday life, much like money is now. Please, continue reading for my list of things used as money in the past.
 
@@ -40,22 +40,20 @@ I was shocked to discover that barley is one of the things used as money in the 
 
 It’s hard for me to grasp that if I would have lived 100+ years ago, I could have used any old thing I have lying around my house as money. Admit it, we all have at least two of the items on this list in our possession, if not more. Things used as money in the past were items that people used as resources! Nowadays, we are able to run down the street and buy things we need in the store, rather than laboring to make them ourselves. Did you know that these things used as money in the past were once considered of high value? Please comment below if you know any other things used as money in the past!
 
-Top Image Source: [favim.com](https://goo.gl/gCh0JT)
-
 ## Related Posts
 
-- [opening a second bank account](https://money.allwomenstalk.com/reasons-to-have-a-second-bank-account/)
-- [can debt collectors call on public holidays](https://money.allwomenstalk.com/things-debt-collectors-cant-do/)
-- [smart with your money](https://money.allwomenstalk.com/ways-to-be-smart-with-your-money/)
-- [how to budget in your 20s](https://money.allwomenstalk.com/tips-for-making-a-budget-when-in-your-20s/)
-- [stop using credit card](https://money.allwomenstalk.com/smart-reasons-to-stop-using-credit-cards/)
-- [how to get more out of your paycheck](https://money.allwomenstalk.com/tips-for-getting-the-most-out-of-your-paycheck/)
-- [weird ways to earn money](https://money.allwomenstalk.com/unusual-ways-to-make-money/)
 - [how to open an account with first bank](https://money.allwomenstalk.com/tips-for-opening-your-first-bank-account/)
-- [avoid getting into debt](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt/)
+- [opening a second bank account](https://money.allwomenstalk.com/reasons-to-have-a-second-bank-account/)
+- [smart with your money](https://money.allwomenstalk.com/ways-to-be-smart-with-your-money/)
+- [weird ways to earn money](https://money.allwomenstalk.com/unusual-ways-to-make-money/)
+- [how to get more out of your paycheck](https://money.allwomenstalk.com/tips-for-getting-the-most-out-of-your-paycheck/)
+- [stop using credit card](https://money.allwomenstalk.com/smart-reasons-to-stop-using-credit-cards/)
 - [is upfinances legit](https://money.allwomenstalk.com/ways-to-bring-up-finances-with-your-partner/)
-- [8 Tips on Getting Currency for a Trip Abroad ...](https://travel.allwomenstalk.com/tips-on-getting-currency-for-a-trip-abroad/)
-- [7 Ways to Earn Cash ...](https://allwomenstalk.com/7-ways-to-earn-cash/)
+- [how to budget in your 20s](https://money.allwomenstalk.com/tips-for-making-a-budget-when-in-your-20s/)
+- [can debt collectors call on public holidays](https://money.allwomenstalk.com/things-debt-collectors-cant-do/)
+- [avoid getting into debt](https://money.allwomenstalk.com/ways-to-avoid-getting-into-debt/)
+- [8 Tips on Getting Currency for a Trip Abroad](https://travel.allwomenstalk.com/tips-on-getting-currency-for-a-trip-abroad/)
+- [7 Ways to Earn Cash](https://allwomenstalk.com/7-ways-to-earn-cash/)
 
 ## Site Information
 

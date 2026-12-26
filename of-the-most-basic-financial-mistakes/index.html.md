@@ -1,12 +1,12 @@
 ---
-title: "7 of the Most Basic Financial Mistakes ..."
-description: "No Reserves; Poor Budgeting; Fees; Insurances; Your Heart Rules Your Head"
+title: "7 of the Most Basic Financial Mistakes"
+description: "Financial mistakes can be very costly, and the issue is more common than you might think."
 url: "https://money.allwomenstalk.com/of-the-most-basic-financial-mistakes/"
 category: "money"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 of the Most Basic Financial Mistakes ...
+# 7 of the Most Basic Financial Mistakes
 
 Financial mistakes can be very costly, and the issue is more common than you might think. According to the Consumer Federation of America, 2 out of 3 Americans will admit to making really bad financial decisions. The figures for these financial mistakes are $5k in the majority of cases, evening out to an average of $23k. Those are certainly some costly financial errors. Want to know the most common and basic financial mistakes you should avoid? Read on …
 
@@ -36,24 +36,24 @@ It’s frightening to think just how many people do not balance their check book
 
 ## 7. Not Asking for Help
 
-Sticking your head in the sand is not going to solve your money problems. It is the absolute classic of financial mistakes to think that ignoring the problem will make it go away. Get help as early on in the process of recognizing you have money problems as soon as you can. You will not be alone –certainly not these days. And, don’t forget, there are places where you can go to get free financial advice – check this out: [money.allwomenstalk.com](https://money.allwomenstalk.com?ref=allwomenstalk.com)
+Sticking your head in the sand is not going to solve your money problems. It is the absolute classic of financial mistakes to think that ignoring the problem will make it go away. Get help as early on in the process of recognizing you have money problems as soon as you can. You will not be alone –certainly not these days. And, don’t forget, there are places where you can go to get free financial advice – check this out: [money.allwomenstalk.com](https://money.allwomenstalk.com/?ref=allwomenstalk.com)
 
 There is no need to burden yourself with bad financial decisions. You can turn your bad financial decisions into great lessons! Sound money management is a pretty easy thing to master, if you can be bothered. If you have a financial mistake that is hanging over your head, give budgeting a try! It’s worth the effort, don’t you think?
 
 ## Related Posts
 
+- [7 Myths of Credit Scores](https://money.allwomenstalk.com/myths-of-credit-scores/)
 - [simple saving savvy](https://money.allwomenstalk.com/simple-and-savvy-financial-habits/)
-- [7 Smart Things to do with Your Tax Refund ...](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
-- [7 Tips to Help Beloved Seniors with Finances ...](https://money.allwomenstalk.com/tips-to-help-beloved-seniors-with-finances/)
-- [how to lend money to others smart](https://money.allwomenstalk.com/tips-for-smart-borrowing/)
-- [8 Financial Resolutions You Should Make in 2013 .....](https://money.allwomenstalk.com/financial-resolutions-you-should-make-in/)
-- [7 Steps to Financial Fitness in 2013 ...](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
-- [7 Myths of Credit Scores ...](https://money.allwomenstalk.com/myths-of-credit-scores/)
 - [alternative ways to earn money](https://money.allwomenstalk.com/alternative-ways-to-make-money/)
-- [7 Bad Money Habits to Break in 2013 ...](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
-- [7 Common Money Fears and How to Tackle Them ...](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
-- [7 Shopping Mistakes ...](https://lifestyle.allwomenstalk.com/7-shopping-mistakes/)
-- [7 Online Shopping Mistakes ...](https://allwomenstalk.com/online-shopping-mistakes/)
+- [7 Tips to Help Beloved Seniors with Finances](https://money.allwomenstalk.com/tips-to-help-beloved-seniors-with-finances/)
+- [how to lend money to others smart](https://money.allwomenstalk.com/tips-for-smart-borrowing/)
+- [8 Financial Resolutions You Should Make in 2013](https://money.allwomenstalk.com/financial-resolutions-you-should-make-in/)
+- [7 Smart Things to do with Your Tax Refund](https://money.allwomenstalk.com/smart-things-to-do-with-your-tax-refund/)
+- [7 Bad Money Habits to Break in 2013](https://money.allwomenstalk.com/bad-money-habits-to-break-in/)
+- [7 Steps to Financial Fitness in 2013](https://money.allwomenstalk.com/steps-to-financial-fitness-in/)
+- [7 Common Money Fears and How to Tackle Them](https://money.allwomenstalk.com/common-money-fears-and-how-to-tackle-them/)
+- [7 Shopping Mistakes](https://lifestyle.allwomenstalk.com/7-shopping-mistakes/)
+- [7 Online Shopping Mistakes](https://allwomenstalk.com/online-shopping-mistakes/)
 
 ## Site Information
 
