@@ -3,7 +3,7 @@ title: "The 13 Best Cyber Monday Deals on Makeup and Clothing"
 description: "Seventeen has created a list of the best Cyber Monday deals of 2015. Check them out down below, so that you can save a ton of cash:"
 url: "https://money.allwomenstalk.com/the-best-cyber-monday-deals-on-makeup-and-clothing/"
 category: "money"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # The 13 Best Cyber Monday Deals on Makeup and Clothing
@@ -12,7 +12,8 @@ last_updated: "2022-07-30"
 
 ## 1. Endless Summer
 
-[https://media.giphy.com/media/kb3K3DExXIyEo/giphy.gif](https://media.giphy.com/media/kb3K3DExXIyEo/giphy.gif)
+![Endless Summer](https://media.giphy.com/media/kb3K3DExXIyEo/giphy.gif)
+
 Get 25% off all clothes and 50% off all sale items from 11/26-12/1 at shopendlesssummer.com.
 
 ## 2. Jemma Sands
@@ -35,7 +36,8 @@ Save 25% on organic beauty products from11/27-11/30 using code HOLIDAY15 at john
 
 ## 5. Amazon Fashion
 
-[https://media.giphy.com/media/XvKVsHr7hiboA/giphy.gif](https://media.giphy.com/media/XvKVsHr7hiboA/giphy.gif)
+![Amazon Fashion](https://media.giphy.com/media/XvKVsHr7hiboA/giphy.gif)
+
 Women's sweaters are $19.99 or less, puffer coats are $34.99 or less, and PJs are $17.99 or less, from 11/26-11/27.
 
 ## 6. AdoreMe
@@ -46,7 +48,8 @@ If you're not a member, your first bra-and-underwear set will be $19.95. If you 
 
 ## 7. Mr. Kate​
 
-[https://media.giphy.com/media/RUhUDA1S8gWaI/giphy.gif](https://media.giphy.com/media/RUhUDA1S8gWaI/giphy.gif)
+![Mr. Kate​](https://media.giphy.com/media/RUhUDA1S8gWaI/giphy.gif)
+
 At mrkate.com grab 70% off all jewelry and temp tattoos, from 11/27–11/29. On Cyber Monday, all products are up to 70% off online until midnight, with free shipping.
 
 ## 8. Guess​
@@ -69,7 +72,8 @@ Get 30-50% off entire site on Cyber Monday, plus free shipping at pacsun.com.
 
 ## 11. Lulu*s
 
-[https://media.giphy.com/media/u5emcXXQSRZzq/giphy.gif](https://media.giphy.com/media/u5emcXXQSRZzq/giphy.gif)
+![Lulu*s](https://media.giphy.com/media/u5emcXXQSRZzq/giphy.gif)
+
 Take up to 90 percent off the entire site from 4pm 11/26 to 11/30. On Monday, score up to 40 percent off sale items, at lulus.com.
 
 ## 12. Victoria's Secret Beauty
