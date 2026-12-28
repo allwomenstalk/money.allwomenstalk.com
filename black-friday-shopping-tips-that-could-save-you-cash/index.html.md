@@ -3,7 +3,7 @@ title: "Black Friday Shopping Tips That Could save You Cash"
 description: "We all know that the best deals of the year come on Black Friday, the day after Thanksgiving."
 url: "https://money.allwomenstalk.com/black-friday-shopping-tips-that-could-save-you-cash/"
 category: "money"
-last_updated: "2022-10-17"
+last_updated: "2026-12-28"
 ---
 
 # Black Friday Shopping Tips That Could save You Cash
@@ -18,7 +18,8 @@ Most of the sales this year are going to be identical to last year's sales. So i
 
 ## 2. Not All Stores Are Created Equal
 
-[https://media.giphy.com/media/VUgpc68KgKAYo/giphy.gif](https://media.giphy.com/media/VUgpc68KgKAYo/giphy.gif)
+![Not All Stores Are Created Equal](https://media.giphy.com/media/VUgpc68KgKAYo/giphy.gif)
+
 Obviously, some stores will offer better deals than other stores. "JCPenney offered the biggest percentage discounts, followed by Kohl's and Stage. The worst were warehouse stores like Sam's Club and Costco."
 
 ## 3. Stores Try to Pump up the Discounts Using Sneaky Tricks
