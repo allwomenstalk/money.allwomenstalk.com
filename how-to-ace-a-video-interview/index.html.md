@@ -3,7 +3,7 @@ title: "How to Ace a Video Interview"
 description: "It's the twenty-first century, which means that interviews won't always be held inside of a building."
 url: "https://money.allwomenstalk.com/how-to-ace-a-video-interview/"
 category: "money"
-last_updated: "2023-03-25"
+last_updated: "2026-12-28"
 ---
 
 # How to Ace a Video Interview
@@ -12,7 +12,8 @@ It's the twenty-first century, which means that interviews won't always be held 
 
 ## 1. Dress Your Best
 
-[https://media.giphy.com/media/IpeYSEZshTefe/giphy.gif](https://media.giphy.com/media/IpeYSEZshTefe/giphy.gif)
+![Dress Your Best](https://media.giphy.com/media/IpeYSEZshTefe/giphy.gif)
+
 Even though you're talking from the privacy of your own room, that doesn't give you permission to keep your pajamas on. You should be wearing the same type of clothing that you'd wear to an actual, in-person interview. Otherwise, you'll look like a slob.
 
 ## 2. Make Sure Your WiFi is Working
@@ -23,7 +24,8 @@ If you've never used Skype before, then you should try calling a friend on it to
 
 ## 3. Don't Interrupt
 
-[https://media.giphy.com/media/PSM0p7BlC6cuY/giphy.gif](https://media.giphy.com/media/PSM0p7BlC6cuY/giphy.gif)
+![Don't Interrupt](https://media.giphy.com/media/PSM0p7BlC6cuY/giphy.gif)
+
 There might be a delay, but that isn't an excuse to talk over your interviewer. If you think that they're speaking, then wait your turn. You don't want to look rude or impatient.
 
 ## 4. Use Your Computer
