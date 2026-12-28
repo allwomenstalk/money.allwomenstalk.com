@@ -3,7 +3,7 @@ title: "17 Questions to Ask Yourself when Trying to Find Your Dream Job"
 description: "You shouldn't feel bad if you don't know exactly what you want to do with the rest of your life. It's a huge decision to make."
 url: "https://money.allwomenstalk.com/questions-thatll-help-you-discover-your-dream-job/"
 category: "money"
-last_updated: "2022-07-31"
+last_updated: "2026-12-28"
 ---
 
 # 17 Questions to Ask Yourself when Trying to Find Your Dream Job
@@ -42,7 +42,8 @@ Your resume is important. It'll be easier for you to get a job that involves ski
 
 ## 6. Are You a Night Owl or an Early Bird?
 
-[https://media.giphy.com/media/11cnF1B7QXDmXC/giphy.gif](https://media.giphy.com/media/11cnF1B7QXDmXC/giphy.gif)
+![Are You a Night Owl or an Early Bird?](https://media.giphy.com/media/11cnF1B7QXDmXC/giphy.gif)
+
 If you're more active at night, then you probably don't want to teach preschool kids. However, you could always teach night classes.
 
 ## 7. What Job Did You Want when You Were Little?
